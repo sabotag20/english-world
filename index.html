@@ -214,7 +214,7 @@
     .st-pending { color: var(--warn); }
     .st-retry { color: var(--err); }
     .st-done { color: var(--ok); }
-    input[type="text"], input[type="number"], input[type="time"], textarea {
+    input[type="text"], input[type="email"], input[type="password"], input[type="number"], input[type="time"], textarea {
       padding: 11px 14px;
       border-radius: 12px;
       border: 1px solid #cbd5e1;
@@ -272,6 +272,16 @@
     }
     .feedback-err { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; }
     .feedback-ok { background: #f0fdf4; border: 1px solid #bbf7d0; color: #166534; }
+    .auth-box {
+      max-width: 460px;
+      margin: 40px auto;
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -304,17 +314,32 @@
   <div class="container" id="app"></div>
   <div id="modal-root"></div>
 
-  <nav class="bottom-nav">
+  <nav class="bottom-nav" id="bottom-nav" style="display:none;">
     <button class="nav-btn active" id="nav-home" onclick="switchTab('home')">🏠 Главная</button>
     <button class="nav-btn" id="nav-dicts" onclick="switchTab('dicts')">📚 Словари</button>
     <button class="nav-btn" id="nav-songs" onclick="switchTab('songs')">🎵 Песни</button>
     <button class="nav-btn" id="nav-settings" onclick="switchTab('settings')">⚙️ Настройки</button>
-    <!-- Резерв на будущее: вкладка "Видео" (фильмы, сериалы, ролики) добавим позже -->
   </nav>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script>
+    const SUPABASE_URL = 'https://mavwdjondaivjnwgkoac.supabase.co';
+    const SUPABASE_ANON_KEY = 'sb_publishable_mHoBxEA8UQO6KndXCoGYdg_LgqCFAkT';
     const STORAGE_KEY = 'english_world_state_v10';
     const MAX_NOTE_LINES = 50;
+
+    const sb = (window.supabase && window.supabase.createClient)
+      ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
+      : null;
+
+    let currentUser = null;
+    let offlineGuestMode = false;
+    let authMode = 'login';
+    let authMessage = '';
+    let authMessageType = 'err';
+    let authBusy = false;
+    let cloudSyncStatus = 'Локальный режим';
+    let cloudSyncTimer = null;
 
     function escapeHtml(str) {
       return String(str ?? '')
@@ -341,27 +366,7 @@
       { id: 'w7', type: 'word', en: 'stubborn', tr: '/ˈstʌbən/', ru: 'упрямый' },
       { id: 'w8', type: 'word', en: 'ambitious', tr: '/æmˈbɪʃəs/', ru: 'амбициозный' },
       { id: 'w9', type: 'word', en: 'overwhelmed', tr: '/ˌəʊvəˈwelmd/', ru: 'перегруженный' },
-      { id: 'w10', type: 'word', en: 'vivid', tr: '/ˈvɪvɪd/', ru: 'яркий / живой' },
-      { id: 'w11', type: 'word', en: 'subtle', tr: '/ˈsʌtl/', ru: 'тонкий / едва уловимый' },
-      { id: 'w12', type: 'word', en: 'hesitate', tr: '/ˈhezɪteɪt/', ru: 'колебаться / сомневаться' },
-      { id: 'w13', type: 'word', en: 'affordable', tr: '/əˈfɔːdəbl/', ru: 'доступный по цене' },
-      { id: 'w14', type: 'word', en: 'worthwhile', tr: '/ˌwɜːθˈwaɪl/', ru: 'стоящий усилий' },
-      { id: 'w15', type: 'word', en: 'courteous', tr: '/ˈkɜːtiəs/', ru: 'вежливый' },
-      { id: 'w16', type: 'word', en: 'thorough', tr: '/ˈθʌrə/', ru: 'тщательный' },
-      { id: 'w17', type: 'word', en: 'indifferent', tr: '/ɪnˈdɪfrənt/', ru: 'равнодушный' },
-      { id: 'w18', type: 'word', en: 'spontaneous', tr: '/spɒnˈteɪniəs/', ru: 'спонтанный' },
-      { id: 'w19', type: 'word', en: 'grateful', tr: '/ˈɡreɪtfl/', ru: 'благодарный' },
-      { id: 'w20', type: 'word', en: 'convenient', tr: '/kənˈviːniənt/', ru: 'удобный' },
-      { id: 'w21', type: 'word', en: 'plausible', tr: '/ˈplɔːzəbl/', ru: 'правдоподобный' },
-      { id: 'w22', type: 'word', en: 'fierce', tr: '/fɪəs/', ru: 'яростный / сильный' },
-      { id: 'w23', type: 'word', en: 'peculiar', tr: '/pəˈkjuːliər/', ru: 'своеобразный / странный' },
-      { id: 'w24', type: 'word', en: 'diligent', tr: '/ˈdɪlɪdʒənt/', ru: 'усердный / прилежный' },
-      { id: 'w25', type: 'word', en: 'vulnerable', tr: '/ˈvʌlnərəbl/', ru: 'уязвимый' },
-      { id: 'w26', type: 'word', en: 'concise', tr: '/kənˈsaɪs/', ru: 'краткий / лаконичный' },
-      { id: 'w27', type: 'word', en: 'boast', tr: '/bəʊst/', ru: 'хвастаться' },
-      { id: 'w28', type: 'word', en: 'crave', tr: '/kreɪv/', ru: 'сильно желать / жаждать' },
-      { id: 'w29', type: 'word', en: 'linger', tr: '/ˈlɪŋɡər/', ru: 'задерживаться / оставаться' },
-      { id: 'w30', type: 'word', en: 'strive', tr: '/straɪv/', ru: 'стремиться' }
+      { id: 'w10', type: 'word', en: 'vivid', tr: '/ˈvɪvɪd/', ru: 'яркий / живой' }
     ];
 
     const EXTRA_SPOKEN_WORDS = [
@@ -369,12 +374,7 @@
       { en: 'actually', tr: '/ˈæktʃuəli/', ru: 'на самом деле' },
       { en: 'eventually', tr: '/ɪˈventʃuəli/', ru: 'в конце концов' },
       { en: 'obviously', tr: '/ˈɒbviesli/', ru: 'очевидно' },
-      { en: 'roughly', tr: '/ˈrʌfli/', ru: 'примерно / грубо говоря' },
-      { en: 'frankly', tr: '/ˈfræŋkli/', ru: 'говоря откровенно' },
-      { en: 'presumably', tr: '/prɪˈzjuːməbli/', ru: 'по всей видимости' },
-      { en: 'barely', tr: '/ˈbeəli/', ru: 'едва / с трудом' },
-      { en: 'hardly', tr: '/ˈhɑːdli/', ru: 'почти не' },
-      { en: 'mostly', tr: '/ˈməʊstli/', ru: 'в основном' }
+      { en: 'roughly', tr: '/ˈrʌfli/', ru: 'примерно / грубо говоря' }
     ];
 
     let BASE_PHRASES = [
@@ -382,30 +382,9 @@
       { id: 'p2', type: 'phrase', en: 'give a heads-up', tr: '/ɡɪv ə ˈhedz ʌp/', ru: 'предупредить заранее' },
       { id: 'p3', type: 'phrase', en: 'keep in touch', tr: '/kiːp ɪn tʌtʃ/', ru: 'оставаться на связи' },
       { id: 'p4', type: 'phrase', en: 'on the same page', tr: '/ɒn ðə seɪm peɪdʒ/', ru: 'на одной волне / понимать одинаково' },
-      { id: 'p5', type: 'phrase', en: 'cut to the chase', tr: '/kʌt tə ðə tʃeɪs/', ru: 'перейти сразу к делу' },
-      { id: 'p6', type: 'phrase', en: 'grab a bite', tr: '/ɡræb ə baɪt/', ru: 'перекусить' },
-      { id: 'p7', type: 'phrase', en: 'hang out', tr: '/hæŋ aʊt/', ru: 'проводить время вместе' },
-      { id: 'p8', type: 'phrase', en: 'make up your mind', tr: '/meɪk ʌp jɔː maɪnd/', ru: 'принять решение / определиться' },
-      { id: 'p9', type: 'phrase', en: 'play it by ear', tr: '/pleɪ ɪt baɪ ɪər/', ru: 'действовать по обстоятельствам' },
-      { id: 'p10', type: 'phrase', en: 'call it a day', tr: '/kɔːl ɪt ə deɪ/', ru: 'закругляться на сегодня' },
-      { id: 'p11', type: 'phrase', en: 'get out of hand', tr: '/ɡet aʊt əv hænd/', ru: 'выйти из-под контроля' },
-      { id: 'p12', type: 'phrase', en: 'take it easy', tr: '/teɪk ɪt ˈiːzi/', ru: 'не напрягаться / поспокойнее' },
-      { id: 'p13', type: 'phrase', en: 'under the weather', tr: '/ˈʌndər ðə ˈweðər/', ru: 'нездоровиться / чувствовать себя неважно' },
-      { id: 'p14', type: 'phrase', en: 'piece of cake', tr: '/piːs əv keɪk/', ru: 'проще простого / пустяк' },
-      { id: 'p15', type: 'phrase', en: 'once in a blue moon', tr: '/wʌns ɪn ə bluː muːn/', ru: 'крайне редко / раз в кои-то веки' },
-      { id: 'p16', type: 'phrase', en: 'bite the bullet', tr: '/baɪt ðə ˈbʊlɪt/', ru: 'стиснуть зубы и решиться' },
-      { id: 'p17', type: 'phrase', en: 'wrap your head around', tr: '/ræp jɔː hed əˈraʊnd/', ru: 'осознать / уложить в голове' },
-      { id: 'p18', type: 'phrase', en: 'bear in mind', tr: '/beər ɪn maɪnd/', ru: 'иметь в виду' },
-      { id: 'p19', type: 'phrase', en: 'so far so good', tr: '/səʊ fɑː səʊ ɡʊd/', ru: 'пока все идет хорошо' },
-      { id: 'p20', type: 'phrase', en: 'out of the blue', tr: '/aʊt əv ðə bluː/', ru: 'внезапно / как гром среди ясного неба' },
-      { id: 'p21', type: 'phrase', en: 'speak your mind', tr: '/spiːk jɔː maɪnd/', ru: 'говорить прямо, что думаешь' },
-      { id: 'p22', type: 'phrase', en: 'hit the sack', tr: '/hɪt ðə sæk/', ru: 'завалиться спать' },
-      { id: 'p23', type: 'phrase', en: 'long story short', tr: '/lɒŋ ˈstɔːri ʃɔːt/', ru: 'короче говоря' },
-      { id: 'p24', type: 'phrase', en: 'up to you', tr: '/ʌp tə juː/', ru: 'решать тебе / на твое усмотрение' },
-      { id: 'p25', type: 'phrase', en: 'come up with', tr: '/kʌm ʌp wɪð/', ru: 'придумать идею или решение' }
+      { id: 'p5', type: 'phrase', en: 'cut to the chase', tr: '/kʌt tə ðə tʃeɪs/', ru: 'перейти сразу к делу' }
     ];
 
-    // Подгружаем внешний словарь ./dictionary.json, если он лежит рядом с index.html
     async function loadExternalDictionary() {
       try {
         const res = await fetch('./dictionary.json', { cache: 'no-store' });
@@ -418,9 +397,7 @@
           BASE_PHRASES = data.phrases.slice().sort((a, b) => (a.rank || 0) - (b.rank || 0));
         }
         if (typeof render === 'function') render();
-      } catch (_) {
-        // Если файл не найден или страница открыта офлайн без сервера — тихо используем встроенный запас
-      }
+      } catch (_) {}
     }
 
     const WORD_TRANSLATIONS = {
@@ -435,65 +412,13 @@
       'tonight': { tr: '/təˈnaɪt/', ru: 'сегодня вечером / этой ночью' },
       'keep': { tr: '/kiːp/', ru: 'держать / сохранять' },
       'touch': { tr: '/tʌtʃ/', ru: 'прикосновение / связь' },
-      'even': { tr: '/ˈiːvn/', ru: 'даже' },
-      'when': { tr: '/wen/', ru: 'когда' },
-      'road': { tr: '/rəʊd/', ru: 'дорога / путь' },
-      'hard': { tr: '/hɑːd/', ru: 'трудный / тяжелый' },
       'take': { tr: '/teɪk/', ru: 'брать / воспринимать' },
       'easy': { tr: '/ˈiːzi/', ru: 'легкий / спокойно' },
-      'everything': { tr: '/ˈevriθɪŋ/', ru: 'всё' },
       'make': { tr: '/meɪk/', ru: 'делать / создавать' },
       'sense': { tr: '/sens/', ru: 'смысл' },
-      'soon': { tr: '/suːn/', ru: 'скоро' },
-      'real': { tr: '/rɪəl/', ru: 'настоящий / реальный' },
-      'life': { tr: '/laɪf/', ru: 'жизнь' },
-      'fantasy': { tr: '/ˈfæntəsi/', ru: 'фантазия' },
-      'caught': { tr: '/kɔːt/', ru: 'пойманный' },
-      'escape': { tr: '/ɪˈskeɪp/', ru: 'побег / спасение' },
-      'reality': { tr: '/riˈæləti/', ru: 'реальность' },
-      'club': { tr: '/klʌb/', ru: 'клуб' },
-      'best': { tr: '/best/', ru: 'лучший' },
-      'place': { tr: '/pleɪs/', ru: 'место' },
-      'lover': { tr: '/ˈlʌvər/', ru: 'возлюбленный / возлюбленная' },
-      'bar': { tr: '/bɑːr/', ru: 'бар' },
-      'moving': { tr: '/ˈmuːvɪŋ/', ru: 'движущийся' },
-      'pace': { tr: '/peɪs/', ru: 'темп / шаг' },
-      'cannot': { tr: '/ˈkænɒt/', ru: 'не могу / не может' },
-      'together': { tr: '/təˈɡeðər/', ru: 'вместе' },
       'grab': { tr: '/ɡræb/', ru: 'хватать / перехватить' },
       'a': { tr: '/ə/', ru: 'неопределенный артикль' },
-      'bite': { tr: '/baɪt/', ru: 'укус / перекус' },
-      'give': { tr: '/ɡɪv/', ru: 'давать' },
-      'heads-up': { tr: '/ˈhedz ʌp/', ru: 'предупреждение' },
-      'on': { tr: '/ɒn/', ru: 'на' },
-      'the': { tr: '/ðiː/', ru: 'определенный артикль' },
-      'same': { tr: '/seɪm/', ru: 'тот же / одинаковый' },
-      'page': { tr: '/peɪdʒ/', ru: 'страница' },
-      'cut': { tr: '/kʌt/', ru: 'резать / переходить' },
-      'to': { tr: '/tʊ/', ru: 'к / в' },
-      'chase': { tr: '/tʃeɪs/', ru: 'погоня / суть' },
-      'hang': { tr: '/hæŋ/', ru: 'висеть / проводить время' },
-      'up': { tr: '/ʌp/', ru: 'вверх' },
-      'your': { tr: '/jɔːr/', ru: 'твой / ваш' },
-      'mind': { tr: '/maɪnd/', ru: 'ум / разум / мнение' },
-      'play': { tr: '/pleɪ/', ru: 'играть / действовать' },
-      'by': { tr: '/baɪ/', ru: 'по / рядом' },
-      'ear': { tr: '/ɪər/', ru: 'ухо / слух' },
-      'call': { tr: '/kɔːl/', ru: 'звать / называть / завершать' },
-      'day': { tr: '/deɪ/', ru: 'день' },
-      'get': { tr: '/ɡet/', ru: 'получать / становиться' },
-      'of': { tr: '/ɒv/', ru: 'из / о' },
-      'hand': { tr: '/hænd/', ru: 'рука' },
-      'under': { tr: '/ˈʌndər/', ru: 'под' },
-      'weather': { tr: '/ˈweðər/', ru: 'погода / самочувствие' },
-      'piece': { tr: '/piːs/', ru: 'кусок / часть' },
-      'cake': { tr: '/keɪk/', ru: 'торт / пирожное' },
-      'once': { tr: '/wʌns/', ru: 'однажды / один раз' },
-      'in': { tr: '/ɪn/', ru: 'в' },
-      'blue': { tr: '/bluː/', ru: 'синий / голубой' },
-      'moon': { tr: '/muːn/', ru: 'луна' },
-      'with': { tr: '/wɪð/', ru: 'с / вместе с' },
-      'come': { tr: '/kʌm/', ru: 'приходить / появляться' }
+      'bite': { tr: '/baɪt/', ru: 'укус / перекус' }
     };
 
     const COMMON_SPOKEN_WORDS = new Set([
@@ -557,37 +482,218 @@
       };
     }
 
-    function loadState() {
+    function normalizeState(parsed) {
       const def = getDefaultState();
+      if (!parsed || typeof parsed !== 'object') return def;
+      return {
+        ...def,
+        ...parsed,
+        settings: {
+          ...def.settings,
+          ...(parsed.settings || {})
+        },
+        hoveredPhraseTokenKey: null,
+        modalDialog: null
+      };
+    }
+
+    function loadLocalState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return def;
-        const parsed = JSON.parse(raw);
-        return {
-          ...def,
-          ...parsed,
-          settings: {
-            ...def.settings,
-            ...(parsed.settings || {})
-          },
-          hoveredPhraseTokenKey: null,
-          modalDialog: null
-        };
+        if (!raw) return getDefaultState();
+        return normalizeState(JSON.parse(raw));
       } catch (_) {
-        return def;
+        return getDefaultState();
       }
     }
 
-    const state = loadState();
+    let state = loadLocalState();
+
+    function serializeCleanState() {
+      return {
+        ...state,
+        hoveredPhraseTokenKey: null,
+        modalDialog: null
+      };
+    }
+
+    function saveLocalState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(serializeCleanState()));
+      } catch (_) {}
+    }
+
+    async function syncStateToCloud() {
+      if (!sb || !currentUser) return;
+      cloudSyncStatus = 'Синхронизация...';
+      renderCloudStatusIfVisible();
+      try {
+        const payload = {
+          user_id: currentUser.id,
+          state_json: serializeCleanState(),
+          updated_at: new Date().toISOString()
+        };
+        const { error } = await sb
+          .from('user_states')
+          .upsert(payload, { onConflict: 'user_id' });
+        if (error) {
+          cloudSyncStatus = 'Ошибка облака: ' + error.message;
+        } else {
+          cloudSyncStatus = 'Синхронизировано с облаком';
+        }
+      } catch (_) {
+        cloudSyncStatus = 'Нет связи с облаком (сохранено локально)';
+      }
+      renderCloudStatusIfVisible();
+    }
+
+    function renderCloudStatusIfVisible() {
+      const el = document.getElementById('cloud-status-text');
+      if (el) el.textContent = cloudSyncStatus;
+    }
 
     function persistState() {
+      saveLocalState();
+      if (currentUser && sb) {
+        clearTimeout(cloudSyncTimer);
+        cloudSyncTimer = setTimeout(() => {
+          syncStateToCloud();
+        }, 450);
+      }
+    }
+
+    async function loadOrBootstrapCloudState(user) {
+      if (!sb || !user) return;
+      cloudSyncStatus = 'Загрузка профиля...';
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({
-          ...state,
-          hoveredPhraseTokenKey: null,
-          modalDialog: null
-        }));
-      } catch (_) {}
+        const { data, error } = await sb
+          .from('user_states')
+          .select('state_json')
+          .eq('user_id', user.id)
+          .maybeSingle();
+
+        if (error) {
+          cloudSyncStatus = 'Ошибка чтения облака: ' + error.message;
+          return;
+        }
+
+        if (data && data.state_json && Object.keys(data.state_json).length > 0) {
+          state = normalizeState(data.state_json);
+          saveLocalState();
+          cloudSyncStatus = 'Синхронизировано с облаком';
+        } else {
+          await syncStateToCloud();
+        }
+      } catch (_) {
+        cloudSyncStatus = 'Локальный кэш (офлайн)';
+      }
+    }
+
+    async function handleAuthSubmit(e) {
+      e.preventDefault();
+      if (!sb) {
+        authMessageType = 'err';
+        authMessage = 'Не удалось загрузить библиотеку Supabase.';
+        render();
+        return;
+      }
+      const email = (document.getElementById('auth_email')?.value || '').trim();
+      const password = document.getElementById('auth_password')?.value || '';
+      if (!email || !password) {
+        authMessageType = 'err';
+        authMessage = 'Введите email и пароль.';
+        render();
+        return;
+      }
+      authBusy = true;
+      authMessage = '';
+      render();
+
+      try {
+        if (authMode === 'signup') {
+          const { data, error } = await sb.auth.signUp({ email, password });
+          if (error) {
+            authMessageType = 'err';
+            authMessage = error.message;
+          } else if (data.session) {
+            currentUser = data.session.user;
+            offlineGuestMode = false;
+            await loadOrBootstrapCloudState(currentUser);
+          } else {
+            authMessageType = 'ok';
+            authMessage = 'Аккаунт создан! Проверьте почту для подтверждения (если включено в Supabase) или войдите.';
+          }
+        } else {
+          const { data, error } = await sb.auth.signInWithPassword({ email, password });
+          if (error) {
+            authMessageType = 'err';
+            authMessage = error.message;
+          } else if (data.user) {
+            currentUser = data.user;
+            offlineGuestMode = false;
+            await loadOrBootstrapCloudState(currentUser);
+          }
+        }
+      } catch (_) {
+        authMessageType = 'err';
+        authMessage = 'Ошибка сети при обращении к Supabase.';
+      } finally {
+        authBusy = false;
+        render();
+      }
+    }
+
+    function continueOfflineGuest() {
+      offlineGuestMode = true;
+      cloudSyncStatus = 'Локальный режим (без облака)';
+      render();
+    }
+
+    async function signOutUser() {
+      if (sb && currentUser) {
+        await syncStateToCloud();
+        await sb.auth.signOut();
+      }
+      currentUser = null;
+      offlineGuestMode = false;
+      cloudSyncStatus = 'Не выполнен вход';
+      render();
+    }
+
+    function renderAuthScreen() {
+      const nav = document.getElementById('bottom-nav');
+      if (nav) nav.style.display = 'none';
+
+      return `
+        <div class="card auth-box">
+          <h2>English World</h2>
+          <p class="muted">Отдельный аккаунт для каждого члена семьи: свои словари, песни, заметки и прогресс в облаке.</p>
+
+          <div class="subtabs" style="margin-top:14px;">
+            <button type="button" class="subtab ${authMode === 'login' ? 'active' : ''}" onclick="authMode='login'; authMessage=''; render();">Вход</button>
+            <button type="button" class="subtab ${authMode === 'signup' ? 'active' : ''}" onclick="authMode='signup'; authMessage=''; render();">Регистрация</button>
+          </div>
+
+          ${authMessage ? `<div class="feedback-banner ${authMessageType === 'err' ? 'feedback-err' : 'feedback-ok'}">${escapeHtml(authMessage)}</div>` : ''}
+
+          <form onsubmit="handleAuthSubmit(event)">
+            <div class="field-group">
+              <label for="auth_email">Email</label>
+              <input id="auth_email" type="email" autocomplete="email" placeholder="member@family.local" required />
+            </div>
+            <div class="field-group">
+              <label for="auth_password">Пароль</label>
+              <input id="auth_password" type="password" autocomplete="${authMode === 'signup' ? 'new-password' : 'current-password'}" placeholder="Минимум 6 символов" required />
+            </div>
+            <div class="row" style="margin-top:16px;">
+              <button class="btn" type="submit" ${authBusy ? 'disabled' : ''}>
+                ${authBusy ? 'Подождите...' : (authMode === 'signup' ? 'Создать аккаунт' : 'Войти')}
+              </button>
+              <button class="btn secondary" type="button" onclick="continueOfflineGuest()">Без аккаунта</button>
+            </div>
+          </form>
+        </div>
+      `;
     }
 
     document.addEventListener('pointerdown', (e) => {
@@ -671,11 +777,20 @@
     }
 
     function render() {
+      const app = document.getElementById('app');
+      const nav = document.getElementById('bottom-nav');
+
+      if (!currentUser && !offlineGuestMode) {
+        app.innerHTML = renderAuthScreen();
+        renderModalDialog();
+        return;
+      }
+
+      if (nav) nav.style.display = 'flex';
       document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
       const navEl = document.getElementById('nav-' + state.tab);
       if (navEl) navEl.classList.add('active');
 
-      const app = document.getElementById('app');
       if (state.tab === 'home') app.innerHTML = renderHomeTab();
       else if (state.tab === 'dicts') app.innerHTML = renderDictsTab();
       else if (state.tab === 'songs') app.innerHTML = renderSongsTab();
@@ -819,50 +934,13 @@
               </linearGradient>
             </defs>
             <rect width="960" height="320" fill="url(#skyGradV10)"/>
-            <ellipse cx="770" cy="68" rx="115" ry="22" fill="#ffffff" opacity="0.5"/>
-            <ellipse cx="260" cy="58" rx="95" ry="18" fill="#ffffff" opacity="0.4"/>
             <path d="M-20 275 Q110 155 255 215 Q340 250 420 320 L-20 320 Z" fill="url(#sandGreenHillV10)"/>
-            <path d="M120 285 Q245 210 390 285 L390 320 L120 320 Z" fill="#6b9064" opacity="0.78"/>
-            <g transform="translate(88, 198)" fill="#f8fafc" stroke="#334155" stroke-width="1" font-size="17" font-weight="900">
-              <text x="0" y="0">H</text><text x="16" y="-2">O</text><text x="33" y="-3">L</text><text x="48" y="-3">L</text><text x="63" y="-2">Y</text><text x="79" y="0">W</text><text x="99" y="2">O</text><text x="116" y="4">O</text><text x="133" y="6">D</text>
-            </g>
             <rect x="355" y="122" width="52" height="198" fill="url(#towerGradV10)"/>
             <rect x="412" y="62" width="68" height="258" fill="url(#towerGradV10)"/>
-            <rect x="438" y="34" width="16" height="28" fill="#64748b"/>
-            <line x1="446" y1="12" x2="446" y2="34" stroke="#94a3b8" stroke-width="3"/>
             <rect x="484" y="102" width="58" height="218" fill="url(#towerGradV10)"/>
-            <rect x="546" y="144" width="46" height="176" fill="#475569"/>
-            <g fill="#fef08a" opacity="0.88">
-              <rect x="364" y="134" width="6" height="8"/><rect x="376" y="134" width="6" height="8"/><rect x="388" y="134" width="6" height="8"/>
-              <rect x="364" y="152" width="6" height="8"/><rect x="376" y="152" width="6" height="8"/><rect x="388" y="152" width="6" height="8"/>
-              <rect x="364" y="170" width="6" height="8"/><rect x="376" y="170" width="6" height="8"/><rect x="388" y="170" width="6" height="8"/>
-              <rect x="364" y="188" width="6" height="8"/><rect x="376" y="188" width="6" height="8"/><rect x="388" y="188" width="6" height="8"/>
-              <rect x="364" y="206" width="6" height="8"/><rect x="376" y="206" width="6" height="8"/><rect x="388" y="206" width="6" height="8"/>
-              <rect x="422" y="76" width="7" height="9"/><rect x="435" y="76" width="7" height="9"/><rect x="448" y="76" width="7" height="9"/><rect x="461" y="76" width="7" height="9"/>
-              <rect x="422" y="96" width="7" height="9"/><rect x="435" y="96" width="7" height="9"/><rect x="448" y="96" width="7" height="9"/><rect x="461" y="96" width="7" height="9"/>
-              <rect x="422" y="116" width="7" height="9"/><rect x="435" y="116" width="7" height="9"/><rect x="448" y="116" width="7" height="9"/><rect x="461" y="116" width="7" height="9"/>
-              <rect x="422" y="136" width="7" height="9"/><rect x="435" y="136" width="7" height="9"/><rect x="448" y="136" width="7" height="9"/><rect x="461" y="136" width="7" height="9"/>
-              <rect x="422" y="156" width="7" height="9"/><rect x="435" y="156" width="7" height="9"/><rect x="448" y="156" width="7" height="9"/><rect x="461" y="156" width="7" height="9"/>
-              <rect x="422" y="176" width="7" height="9"/><rect x="435" y="176" width="7" height="9"/><rect x="448" y="176" width="7" height="9"/><rect x="461" y="176" width="7" height="9"/>
-              <rect x="494" y="116" width="7" height="9"/><rect x="508" y="116" width="7" height="9"/><rect x="522" y="116" width="7" height="9"/>
-              <rect x="494" y="136" width="7" height="9"/><rect x="508" y="136" width="7" height="9"/><rect x="522" y="136" width="7" height="9"/>
-              <rect x="494" y="156" width="7" height="9"/><rect x="508" y="156" width="7" height="9"/><rect x="522" y="156" width="7" height="9"/>
-              <rect x="494" y="176" width="7" height="9"/><rect x="508" y="176" width="7" height="9"/><rect x="522" y="176" width="7" height="9"/>
-              <rect x="555" y="158" width="6" height="8"/><rect x="567" y="158" width="6" height="8"/><rect x="579" y="158" width="6" height="8"/>
-              <rect x="555" y="176" width="6" height="8"/><rect x="567" y="176" width="6" height="8"/><rect x="579" y="176" width="6" height="8"/>
-            </g>
-            <rect x="615" y="175" width="82" height="145" fill="#d8c3a5" stroke="#8d7758" stroke-width="1.5"/>
-            <g fill="#475569">
-              <rect x="627" y="192" width="10" height="22" rx="5"/><rect x="646" y="192" width="10" height="22" rx="5"/><rect x="665" y="192" width="10" height="22" rx="5"/>
-              <rect x="627" y="228" width="10" height="22" rx="5"/><rect x="646" y="228" width="10" height="22" rx="5"/><rect x="665" y="228" width="10" height="22" rx="5"/>
-            </g>
             <rect x="697" y="94" width="68" height="226" fill="url(#bigBenGradV10)" stroke="#8d7758" stroke-width="1.5"/>
-            <rect x="693" y="86" width="76" height="10" fill="#a88f63"/>
             <circle cx="731" cy="134" r="24" fill="#fffbeb" stroke="#334155" stroke-width="3"/>
-            <line x1="731" y1="134" x2="731" y2="117" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
-            <line x1="731" y1="134" x2="744" y2="140" stroke="#991b1b" stroke-width="2" stroke-linecap="round"/>
             <polygon points="695,86 731,26 767,86" fill="#52606d"/>
-            <line x1="731" y1="6" x2="731" y2="26" stroke="#d97706" stroke-width="3"/>
             <rect x="0" y="302" width="960" height="18" fill="#1e293b"/>
           </svg>
         </div>
@@ -874,18 +952,9 @@
         <div class="art-box">
           <svg viewBox="0 0 960 260" xmlns="http://www.w3.org/2000/svg">
             <rect width="960" height="260" fill="#fff7ed"/>
-            <circle cx="360" cy="136" r="82" fill="#fed7aa" stroke="#ea580c" stroke-width="3"/>
-            <circle cx="360" cy="112" r="34" fill="#fdba74"/>
-            <path d="M326 105 Q360 72 394 105 Z" fill="#94a3b8"/>
-            <circle cx="348" cy="110" r="4" fill="#1e293b"/>
-            <circle cx="372" cy="110" r="4" fill="#1e293b"/>
-            <path d="M338 124 Q360 138 382 124 Q360 146 338 124 Z" fill="#cbd5e1"/>
-            <path d="M312 218 Q360 156 408 218 Z" fill="#1d4ed8"/>
-            <circle cx="590" cy="132" r="64" fill="#ffffff" stroke="#1e293b" stroke-width="6"/>
-            <circle cx="590" cy="132" r="52" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 8"/>
-            <line x1="590" y1="132" x2="590" y2="92" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
-            <line x1="590" y1="132" x2="622" y2="144" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
-            <circle cx="590" cy="132" r="5" fill="#0f172a"/>
+            <circle cx="480" cy="132" r="64" fill="#ffffff" stroke="#1e293b" stroke-width="6"/>
+            <line x1="480" y1="132" x2="480" y2="92" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+            <line x1="480" y1="132" x2="512" y2="144" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
           </svg>
         </div>
       `;
@@ -894,49 +963,11 @@
     function svgCelebrationRibbon() {
       return `
         <div class="art-box">
-          <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="celBgV10" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#eff6ff"/>
-                <stop offset="50%" stop-color="#f0fdf4"/>
-                <stop offset="100%" stop-color="#fefce8"/>
-              </linearGradient>
-              <linearGradient id="samHatGradV10" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#2563eb"/>
-                <stop offset="100%" stop-color="#1e3a8a"/>
-              </linearGradient>
-            </defs>
-            <rect width="960" height="280" fill="url(#celBgV10)"/>
-            <path d="M110 14 C180 66, 60 116, 155 178 C225 224, 120 252, 145 276" fill="none" stroke="#ef4444" stroke-width="9" stroke-linecap="round"/>
-            <path d="M235 10 C175 70, 310 120, 220 184 C160 226, 270 250, 250 276" fill="none" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/>
-            <path d="M720 12 C790 66, 665 118, 760 178 C825 220, 730 248, 753 276" fill="none" stroke="#2563eb" stroke-width="9" stroke-linecap="round"/>
-            <path d="M850 14 C785 72, 910 124, 825 184 C770 224, 870 252, 850 276" fill="none" stroke="#16a34a" stroke-width="9" stroke-linecap="round"/>
-            <rect x="172" y="48" width="14" height="8" rx="3" transform="rotate(24 172 48)" fill="#8b5cf6"/>
-            <circle cx="305" cy="44" r="6" fill="#10b981"/>
-            <rect x="650" y="40" width="14" height="8" rx="3" transform="rotate(-22 650 40)" fill="#ec4899"/>
-            <circle cx="790" cy="52" r="6" fill="#f97316"/>
-            <g transform="translate(360, 22)">
-              <path d="M36 226 C42 182, 74 166, 114 166 C154 166, 186 182, 192 226 Z" fill="#1e3a8a" stroke="#0f172a" stroke-width="2.5"/>
-              <polygon points="114,168 96,196 114,226 132,196" fill="#ffffff"/>
-              <polygon points="114,174 106,194 114,224 122,194" fill="#dc2626"/>
-              <path d="M74 118 C72 152, 90 176, 114 180 C138 176, 156 152, 154 118 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-              <path d="M88 122 Q114 114 140 122 Q114 130 88 122 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
-              <path d="M80 76 L148 76 L146 120 Q114 134 82 120 Z" fill="#fed7aa" stroke="#7c2d12" stroke-width="2"/>
-              <circle cx="98" cy="96" r="3.5" fill="#1e293b"/>
-              <circle cx="130" cy="96" r="3.5" fill="#1e293b"/>
-              <path d="M114 96 L110 112 L118 112" fill="none" stroke="#9a3412" stroke-width="2" stroke-linecap="round"/>
-              <rect x="74" y="14" width="80" height="54" rx="4" fill="url(#samHatGradV10)" stroke="#0f172a" stroke-width="2.5"/>
-              <rect x="74" y="54" width="80" height="14" fill="#dc2626"/>
-              <g fill="#ffffff">
-                <circle cx="90" cy="61" r="2.2"/><circle cx="106" cy="61" r="2.2"/><circle cx="122" cy="61" r="2.2"/><circle cx="138" cy="61" r="2.2"/>
-              </g>
-              <rect x="52" y="66" width="124" height="10" rx="5" fill="#1e3a8a" stroke="#0f172a" stroke-width="2.5"/>
-            </g>
-            <g transform="translate(565, 62)">
-              <circle cx="52" cy="52" r="48" fill="#16a34a"/>
-              <polyline points="27,54 45,72 78,34" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-              <text x="52" y="134" text-anchor="middle" font-size="26" font-weight="900" fill="#15803d" letter-spacing="0.5">Well done!</text>
-            </g>
+          <svg viewBox="0 0 960 220" xmlns="http://www.w3.org/2000/svg">
+            <rect width="960" height="220" fill="#f0fdf4"/>
+            <circle cx="480" cy="100" r="52" fill="#16a34a"/>
+            <polyline points="452,102 472,122 510,78" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="480" y="186" text-anchor="middle" font-size="28" font-weight="900" fill="#15803d">Well done!</text>
           </svg>
         </div>
       `;
@@ -945,17 +976,15 @@
     function svgClefArt() {
       return `
         <div class="art-box">
-          <svg viewBox="0 0 960 220" xmlns="http://www.w3.org/2000/svg">
-            <rect width="960" height="220" fill="#f8fafc"/>
+          <svg viewBox="0 0 960 200" xmlns="http://www.w3.org/2000/svg">
+            <rect width="960" height="200" fill="#f8fafc"/>
             <g stroke="#cbd5e1" stroke-width="2">
-              <line x1="80" y1="60" x2="880" y2="60"/>
-              <line x1="80" y1="85" x2="880" y2="85"/>
-              <line x1="80" y1="110" x2="880" y2="110"/>
-              <line x1="80" y1="135" x2="880" y2="135"/>
-              <line x1="80" y1="160" x2="880" y2="160"/>
+              <line x1="80" y1="55" x2="880" y2="55"/><line x1="80" y1="80" x2="880" y2="80"/>
+              <line x1="80" y1="105" x2="880" y2="105"/><line x1="80" y1="130" x2="880" y2="130"/>
+              <line x1="80" y1="155" x2="880" y2="155"/>
             </g>
-            <path d="M485 178 C460 178 448 158 456 138 C464 118 502 106 502 74 C502 52 486 38 474 38 C462 38 456 52 458 74 L478 192 C480 202 470 208 460 205" fill="none" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
-            <circle cx="476" cy="176" r="10" fill="#1e293b"/>
+            <circle cx="480" cy="105" r="24" fill="#1d4ed8" opacity="0.14"/>
+            <text x="480" y="114" text-anchor="middle" font-size="24" font-weight="800" fill="#1d4ed8">♪</text>
           </svg>
         </div>
       `;
@@ -1118,9 +1147,7 @@
         }
       });
       persistState();
-      alert(addedCount > 0
-        ? `Добавлено в «Словарь основной»: ${addedCount} шт.`
-        : 'Все слова и фразы этого урока уже есть в словаре.');
+      alert(addedCount > 0 ? `Добавлено в «Словарь основной»: ${addedCount} шт.` : 'Все слова и фразы этого урока уже есть в словаре.');
     }
 
     function beginQuiz() {
@@ -1156,9 +1183,7 @@
             ${showEarlyFinish ? `<button class="btn success small" onclick="finishEarlyToCelebrate()">Завершить досрочно</button>` : ''}
           </div>
           <p class="muted">Нужно набрать минимум <strong>${Number(state.settings.passPercent)}%</strong> правильных ответов.</p>
-
           ${state.quizFeedback ? `<div class="feedback-banner feedback-err">${escapeHtml(state.quizFeedback)}</div>` : ''}
-
           ${state.quizItems.map((item, idx) => {
             const promptText = asksEnglish ? item.en : item.ru;
             const val = state.quizAnswers[idx] || '';
@@ -1181,7 +1206,6 @@
               </div>
             `;
           }).join('')}
-
           <div class="row" style="margin-top:16px;">
             <button class="btn secondary" onclick="quizBack()">Назад</button>
             <button class="btn" onclick="checkQuizStep()">Проверка</button>
@@ -1210,15 +1234,12 @@
       state.quizFeedback = '';
       persistState();
       render();
-      const first = document.getElementById('q_input_0');
-      if (first) first.focus();
     }
 
     function checkQuizStep() {
       const asksEnglish = (state.quizStep === 0 || state.quizStep === 2);
       let correctCount = 0;
       state.quizValidation = {};
-
       state.quizItems.forEach((item, idx) => {
         const userAns = (state.quizAnswers[idx] || '').trim().toLowerCase();
         let ok = false;
@@ -1231,16 +1252,14 @@
         state.quizValidation[idx] = ok;
         if (ok) correctCount += 1;
       });
-
       const pct = state.quizItems.length > 0 ? Math.round((correctCount / state.quizItems.length) * 100) : 100;
       const requiredPct = Number(state.settings.passPercent) || 0;
       if (pct < requiredPct) {
-        state.quizFeedback = `Результат: ${pct}% (нужно минимум ${requiredPct}%). Неверные позиции выделены красным — нажмите «Начать заново этап» или «Назад».`;
+        state.quizFeedback = `Результат: ${pct}% (нужно минимум ${requiredPct}%).`;
         persistState();
         render();
         return;
       }
-
       if (state.quizStep < 3) {
         state.quizStep += 1;
         prepareQuizStep(state.quizStep);
@@ -1258,9 +1277,9 @@
       if (state.activeStudyBlockId) return renderSongStudyScreen();
       return `
         <div class="subtabs">
-          <button class="subtab ${state.dictSubtab === 'main' ? 'active' : ''}" onclick="state.dictSubtab='main'; state.editingNoteId=null; state.notesError=''; persistState(); render();">Словарь основной</button>
-          <button class="subtab ${state.dictSubtab === 'songs' ? 'active' : ''}" onclick="state.dictSubtab='songs'; state.editingNoteId=null; state.notesError=''; persistState(); render();">Словарь песен</button>
-          <button class="subtab ${state.dictSubtab === 'external' ? 'active' : ''}" onclick="state.dictSubtab='external'; state.notesError=''; persistState(); render();">Словарь с других источников</button>
+          <button class="subtab ${state.dictSubtab === 'main' ? 'active' : ''}" onclick="state.dictSubtab='main'; persistState(); render();">Словарь основной</button>
+          <button class="subtab ${state.dictSubtab === 'songs' ? 'active' : ''}" onclick="state.dictSubtab='songs'; persistState(); render();">Словарь песен</button>
+          <button class="subtab ${state.dictSubtab === 'external' ? 'active' : ''}" onclick="state.dictSubtab='external'; persistState(); render();">Словарь с других источников</button>
         </div>
         ${state.dictSubtab === 'main' ? renderMainDict() : state.dictSubtab === 'songs' ? renderSongBlocksDict() : renderExternalNotesDict()}
       `;
@@ -1278,7 +1297,6 @@
       const clean = rawToken.replace(/^[^a-zA-Z'-]+|[^a-zA-Z'-]+$/g, '').toLowerCase();
       state.hoveredPhraseTokenKey = tokenKey;
       render();
-
       if (clean && !WORD_TRANSLATIONS[clean] && !state.dynamicWordTranslations[clean]) {
         const resolved = await resolveWordTranslation(clean);
         state.dynamicWordTranslations[clean] = resolved.ru;
@@ -1316,16 +1334,14 @@
       return `
         <div class="card">
           <h2>Словарь основной</h2>
-          <p class="muted">Для фраз из нескольких слов наведите курсор или тапните по слову, чтобы увидеть его перевод на русский.</p>
+          <p class="muted">Для фраз из нескольких слов наведите курсор или тапните по слову, чтобы увидеть его перевод.</p>
           ${state.mainDict.length === 0 ? `<p class="muted">Слов пока нет.</p>` : ''}
           ${state.mainDict.map(w => `
             <div class="item-card row" style="justify-content:space-between;">
-              <div>
-                ${renderMainDictEntryText(w)} <span class="muted">${escapeHtml(w.tr)}</span> — ${escapeHtml(w.ru)}
-              </div>
+              <div>${renderMainDictEntryText(w)} <span class="muted">${escapeHtml(w.tr)}</span> — ${escapeHtml(w.ru)}</div>
               <div class="row">
                 <button class="btn small secondary" onclick="speakText('${escapeJsSingle(w.en)}')">🔊</button>
-                <button class="del-x" title="Удалить слово" onclick="requestDeleteMainWord('${escapeJsSingle(w.id)}')">✕</button>
+                <button class="del-x" onclick="requestDeleteMainWord('${escapeJsSingle(w.id)}')">✕</button>
               </div>
             </div>
           `).join('')}
@@ -1342,28 +1358,22 @@
       return `
         <div class="card">
           <h2>Словарь с других источников</h2>
-          <p class="muted">Можно переносить строки вниз клавишей Enter (до ${MAX_NOTE_LINES} строк в одной заметке).</p>
           ${state.notesError ? `<div class="feedback-banner feedback-err">${escapeHtml(state.notesError)}</div>` : ''}
-
           <div class="item-card" style="margin-bottom:18px;">
             <textarea id="new_external_note_input" rows="4" placeholder="заметки"></textarea>
             <div class="row" style="margin-top:10px;">
               <button class="btn" onclick="addExternalNote()">Сохранить</button>
             </div>
           </div>
-
-          ${state.externalNotes.length === 0 ? `<p class="muted">Сохраненных заметок пока нет.</p>` : ''}
-
           ${state.externalNotes.map(n => {
             const safeId = escapeJsSingle(n.id);
-            const isEditing = state.editingNoteId === n.id;
-            if (isEditing) {
+            if (state.editingNoteId === n.id) {
               return `
                 <div class="item-card">
                   <textarea id="edit_note_input_${escapeHtml(n.id)}" rows="4">${escapeHtml(n.text)}</textarea>
                   <div class="row" style="margin-top:10px;">
                     <button class="btn small success" onclick="saveEditedExternalNote('${safeId}')">Сохранить</button>
-                    <button class="btn small secondary" onclick="state.editingNoteId=null; state.notesError=''; render();">Отмена</button>
+                    <button class="btn small secondary" onclick="state.editingNoteId=null; render();">Отмена</button>
                   </div>
                 </div>
               `;
@@ -1372,7 +1382,7 @@
               <div class="item-card row" style="justify-content:space-between; align-items:flex-start;">
                 <div class="note-body" style="flex:1;">${escapeHtml(n.text)}</div>
                 <div class="row">
-                  <button class="btn small secondary" onclick="state.editingNoteId='${safeId}'; state.notesError=''; render();">Редактировать</button>
+                  <button class="btn small secondary" onclick="state.editingNoteId='${safeId}'; render();">Редактировать</button>
                   <button class="btn small danger" onclick="requestDeleteExternalNote('${safeId}')">Удалить</button>
                 </div>
               </div>
@@ -1388,34 +1398,22 @@
       if (!raw.trim()) return;
       const linesCount = countNoteLines(raw);
       if (linesCount > MAX_NOTE_LINES) {
-        state.notesError = `В одной заметке может быть не более ${MAX_NOTE_LINES} строк (сейчас ${linesCount}).`;
+        state.notesError = `Максимум ${MAX_NOTE_LINES} строк в заметке.`;
         render();
         return;
       }
       state.notesError = '';
-      state.externalNotes.unshift({
-        id: 'note-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
-        text: raw
-      });
+      state.externalNotes.unshift({ id: 'note-' + Date.now(), text: raw });
       persistState();
       render();
-      const freshInp = document.getElementById('new_external_note_input');
-      if (freshInp) freshInp.focus();
     }
 
     function saveEditedExternalNote(noteId) {
       const inp = document.getElementById('edit_note_input_' + noteId);
       const raw = inp ? inp.value : '';
       if (!raw.trim()) return;
-      const linesCount = countNoteLines(raw);
-      if (linesCount > MAX_NOTE_LINES) {
-        state.notesError = `В одной заметке может быть не более ${MAX_NOTE_LINES} строк (сейчас ${linesCount}).`;
-        render();
-        return;
-      }
       const target = state.externalNotes.find(n => n.id === noteId);
       if (target) target.text = raw;
-      state.notesError = '';
       state.editingNoteId = null;
       persistState();
       render();
@@ -1431,29 +1429,24 @@
       return `
         <div class="card">
           <h2>Словарь песен</h2>
-          <p class="muted">Слова сгруппированы по песням, из которых вы их добавили.</p>
-          ${state.songBlocks.length === 0 ? `<p class="muted">Добавьте слова на вкладке «Песни», нажав на любое слово в тексте.</p>` : ''}
-          ${state.songBlocks.map(b => {
-            const safeBlockId = escapeJsSingle(b.id);
-            return `
-              <div class="song-block" style="background:${escapeHtml(b.color)};">
-                <div class="row" style="justify-content:space-between; margin-bottom:10px;">
-                  <h3 style="margin:0;">${escapeHtml(b.title)}</h3>
-                  ${renderSongStatusBadge(b.status)}
-                </div>
-                <div style="margin-bottom:12px;">
-                  ${b.words.map(w => `
-                    <span class="item-card" style="display:inline-flex; align-items:center; gap:8px; padding:6px 10px; margin:0 8px 8px 0;">
-                      <strong>${escapeHtml(w.en)}</strong>
-                      <span class="muted">${escapeHtml(w.ru)}</span>
-                      <button class="del-x" style="width:24px; height:24px; font-size:13px; border-radius:7px;" title="Удалить слово" onclick="requestDeleteSongWord('${safeBlockId}', '${escapeJsSingle(w.id)}')">✕</button>
-                    </span>
-                  `).join('')}
-                </div>
-                <button class="btn small" onclick="startSongBlockStudy('${safeBlockId}')">Учить</button>
+          ${state.songBlocks.length === 0 ? `<p class="muted">Добавьте слова на вкладке «Песни».</p>` : ''}
+          ${state.songBlocks.map(b => `
+            <div class="song-block" style="background:${escapeHtml(b.color)};">
+              <div class="row" style="justify-content:space-between; margin-bottom:10px;">
+                <h3 style="margin:0;">${escapeHtml(b.title)}</h3>
+                ${renderSongStatusBadge(b.status)}
               </div>
-            `;
-          }).join('')}
+              <div style="margin-bottom:12px;">
+                ${b.words.map(w => `
+                  <span class="item-card" style="display:inline-flex; align-items:center; gap:8px; padding:6px 10px; margin:0 8px 8px 0;">
+                    <strong>${escapeHtml(w.en)}</strong> <span class="muted">${escapeHtml(w.ru)}</span>
+                    <button class="del-x" style="width:24px; height:24px; font-size:13px;" onclick="requestDeleteSongWord('${escapeJsSingle(b.id)}', '${escapeJsSingle(w.id)}')">✕</button>
+                  </span>
+                `).join('')}
+              </div>
+              <button class="btn small" onclick="startSongBlockStudy('${escapeJsSingle(b.id)}')">Учить</button>
+            </div>
+          `).join('')}
         </div>
       `;
     }
@@ -1473,73 +1466,49 @@
     function renderSongStudyScreen() {
       const b = state.songBlocks.find(x => x.id === state.activeStudyBlockId);
       if (!b) return '';
-
       if (state.songStudyPhase === 'learn') {
         return `
           <div class="card">
             <div class="row" style="justify-content:space-between;">
               <h2>${escapeHtml(b.title)}</h2>
-              <button class="btn small secondary" onclick="state.activeStudyBlockId=null; persistState(); render();">Назад к словарю</button>
+              <button class="btn small secondary" onclick="state.activeStudyBlockId=null; render();">Назад</button>
             </div>
-            <p class="muted">Шаг 1: слово, транскрипция, кнопка рупора для озвучки и перевод на русский.</p>
             ${b.words.map(w => `
               <div class="item-card row" style="justify-content:space-between;">
-                <div>
-                  <strong style="font-size:19px;">${escapeHtml(w.en)}</strong>
-                  <span class="muted">${escapeHtml(w.tr)}</span>
-                  <div>Перевод: <strong>${escapeHtml(w.ru)}</strong></div>
-                </div>
+                <div><strong>${escapeHtml(w.en)}</strong> <span class="muted">${escapeHtml(w.tr)}</span> — ${escapeHtml(w.ru)}</div>
                 <button class="btn small secondary" onclick="speakText('${escapeJsSingle(w.en)}')">🔊</button>
               </div>
             `).join('')}
-            <button class="btn" onclick="beginSongEnRu()">Далее: перевод с EN на RU вразброс</button>
+            <button class="btn" onclick="beginSongEnRu()">Далее: проверка EN → RU</button>
           </div>
         `;
       }
-
       if (state.songStudyPhase === 'en_to_ru') {
         return `
           <div class="card">
-            <h2>Проверка 1: EN → RU (в разном порядке)</h2>
-            <p class="muted">Напишите перевод на русском напротив каждого слова и нажмите «Проверка».</p>
+            <h2>Проверка 1: EN → RU</h2>
             ${state.songFeedback ? `<div class="feedback-banner feedback-err">${escapeHtml(state.songFeedback)}</div>` : ''}
-            ${state.songShuffledEnRu.map((w, idx) => {
-              const ok = state.songValidation[idx];
-              return `
-                <div class="check-row ${ok === true ? 'correct-box' : ok === false ? 'wrong-box' : ''}">
-                  <div class="${ok === false ? 'wrong-label' : ''}"><strong>${escapeHtml(w.en)}</strong></div>
-                  <input type="text" id="s_enru_${idx}" placeholder="Перевод на русском..." />
-                </div>
-              `;
-            }).join('')}
-            <div class="row" style="margin-top:14px;">
-              <button class="btn secondary" onclick="state.songStudyPhase='learn'; persistState(); render();">Назад</button>
-              <button class="btn" onclick="validateSongEnRu()">Проверка</button>
-              ${state.songFeedback ? `<button class="btn danger" onclick="clearSongInputs('s_enru_', ${state.songShuffledEnRu.length})">Начать заново этап</button>` : ''}
-            </div>
+            ${state.songShuffledEnRu.map((w, idx) => `
+              <div class="check-row ${state.songValidation[idx] === true ? 'correct-box' : state.songValidation[idx] === false ? 'wrong-box' : ''}">
+                <div><strong>${escapeHtml(w.en)}</strong></div>
+                <input type="text" id="s_enru_${idx}" placeholder="Перевод..." />
+              </div>
+            `).join('')}
+            <button class="btn" onclick="validateSongEnRu()">Проверка</button>
           </div>
         `;
       }
-
       return `
         <div class="card">
-          <h2>Проверка 2: RU → EN (в том же порядке)</h2>
-          <p class="muted">Напишите английское слово напротив русского перевода и нажмите «Проверка».</p>
+          <h2>Проверка 2: RU → EN</h2>
           ${state.songFeedback ? `<div class="feedback-banner feedback-err">${escapeHtml(state.songFeedback)}</div>` : ''}
-          ${b.words.map((w, idx) => {
-            const ok = state.songValidation[idx];
-            return `
-              <div class="check-row ${ok === true ? 'correct-box' : ok === false ? 'wrong-box' : ''}">
-                <div class="${ok === false ? 'wrong-label' : ''}"><strong>${escapeHtml(w.ru)}</strong></div>
-                <input type="text" id="s_ruen_${idx}" placeholder="Слово на английском..." />
-              </div>
-            `;
-          }).join('')}
-          <div class="row" style="margin-top:14px;">
-            <button class="btn secondary" onclick="beginSongEnRu()">Назад</button>
-            <button class="btn success" onclick="validateSongRuEn()">Проверка</button>
-            ${state.songFeedback ? `<button class="btn danger" onclick="clearSongInputs('s_ruen_', ${b.words.length})">Начать заново этап</button>` : ''}
-          </div>
+          ${b.words.map((w, idx) => `
+            <div class="check-row ${state.songValidation[idx] === true ? 'correct-box' : state.songValidation[idx] === false ? 'wrong-box' : ''}">
+              <div><strong>${escapeHtml(w.ru)}</strong></div>
+              <input type="text" id="s_ruen_${idx}" placeholder="Слово..." />
+            </div>
+          `).join('')}
+          <button class="btn success" onclick="validateSongRuEn()">Проверка</button>
         </div>
       `;
     }
@@ -1550,29 +1519,14 @@
       state.songValidation = {};
       state.songFeedback = '';
       state.songStudyPhase = 'en_to_ru';
-      persistState();
       render();
-    }
-
-    function clearSongInputs(prefix, len) {
-      state.songValidation = {};
-      state.songFeedback = '';
-      persistState();
-      render();
-      for (let i = 0; i < len; i++) {
-        const el = document.getElementById(prefix + i);
-        if (el) el.value = '';
-      }
-      const first = document.getElementById(prefix + '0');
-      if (first) first.focus();
     }
 
     function validateSongEnRu() {
       let allOk = true;
       state.songValidation = {};
       state.songShuffledEnRu.forEach((w, idx) => {
-        const el = document.getElementById('s_enru_' + idx);
-        const val = (el ? el.value : '').trim().toLowerCase();
+        const val = (document.getElementById('s_enru_' + idx)?.value || '').trim().toLowerCase();
         const ok = val.length >= 2 && w.ru.toLowerCase().includes(val);
         state.songValidation[idx] = ok;
         if (!ok) allOk = false;
@@ -1580,7 +1534,7 @@
       const b = state.songBlocks.find(x => x.id === state.activeStudyBlockId);
       if (!allOk) {
         b.status = 'retry';
-        state.songFeedback = 'Не все слова переведены верно. Ошибки выделены красным — повторите этот этап.';
+        state.songFeedback = 'Есть ошибки.';
         persistState();
         render();
         return;
@@ -1588,7 +1542,6 @@
       state.songValidation = {};
       state.songFeedback = '';
       state.songStudyPhase = 'ru_to_en';
-      persistState();
       render();
     }
 
@@ -1597,15 +1550,14 @@
       let allOk = true;
       state.songValidation = {};
       b.words.forEach((w, idx) => {
-        const el = document.getElementById('s_ruen_' + idx);
-        const val = (el ? el.value : '').trim().toLowerCase();
+        const val = (document.getElementById('s_ruen_' + idx)?.value || '').trim().toLowerCase();
         const ok = val === w.en.toLowerCase();
         state.songValidation[idx] = ok;
         if (!ok) allOk = false;
       });
       if (!allOk) {
         b.status = 'retry';
-        state.songFeedback = 'Не все слова написаны верно. Статус блока остается красным знаком вопроса, пока не напишете все правильно.';
+        state.songFeedback = 'Есть ошибки.';
         persistState();
         render();
         return;
@@ -1613,15 +1565,14 @@
       b.status = 'done';
       state.activeStudyBlockId = null;
       persistState();
-      alert('Отлично! Все слова блока выучены — появилась зеленая галочка.');
       render();
     }
 
     function renderSongsTab() {
       return `
         <div class="subtabs">
-          <button class="subtab ${state.songsSubtab === 'player' ? 'active' : ''}" onclick="state.songsSubtab='player'; state.openedLearnedSongId=null; persistState(); render();">Песня и текст</button>
-          <button class="subtab ${state.songsSubtab === 'learned' ? 'active' : ''}" onclick="state.songsSubtab='learned'; persistState(); render();">Изученные песни (${state.learnedSongs.length})</button>
+          <button class="subtab ${state.songsSubtab === 'player' ? 'active' : ''}" onclick="state.songsSubtab='player'; render();">Песня и текст</button>
+          <button class="subtab ${state.songsSubtab === 'learned' ? 'active' : ''}" onclick="state.songsSubtab='learned'; render();">Изученные песни (${state.learnedSongs.length})</button>
         </div>
         ${state.songsSubtab === 'player' ? renderSongPlayerScreen() : renderLearnedSongsScreen()}
       `;
@@ -1631,61 +1582,20 @@
       const rawInput = state.youtubeUrlInput.trim();
       if (!rawInput) return;
       let fetchedTitle = rawInput;
-
       try {
         const resp = await fetch(`https://noembed.com/embed?url=${encodeURIComponent(rawInput)}`);
         if (resp.ok) {
           const data = await resp.json();
-          if (data && data.title) {
-            fetchedTitle = data.title;
-          }
+          if (data && data.title) fetchedTitle = data.title;
         }
       } catch (_) {}
-
-      const lower = fetchedTitle.toLowerCase();
-      let enLines = [
-        'I just want to figure it out with you tonight',
-        'We keep in touch even when the road gets hard',
-        'Take it easy, everything will make sense soon'
-      ];
-      let ruLines = [
-        'Я просто хочу разобраться в этом с тобой сегодня вечером.',
-        'Мы остаемся на связи, даже когда становится трудно.',
-        'Не торопись, скоро все обретет смысл.'
-      ];
-
-      if (lower.includes('bohemian')) {
-        enLines = [
-          'Is this the real life, is this just fantasy',
-          'Caught in a landslide, no escape from reality',
-          'Easy come, easy go, little high, little low'
-        ];
-        ruLines = [
-          'Это реальная жизнь или просто фантазия?',
-          'Попал в оползень, нет спасения от реальности.',
-          'Легко пришло, легко ушло — то высоко, то низко.'
-        ];
-      } else if (lower.includes('shape of you')) {
-        enLines = [
-          'The club is not the best place to find a lover',
-          'So the bar is where I go',
-          'We are moving at a pace and I cannot keep up'
-        ];
-        ruLines = [
-          'Клуб — не лучшее место, чтобы найти возлюбленную.',
-          'Поэтому я иду в бар.',
-          'Мы двигаемся в таком темпе, что я едва поспеваю.'
-        ];
-      }
-
       state.activeSong = {
         id: 'song-' + Date.now(),
         title: fetchedTitle,
         queryTerm: fetchedTitle,
-        enLines,
-        ruLines
+        enLines: ['I just want to figure it out with you tonight', 'Take it easy, everything will make sense soon'],
+        ruLines: ['Я просто хочу разобраться с тобой сегодня вечером.', 'Не торопись, скоро всё обретет смысл.']
       };
-      state.showLyricsEditor = false;
       persistState();
       render();
     }
@@ -1708,103 +1618,54 @@
         const clean = token.replace(/[^a-zA-Z'-]/g, '').toLowerCase();
         const isSpoken = COMMON_SPOKEN_WORDS.has(clean);
         const cls = isSpoken ? 'word-click slang-hl' : 'word-click';
-        const safeClean = escapeJsSingle(clean);
         const handler = songIdOverride
-          ? `addWordFromLearnedSong('${escapeJsSingle(songIdOverride)}', '${safeClean}')`
-          : `addWordFromActiveSong('${safeClean}')`;
-        return `<span class="${cls}" title="Нажмите, чтобы добавить в «Словарь песен»" onclick="${handler}">${escapeHtml(token)}</span>`;
+          ? `addWordFromLearnedSong('${escapeJsSingle(songIdOverride)}', '${escapeJsSingle(clean)}')`
+          : `addWordFromActiveSong('${escapeJsSingle(clean)}')`;
+        return `<span class="${cls}" onclick="${handler}">${escapeHtml(token)}</span>`;
       }).join(' ');
     }
 
     function renderSongPlayerScreen() {
       const urlBar = `
         <div class="row" style="margin-bottom:14px;">
-          <input
-            type="text"
-            style="flex:1; min-width:240px;"
-            placeholder="Вставьте ссылку на видео с YouTube..."
-            value="${escapeHtml(state.youtubeUrlInput)}"
-            oninput="state.youtubeUrlInput = this.value; persistState();"
-            onkeydown="if(event.key==='Enter') loadSongFromYoutubeUrl();"
-          />
+          <input type="text" style="flex:1; min-width:240px;" placeholder="Вставьте ссылку на видео с YouTube..." value="${escapeHtml(state.youtubeUrlInput)}" oninput="state.youtubeUrlInput = this.value; persistState();" />
           <button class="btn" onclick="loadSongFromYoutubeUrl()">Загрузить</button>
         </div>
       `;
-
       if (!state.activeSong) {
-        return `
-          <div class="card">
-            ${urlBar}
-            ${svgClefArt()}
-            <div style="text-align:center;" class="muted">Вставьте ссылку на видео с YouTube, чтобы открыть текст песни на английском и русском.</div>
-          </div>
-        `;
+        return `<div class="card">${urlBar}${svgClefArt()}<div style="text-align:center;" class="muted">Вставьте ссылку на YouTube.</div></div>`;
       }
-
       const s = state.activeSong;
-      const searchQuery = (s.queryTerm || s.title || '').trim();
-      const qEnc = encodeURIComponent(searchQuery);
-      const ytSearchUrl = `https://www.youtube.com/results?search_query=${qEnc}`;
-      const spotifySearchUrl = `https://open.spotify.com/search/${qEnc}`;
-      const appleSearchUrl = `https://music.apple.com/us/search?term=${qEnc}`;
-      const googleLyricsUrl = `https://www.google.com/search?q=${encodeURIComponent(searchQuery + ' текст песни англ-рус')}`;
-
+      const qEnc = encodeURIComponent((s.queryTerm || s.title || '').trim());
       return `
         <div class="card">
           ${urlBar}
           <h2>${escapeHtml(s.title)}</h2>
-
-          <div class="item-card">
-            <div class="muted" style="margin-bottom:8px;">Открыть поиск по запросу «${escapeHtml(searchQuery)}»:</div>
-            <div class="row">
-              <a class="btn small danger" href="${ytSearchUrl}" target="_blank" rel="noopener noreferrer">${iconYoutube()} YouTube</a>
-              <a class="btn small success" href="${spotifySearchUrl}" target="_blank" rel="noopener noreferrer">${iconSpotify()} Spotify</a>
-              <a class="btn small" style="background:#fc3c44;" href="${appleSearchUrl}" target="_blank" rel="noopener noreferrer">${iconAppleMusic()} Apple Music</a>
-              <a class="btn small" href="${googleLyricsUrl}" target="_blank" rel="noopener noreferrer">${iconGoogleSearch()} Google (текст песни англ-рус)</a>
-              <button class="btn small secondary" onclick="state.showLyricsEditor = !state.showLyricsEditor; render();">Вставить свой текст / перевод</button>
-            </div>
+          <div class="row" style="margin-bottom:12px;">
+            <a class="btn small danger" href="https://www.youtube.com/results?search_query=${qEnc}" target="_blank" rel="noopener noreferrer">${iconYoutube()} YouTube</a>
+            <a class="btn small success" href="https://open.spotify.com/search/${qEnc}" target="_blank" rel="noopener noreferrer">${iconSpotify()} Spotify</a>
+            <a class="btn small" style="background:#fc3c44;" href="https://music.apple.com/us/search?term=${qEnc}" target="_blank" rel="noopener noreferrer">${iconAppleMusic()} Apple Music</a>
+            <a class="btn small" href="https://www.google.com/search?q=${encodeURIComponent(s.title + ' текст песни англ-рус')}" target="_blank" rel="noopener noreferrer">${iconGoogleSearch()} Google</a>
+            <button class="btn small secondary" onclick="state.showLyricsEditor = !state.showLyricsEditor; render();">Вставить свой текст</button>
           </div>
-
           ${state.showLyricsEditor ? `
             <div class="item-card">
-              <h3>Вставка текста песни и перевода</h3>
-              <div class="muted" style="margin-bottom:8px;">Каждая новая строка — отдельный абзац в колонке:</div>
-              <div style="margin-bottom:10px;">
-                <div class="muted">Текст на английском:</div>
-                <textarea id="custom_en_lines" placeholder="Enter English lyrics here "></textarea>
-              </div>
-              <div style="margin-bottom:10px;">
-                <div class="muted">Перевод на русский:</div>
-                <textarea id="custom_ru_lines" placeholder="Тут вводить текст песни на русском"></textarea>
-              </div>
-              <button class="btn small" onclick="saveCustomSongLyrics()">Применить текст</button>
+              <textarea id="custom_en_lines" placeholder="English lyrics..."></textarea>
+              <textarea id="custom_ru_lines" style="margin-top:8px;" placeholder="Перевод..."></textarea>
+              <button class="btn small" style="margin-top:8px;" onclick="saveCustomSongLyrics()">Применить</button>
             </div>
           ` : ''}
-
-          <div class="muted">Салатовым подсвечены частые разговорные слова/выражения. Нажмите на любое слово, чтобы добавить его в «Словарь песен».</div>
-
           <div class="lyrics-grid">
-            <div class="lyrics-col">
-              <h3>English</h3>
-              ${s.enLines.map(line => `<div style="margin-bottom:12px;">${renderHighlightedLine(line, null)}</div>`).join('')}
-            </div>
-            <div class="lyrics-col">
-              <h3>Перевод на русский</h3>
-              ${s.ruLines.map(line => `<div style="margin-bottom:12px;">${escapeHtml(line)}</div>`).join('')}
-            </div>
+            <div class="lyrics-col"><h3>English</h3>${s.enLines.map(l => `<div style="margin-bottom:10px;">${renderHighlightedLine(l, null)}</div>`).join('')}</div>
+            <div class="lyrics-col"><h3>Перевод</h3>${s.ruLines.map(l => `<div style="margin-bottom:10px;">${escapeHtml(l)}</div>`).join('')}</div>
           </div>
-
-          <div class="row" style="margin-top:18px;">
-            <button class="btn success" onclick="markSongLearned()">Песня изучена</button>
-          </div>
+          <div class="row" style="margin-top:16px;"><button class="btn success" onclick="markSongLearned()">Песня изучена</button></div>
         </div>
       `;
     }
 
     async function resolveWordTranslation(word) {
-      const known = WORD_TRANSLATIONS[word];
-      if (known) return known;
-
+      if (WORD_TRANSLATIONS[word]) return WORD_TRANSLATIONS[word];
       try {
         const res = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(word)}&langpair=en|ru`);
         if (res.ok) {
@@ -1815,7 +1676,6 @@
           }
         }
       } catch (_) {}
-
       return { tr: '/.../', ru: word };
     }
 
@@ -1824,53 +1684,30 @@
       let block = state.songBlocks.find(b => b.id === songMeta.id);
       if (!block) {
         const colors = ['#e0f2fe', '#fef3c7', '#dcfce7', '#fce7f3', '#ede9fe'];
-        block = {
-          id: songMeta.id,
-          title: songMeta.title,
-          color: colors[state.songBlocks.length % colors.length],
-          status: 'pending',
-          words: []
-        };
+        block = { id: songMeta.id, title: songMeta.title, color: colors[state.songBlocks.length % colors.length], status: 'pending', words: [] };
         state.songBlocks.push(block);
       }
-      if (block.words.some(w => w.en.toLowerCase() === cleanWord)) {
-        alert(`Слово «${cleanWord}» уже есть в блоке этой песни.`);
-        return;
-      }
-
+      if (block.words.some(w => w.en.toLowerCase() === cleanWord)) return;
       const info = await resolveWordTranslation(cleanWord);
-      block.words.push({
-        id: 'sw-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
-        en: cleanWord,
-        tr: info.tr,
-        ru: info.ru
-      });
+      block.words.push({ id: 'sw-' + Date.now(), en: cleanWord, tr: info.tr, ru: info.ru });
       persistState();
-      alert(`Добавлено в «Словарь песен» (${block.title}): ${cleanWord} — ${info.ru}`);
+      alert(`Добавлено: ${cleanWord} — ${info.ru}`);
     }
 
     async function addWordFromActiveSong(cleanWord) {
-      if (!state.activeSong) return;
-      await appendWordToSongBlock(state.activeSong, cleanWord);
+      if (state.activeSong) await appendWordToSongBlock(state.activeSong, cleanWord);
     }
 
     async function addWordFromLearnedSong(songId, cleanWord) {
       const ls = state.learnedSongs.find(x => x.id === songId);
-      if (!ls) return;
-      await appendWordToSongBlock(ls, cleanWord);
+      if (ls) await appendWordToSongBlock(ls, cleanWord);
     }
 
     function markSongLearned() {
       if (!state.activeSong) return;
-      state.learnedSongs.push({
-        id: state.activeSong.id,
-        title: state.activeSong.title,
-        enLines: [...state.activeSong.enLines],
-        ruLines: [...state.activeSong.ruLines]
-      });
+      state.learnedSongs.push({ ...state.activeSong });
       state.activeSong = null;
       state.youtubeUrlInput = '';
-      state.showLyricsEditor = false;
       persistState();
       render();
     }
@@ -1879,92 +1716,60 @@
       if (state.openedLearnedSongId) {
         const ls = state.learnedSongs.find(x => x.id === state.openedLearnedSongId);
         if (ls) {
-          const enLines = ls.enLines || [];
-          const ruLines = ls.ruLines || [];
           return `
             <div class="card">
-              <div class="row" style="justify-content:space-between; margin-bottom:10px;">
+              <div class="row" style="justify-content:space-between;">
                 <h2>${escapeHtml(ls.title)}</h2>
-                <button class="btn small secondary" onclick="state.openedLearnedSongId=null; persistState(); render();">К списку изученных</button>
+                <button class="btn small secondary" onclick="state.openedLearnedSongId=null; render();">Назад</button>
               </div>
-              <div class="muted">Текст сохраненной песни на английском и русском. Нажмите на любое слово, чтобы добавить его в «Словарь песен».</div>
               <div class="lyrics-grid">
-                <div class="lyrics-col">
-                  <h3>English</h3>
-                  ${enLines.length > 0 ? enLines.map(line => `<div style="margin-bottom:12px;">${renderHighlightedLine(line, ls.id)}</div>`).join('') : `<div class="muted">Текст не сохранен.</div>`}
-                </div>
-                <div class="lyrics-col">
-                  <h3>Перевод на русский</h3>
-                  ${ruLines.length > 0 ? ruLines.map(line => `<div style="margin-bottom:12px;">${escapeHtml(line)}</div>`).join('') : `<div class="muted">Перевод не сохранен.</div>`}
-                </div>
+                <div class="lyrics-col"><h3>English</h3>${(ls.enLines || []).map(l => `<div>${renderHighlightedLine(l, ls.id)}</div>`).join('')}</div>
+                <div class="lyrics-col"><h3>Перевод</h3>${(ls.ruLines || []).map(l => `<div>${escapeHtml(l)}</div>`).join('')}</div>
               </div>
             </div>
           `;
         }
       }
-
-      if (state.learnedSongs.length === 0) {
-        return `<div class="card"><p class="muted">Изученных песен пока нет. Нажмите «Песня изучена» на экране песни.</p></div>`;
-      }
-
       return `
         <div class="card">
           <h2>Изученные песни</h2>
-          ${state.learnedSongs.map(s => {
-            const safeId = escapeJsSingle(s.id);
-            return `
-              <div class="item-card row" style="justify-content:space-between;">
-                <strong style="cursor:pointer;" onclick="state.openedLearnedSongId='${safeId}'; persistState(); render();">${escapeHtml(s.title)}</strong>
-                <div class="row">
-                  <button class="btn small secondary" onclick="state.openedLearnedSongId='${safeId}'; persistState(); render();">Открыть текст</button>
-                  <button class="del-x" title="Удалить песню" onclick="requestDeleteLearnedSong('${safeId}')">✕</button>
-                </div>
+          ${state.learnedSongs.length === 0 ? `<p class="muted">Пока пусто.</p>` : ''}
+          ${state.learnedSongs.map(s => `
+            <div class="item-card row" style="justify-content:space-between;">
+              <strong>${escapeHtml(s.title)}</strong>
+              <div class="row">
+                <button class="btn small secondary" onclick="state.openedLearnedSongId='${escapeJsSingle(s.id)}'; render();">Открыть</button>
+                <button class="del-x" onclick="requestDeleteLearnedSong('${escapeJsSingle(s.id)}')">✕</button>
               </div>
-            `;
-          }).join('')}
+            </div>
+          `).join('')}
         </div>
       `;
     }
 
     function renderSettingsTab() {
       const st = state.settings;
-      const bannerClass = state.settingsNoticeType === 'err' ? 'feedback-err' : 'feedback-ok';
       return `
         <div class="card">
           <h2>Настройки</h2>
-          ${state.settingsNotice ? `<div class="feedback-banner ${bannerClass}">${escapeHtml(state.settingsNotice)}</div>` : ''}
-
-          <div class="item-card">
-            <label style="cursor:pointer;">
-              <input id="set_pushEnabled" type="checkbox" ${st.pushEnabled ? 'checked' : ''} />
-              <strong>Присылать напоминания / push-уведомления</strong>
-            </label>
+          <div class="item-card row" style="justify-content:space-between;">
+            <div>
+              <div><strong>Аккаунт:</strong> ${currentUser ? escapeHtml(currentUser.email) : 'Локальный режим (без аккаунта)'}</div>
+              <div class="muted" id="cloud-status-text">${escapeHtml(cloudSyncStatus)}</div>
+            </div>
+            <div class="row">
+              ${currentUser ? `<button class="btn small secondary" onclick="signOutUser()">Выйти из аккаунта</button>` : `<button class="btn small" onclick="offlineGuestMode=false; render();">Войти в аккаунт</button>`}
+            </div>
           </div>
 
-          <div class="item-card">
-            <label for="set_pushTime">Время напоминания (24-часовой формат): </label>
-            <input id="set_pushTime" type="time" value="${escapeHtml(st.pushTime)}" />
-          </div>
+          ${state.settingsNotice ? `<div class="feedback-banner ${state.settingsNoticeType === 'err' ? 'feedback-err' : 'feedback-ok'}">${escapeHtml(state.settingsNotice)}</div>` : ''}
 
-          <div class="item-card">
-            <label for="set_skipDays">Напоминать при пропусках каждые (дней): </label>
-            <input id="set_skipDays" type="number" min="1" max="30" value="${Number(st.skipReminderDays)}" />
-          </div>
-
-          <div class="item-card">
-            <label for="set_wordsCount">Количество новых слов на день: </label>
-            <input id="set_wordsCount" type="number" min="1" max="20" value="${Number(st.dailyWordsCount)}" />
-          </div>
-
-          <div class="item-card">
-            <label for="set_phrasesCount">Количество новых фраз на день: </label>
-            <input id="set_phrasesCount" type="number" min="1" max="20" value="${Number(st.dailyPhrasesCount)}" />
-          </div>
-
-          <div class="item-card">
-            <label for="set_passPercent">Минимальный % правильных ответов для принятия этапа/дня (0–100): </label>
-            <input id="set_passPercent" type="number" min="0" max="100" value="${Number(st.passPercent)}" /> %
-          </div>
+          <div class="item-card"><label><input id="set_pushEnabled" type="checkbox" ${st.pushEnabled ? 'checked' : ''} /> <strong>Напоминания</strong></label></div>
+          <div class="item-card"><label>Время: <input id="set_pushTime" type="time" value="${escapeHtml(st.pushTime)}" /></label></div>
+          <div class="item-card"><label>Пропуски (дней): <input id="set_skipDays" type="number" min="1" max="30" value="${Number(st.skipReminderDays)}" /></label></div>
+          <div class="item-card"><label>Новых слов в день: <input id="set_wordsCount" type="number" min="1" max="20" value="${Number(st.dailyWordsCount)}" /></label></div>
+          <div class="item-card"><label>Новых фраз в день: <input id="set_phrasesCount" type="number" min="1" max="20" value="${Number(st.dailyPhrasesCount)}" /></label></div>
+          <div class="item-card"><label>Порог успеха (%): <input id="set_passPercent" type="number" min="0" max="100" value="${Number(st.passPercent)}" /></label></div>
 
           <div class="row">
             <button class="btn" onclick="saveSettingsFromForm()">Сохранить</button>
@@ -1982,79 +1787,58 @@
       const dailyPhrasesCount = parseInt(document.getElementById('set_phrasesCount')?.value, 10);
       const rawPct = parseInt(document.getElementById('set_passPercent')?.value, 10);
       const passPercent = Number.isNaN(rawPct) ? 100 : Math.min(100, Math.max(0, rawPct));
-
-      if (Number.isNaN(dailyWordsCount) || dailyWordsCount <= 0 || Number.isNaN(dailyPhrasesCount) || dailyPhrasesCount <= 0) {
+      if (!dailyWordsCount || !dailyPhrasesCount) {
         state.settingsNoticeType = 'err';
-        state.settingsNotice = 'Ошибка: «Количество новых слов на день» и «Количество новых фраз на день» не могут быть равны 0. Укажите значение от 1 и выше.';
+        state.settingsNotice = 'Количество слов и фраз должно быть от 1.';
         render();
         return;
       }
-
-      state.settings = {
-        pushEnabled,
-        pushTime,
-        skipReminderDays,
-        dailyWordsCount,
-        dailyPhrasesCount,
-        passPercent
-      };
-
-      if (state.mode === 'idle' && state.dayStatus === 'fresh') {
-        state.dailyMixedItems = [];
-      }
-
+      state.settings = { pushEnabled, pushTime, skipReminderDays, dailyWordsCount, dailyPhrasesCount, passPercent };
       state.settingsNoticeType = 'ok';
-      state.settingsNotice = `Сохранено: время ${pushTime}, пропуски каждые ${skipReminderDays} дн., слов — ${dailyWordsCount}, фраз — ${dailyPhrasesCount}, порог — ${passPercent}%.`;
+      state.settingsNotice = 'Настройки сохранены.';
       persistState();
       render();
     }
 
     function requestResetAllData() {
-      openConfirmModal(
-        'Действительно ли сбрасывать все данные?',
-        'Все словари, прогресс и настройки будут сброшены до стандартных значений.',
-        'reset_all_data'
-      );
+      openConfirmModal('Сбросить все данные?', 'Прогресс и словари будут очищены.', 'reset_all_data');
     }
 
     function performResetAllData() {
-      const defaults = getDefaultSettings();
+      state = getDefaultState();
       state.tab = 'settings';
-      state.dictSubtab = 'main';
-      state.songsSubtab = 'player';
-      state.dayStatus = 'fresh';
-      state.mode = 'idle';
-      state.isReplayDay = false;
-      state.quizStep = 0;
-      state.quizItems = [];
-      state.quizAnswers = {};
-      state.quizValidation = {};
-      state.quizFeedback = '';
-      state.seenWordIds = [];
-      state.seenPhraseIds = [];
-      state.generatedCounter = 0;
-      state.dailyMixedItems = [];
-      state.settings = { ...defaults };
-      state.mainDict = [];
-      state.hoveredPhraseTokenKey = null;
-      state.externalNotes = [];
-      state.notesError = '';
-      state.editingNoteId = null;
-      state.youtubeUrlInput = '';
-      state.activeSong = null;
-      state.showLyricsEditor = false;
-      state.learnedSongs = [];
-      state.openedLearnedSongId = null;
-      state.songBlocks = [];
-      state.activeStudyBlockId = null;
       state.settingsNoticeType = 'ok';
-      state.settingsNotice = 'Данные успешно сброшены до стандартных настроек (09:00, каждые 1 дн., 3 слова, 2 фразы, 100%).';
+      state.settingsNotice = 'Данные сброшены.';
       persistState();
       render();
     }
 
-    render();
-    loadExternalDictionary();
+    async function initApp() {
+      render();
+      loadExternalDictionary();
+      if (!sb) return;
+
+      const { data } = await sb.auth.getSession();
+      if (data?.session?.user) {
+        currentUser = data.session.user;
+        await loadOrBootstrapCloudState(currentUser);
+        render();
+      }
+
+      sb.auth.onAuthStateChange(async (_event, session) => {
+        const nextUser = session?.user || null;
+        const changed = (nextUser?.id || null) !== (currentUser?.id || null);
+        currentUser = nextUser;
+        if (currentUser && changed) {
+          await loadOrBootstrapCloudState(currentUser);
+        } else if (!currentUser) {
+          cloudSyncStatus = 'Не выполнен вход';
+        }
+        render();
+      });
+    }
+
+    initApp();
   </script>
 </body>
 </html>
