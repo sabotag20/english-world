@@ -331,7 +331,7 @@
         .replace(/'/g, "\\'");
     }
 
-    const BASE_WORDS = [
+    let BASE_WORDS = [
       { id: 'w1', type: 'word', en: 'awkward', tr: '/ˈɔːkwəd/', ru: 'неловкий' },
       { id: 'w2', type: 'word', en: 'reliable', tr: '/rɪˈlaɪəbl/', ru: 'надежный' },
       { id: 'w3', type: 'word', en: 'exhausted', tr: '/ɪɡˈzɔːstɪd/', ru: 'измотанный' },
@@ -377,7 +377,7 @@
       { en: 'mostly', tr: '/ˈməʊstli/', ru: 'в основном' }
     ];
 
-    const BASE_PHRASES = [
+    let BASE_PHRASES = [
       { id: 'p1', type: 'phrase', en: 'figure it out', tr: '/ˈfɪɡər ɪt aʊt/', ru: 'разобраться / понять' },
       { id: 'p2', type: 'phrase', en: 'give a heads-up', tr: '/ɡɪv ə ˈhedz ʌp/', ru: 'предупредить заранее' },
       { id: 'p3', type: 'phrase', en: 'keep in touch', tr: '/kiːp ɪn tʌtʃ/', ru: 'оставаться на связи' },
@@ -404,6 +404,24 @@
       { id: 'p24', type: 'phrase', en: 'up to you', tr: '/ʌp tə juː/', ru: 'решать тебе / на твое усмотрение' },
       { id: 'p25', type: 'phrase', en: 'come up with', tr: '/kʌm ʌp wɪð/', ru: 'придумать идею или решение' }
     ];
+
+    // Подгружаем внешний словарь ./dictionary.json, если он лежит рядом с index.html
+    async function loadExternalDictionary() {
+      try {
+        const res = await fetch('./dictionary.json', { cache: 'no-store' });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (Array.isArray(data.words) && data.words.length > 0) {
+          BASE_WORDS = data.words.slice().sort((a, b) => (a.rank || 0) - (b.rank || 0));
+        }
+        if (Array.isArray(data.phrases) && data.phrases.length > 0) {
+          BASE_PHRASES = data.phrases.slice().sort((a, b) => (a.rank || 0) - (b.rank || 0));
+        }
+        if (typeof render === 'function') render();
+      } catch (_) {
+        // Если файл не найден или страница открыта офлайн без сервера — тихо используем встроенный запас
+      }
+    }
 
     const WORD_TRANSLATIONS = {
       'i': { tr: '/aɪ/', ru: 'я' },
@@ -2036,6 +2054,7 @@
     }
 
     render();
+    loadExternalDictionary();
   </script>
 </body>
 </html>
