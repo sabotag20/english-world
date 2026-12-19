@@ -282,6 +282,15 @@
       gap: 6px;
       margin-bottom: 14px;
     }
+    .password-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .password-row input {
+      flex: 1;
+      min-width: 0;
+    }
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -335,6 +344,7 @@
     let currentUser = null;
     let offlineGuestMode = false;
     let authMode = 'login';
+    let authShowPassword = false;
     let authMessage = '';
     let authMessageType = 'err';
     let authBusy = false;
@@ -382,7 +392,9 @@
       { id: 'p2', type: 'phrase', en: 'give a heads-up', tr: '/ɡɪv ə ˈhedz ʌp/', ru: 'предупредить заранее' },
       { id: 'p3', type: 'phrase', en: 'keep in touch', tr: '/kiːp ɪn tʌtʃ/', ru: 'оставаться на связи' },
       { id: 'p4', type: 'phrase', en: 'on the same page', tr: '/ɒn ðə seɪm peɪdʒ/', ru: 'на одной волне / понимать одинаково' },
-      { id: 'p5', type: 'phrase', en: 'cut to the chase', tr: '/kʌt tə ðə tʃeɪs/', ru: 'перейти сразу к делу' }
+      { id: 'p5', type: 'phrase', en: 'cut to the chase', tr: '/kʌt tə ðə tʃeɪs/', ru: 'перейти сразу к делу' },
+      { id: 'p6', type: 'phrase', en: 'grab a bite', tr: '/ɡræb ə baɪt/', ru: 'перекусить' },
+      { id: 'p7', type: 'phrase', en: 'make sense', tr: '/meɪk sens/', ru: 'иметь смысл' }
     ];
 
     async function loadExternalDictionary() {
@@ -432,8 +444,8 @@
         pushEnabled: true,
         pushTime: '09:00',
         skipReminderDays: 1,
-        dailyWordsCount: 3,
-        dailyPhrasesCount: 2,
+        dailyWordsCount: 1,
+        dailyPhrasesCount: 1,
         passPercent: 100
       };
     }
@@ -458,10 +470,7 @@
         settings: getDefaultSettings(),
         settingsNotice: '',
         settingsNoticeType: 'ok',
-        mainDict: [
-          { id: 'init-1', en: 'grab a bite', tr: '/ɡræb ə baɪt/', ru: 'перекусить' },
-          { id: 'init-2', en: 'make sense', tr: '/meɪk sens/', ru: 'иметь смысл' }
-        ],
+        mainDict: [],
         hoveredPhraseTokenKey: null,
         dynamicWordTranslations: {},
         externalNotes: [],
@@ -582,11 +591,21 @@
           saveLocalState();
           cloudSyncStatus = 'Синхронизировано с облаком';
         } else {
+          state = getDefaultState();
+          saveLocalState();
           await syncStateToCloud();
         }
       } catch (_) {
         cloudSyncStatus = 'Локальный кэш (офлайн)';
       }
+    }
+
+    function togglePasswordVisibility() {
+      authShowPassword = !authShowPassword;
+      const pwdInput = document.getElementById('auth_password');
+      const toggleBtn = document.getElementById('auth_password_toggle');
+      if (pwdInput) pwdInput.type = authShowPassword ? 'text' : 'password';
+      if (toggleBtn) toggleBtn.textContent = authShowPassword ? 'Скрыть пароль' : 'Показать пароль';
     }
 
     async function handleAuthSubmit(e) {
@@ -618,6 +637,7 @@
           } else if (data.session) {
             currentUser = data.session.user;
             offlineGuestMode = false;
+            authShowPassword = false;
             await loadOrBootstrapCloudState(currentUser);
           } else {
             authMessageType = 'ok';
@@ -631,6 +651,7 @@
           } else if (data.user) {
             currentUser = data.user;
             offlineGuestMode = false;
+            authShowPassword = false;
             await loadOrBootstrapCloudState(currentUser);
           }
         }
@@ -650,12 +671,18 @@
     }
 
     async function signOutUser() {
+      clearTimeout(cloudSyncTimer);
       if (sb && currentUser) {
         await syncStateToCloud();
         await sb.auth.signOut();
       }
       currentUser = null;
       offlineGuestMode = false;
+      authShowPassword = false;
+      state = getDefaultState();
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (_) {}
       cloudSyncStatus = 'Не выполнен вход';
       render();
     }
@@ -667,7 +694,7 @@
       return `
         <div class="card auth-box">
           <h2>English World</h2>
-          <p class="muted">Отдельный аккаунт для каждого члена семьи: свои словари, песни, заметки и прогресс в облаке.</p>
+          <p class="muted">Прокачайте английский до нового уровня</p>
 
           <div class="subtabs" style="margin-top:14px;">
             <button type="button" class="subtab ${authMode === 'login' ? 'active' : ''}" onclick="authMode='login'; authMessage=''; render();">Вход</button>
@@ -683,7 +710,10 @@
             </div>
             <div class="field-group">
               <label for="auth_password">Пароль</label>
-              <input id="auth_password" type="password" autocomplete="${authMode === 'signup' ? 'new-password' : 'current-password'}" placeholder="Минимум 6 символов" required />
+              <div class="password-row">
+                <input id="auth_password" type="${authShowPassword ? 'text' : 'password'}" autocomplete="${authMode === 'signup' ? 'new-password' : 'current-password'}" placeholder="Минимум 6 символов" required />
+                <button class="btn small secondary" type="button" id="auth_password_toggle" onclick="togglePasswordVisibility()">${authShowPassword ? 'Скрыть пароль' : 'Показать пароль'}</button>
+              </div>
             </div>
             <div class="row" style="margin-top:16px;">
               <button class="btn" type="submit" ${authBusy ? 'disabled' : ''}>
@@ -1335,7 +1365,7 @@
         <div class="card">
           <h2>Словарь основной</h2>
           <p class="muted">Для фраз из нескольких слов наведите курсор или тапните по слову, чтобы увидеть его перевод.</p>
-          ${state.mainDict.length === 0 ? `<p class="muted">Слов пока нет.</p>` : ''}
+          ${state.mainDict.length === 0 ? `<p class="muted">Слов пока нет. Добавляйте слова и фразы во время уроков.</p>` : ''}
           ${state.mainDict.map(w => `
             <div class="item-card row" style="justify-content:space-between;">
               <div>${renderMainDictEntryText(w)} <span class="muted">${escapeHtml(w.tr)}</span> — ${escapeHtml(w.ru)}</div>
