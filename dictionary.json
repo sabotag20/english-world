@@ -1903,6 +1903,3774 @@
       "en": "dangerous",
       "tr": "/ˈdeɪndʒərəs/",
       "ru": "опасный"
+    },
+    {
+      "id": "w239",
+      "type": "word",
+      "rank": 239,
+      "en": "morning",
+      "tr": "/ˈmɔːnɪŋ/",
+      "ru": "утро"
+    },
+    {
+      "id": "w240",
+      "type": "word",
+      "rank": 240,
+      "en": "afternoon",
+      "tr": "/ˌɑːftəˈnuːn/",
+      "ru": "день / после полудня"
+    },
+    {
+      "id": "w241",
+      "type": "word",
+      "rank": 241,
+      "en": "evening",
+      "tr": "/ˈiːvnɪŋ/",
+      "ru": "вечер"
+    },
+    {
+      "id": "w242",
+      "type": "word",
+      "rank": 242,
+      "en": "night",
+      "tr": "/naɪt/",
+      "ru": "ночь"
+    },
+    {
+      "id": "w243",
+      "type": "word",
+      "rank": 243,
+      "en": "tonight",
+      "tr": "/təˈnaɪt/",
+      "ru": "сегодня вечером"
+    },
+    {
+      "id": "w244",
+      "type": "word",
+      "rank": 244,
+      "en": "weekend",
+      "tr": "/ˈwiːkend/",
+      "ru": "выходные"
+    },
+    {
+      "id": "w245",
+      "type": "word",
+      "rank": 245,
+      "en": "month",
+      "tr": "/mʌnθ/",
+      "ru": "месяц"
+    },
+    {
+      "id": "w246",
+      "type": "word",
+      "rank": 246,
+      "en": "hour",
+      "tr": "/ˈaʊər/",
+      "ru": "час"
+    },
+    {
+      "id": "w247",
+      "type": "word",
+      "rank": 247,
+      "en": "minute",
+      "tr": "/ˈmɪnɪt/",
+      "ru": "минута"
+    },
+    {
+      "id": "w248",
+      "type": "word",
+      "rank": 248,
+      "en": "second",
+      "tr": "/ˈsekənd/",
+      "ru": "секунда / второй"
+    },
+    {
+      "id": "w249",
+      "type": "word",
+      "rank": 249,
+      "en": "moment",
+      "tr": "/ˈməʊmənt/",
+      "ru": "момент"
+    },
+    {
+      "id": "w250",
+      "type": "word",
+      "rank": 250,
+      "en": "kitchen",
+      "tr": "/ˈkɪtʃɪn/",
+      "ru": "кухня"
+    },
+    {
+      "id": "w251",
+      "type": "word",
+      "rank": 251,
+      "en": "bedroom",
+      "tr": "/ˈbedruːm/",
+      "ru": "спальня"
+    },
+    {
+      "id": "w252",
+      "type": "word",
+      "rank": 252,
+      "en": "bathroom",
+      "tr": "/ˈbɑːθruːm/",
+      "ru": "ванная / туалет"
+    },
+    {
+      "id": "w253",
+      "type": "word",
+      "rank": 253,
+      "en": "door",
+      "tr": "/dɔːr/",
+      "ru": "дверь"
+    },
+    {
+      "id": "w254",
+      "type": "word",
+      "rank": 254,
+      "en": "window",
+      "tr": "/ˈwɪndəʊ/",
+      "ru": "окно"
+    },
+    {
+      "id": "w255",
+      "type": "word",
+      "rank": 255,
+      "en": "table",
+      "tr": "/ˈteɪbl/",
+      "ru": "стол"
+    },
+    {
+      "id": "w256",
+      "type": "word",
+      "rank": 256,
+      "en": "chair",
+      "tr": "/tʃeər/",
+      "ru": "стул"
+    },
+    {
+      "id": "w257",
+      "type": "word",
+      "rank": 257,
+      "en": "bed",
+      "tr": "/bed/",
+      "ru": "кровать"
+    },
+    {
+      "id": "w258",
+      "type": "word",
+      "rank": 258,
+      "en": "light",
+      "tr": "/laɪt/",
+      "ru": "свет / лёгкий"
+    },
+    {
+      "id": "w259",
+      "type": "word",
+      "rank": 259,
+      "en": "key",
+      "tr": "/kiː/",
+      "ru": "ключ / ключевой"
+    },
+    {
+      "id": "w260",
+      "type": "word",
+      "rank": 260,
+      "en": "bag",
+      "tr": "/bæɡ/",
+      "ru": "сумка / пакет"
+    },
+    {
+      "id": "w261",
+      "type": "word",
+      "rank": 261,
+      "en": "box",
+      "tr": "/bɒks/",
+      "ru": "коробка"
+    },
+    {
+      "id": "w262",
+      "type": "word",
+      "rank": 262,
+      "en": "book",
+      "tr": "/bʊk/",
+      "ru": "книга / бронировать"
+    },
+    {
+      "id": "w263",
+      "type": "word",
+      "rank": 263,
+      "en": "paper",
+      "tr": "/ˈpeɪpər/",
+      "ru": "бумага"
+    },
+    {
+      "id": "w264",
+      "type": "word",
+      "rank": 264,
+      "en": "pen",
+      "tr": "/pen/",
+      "ru": "ручка"
+    },
+    {
+      "id": "w265",
+      "type": "word",
+      "rank": 265,
+      "en": "glass",
+      "tr": "/ɡlɑːs/",
+      "ru": "стакан / стекло"
+    },
+    {
+      "id": "w266",
+      "type": "word",
+      "rank": 266,
+      "en": "cup",
+      "tr": "/kʌp/",
+      "ru": "чашка"
+    },
+    {
+      "id": "w267",
+      "type": "word",
+      "rank": 267,
+      "en": "plate",
+      "tr": "/pleɪt/",
+      "ru": "тарелка"
+    },
+    {
+      "id": "w268",
+      "type": "word",
+      "rank": 268,
+      "en": "clothes",
+      "tr": "/kləʊðz/",
+      "ru": "одежда"
+    },
+    {
+      "id": "w269",
+      "type": "word",
+      "rank": 269,
+      "en": "shirt",
+      "tr": "/ʃɜːt/",
+      "ru": "рубашка / футболка"
+    },
+    {
+      "id": "w270",
+      "type": "word",
+      "rank": 270,
+      "en": "shoes",
+      "tr": "/ʃuːz/",
+      "ru": "обувь / туфли"
+    },
+    {
+      "id": "w271",
+      "type": "word",
+      "rank": 271,
+      "en": "jacket",
+      "tr": "/ˈdʒækɪt/",
+      "ru": "куртка"
+    },
+    {
+      "id": "w272",
+      "type": "word",
+      "rank": 272,
+      "en": "watch (noun)",
+      "tr": "/wɒtʃ/",
+      "ru": "часы (наручные)"
+    },
+    {
+      "id": "w273",
+      "type": "word",
+      "rank": 273,
+      "en": "breakfast",
+      "tr": "/ˈbrekfəst/",
+      "ru": "завтрак"
+    },
+    {
+      "id": "w274",
+      "type": "word",
+      "rank": 274,
+      "en": "lunch",
+      "tr": "/lʌntʃ/",
+      "ru": "обед"
+    },
+    {
+      "id": "w275",
+      "type": "word",
+      "rank": 275,
+      "en": "dinner",
+      "tr": "/ˈdɪnər/",
+      "ru": "ужин"
+    },
+    {
+      "id": "w276",
+      "type": "word",
+      "rank": 276,
+      "en": "snack",
+      "tr": "/snæk/",
+      "ru": "перекус"
+    },
+    {
+      "id": "w277",
+      "type": "word",
+      "rank": 277,
+      "en": "meal",
+      "tr": "/miːl/",
+      "ru": "приём пищи"
+    },
+    {
+      "id": "w278",
+      "type": "word",
+      "rank": 278,
+      "en": "tea",
+      "tr": "/tiː/",
+      "ru": "чай"
+    },
+    {
+      "id": "w279",
+      "type": "word",
+      "rank": 279,
+      "en": "milk",
+      "tr": "/mɪlk/",
+      "ru": "молоко"
+    },
+    {
+      "id": "w280",
+      "type": "word",
+      "rank": 280,
+      "en": "bread",
+      "tr": "/bred/",
+      "ru": "хлеб"
+    },
+    {
+      "id": "w281",
+      "type": "word",
+      "rank": 281,
+      "en": "meat",
+      "tr": "/miːt/",
+      "ru": "мясо"
+    },
+    {
+      "id": "w282",
+      "type": "word",
+      "rank": 282,
+      "en": "chicken",
+      "tr": "/ˈtʃɪkɪn/",
+      "ru": "курица"
+    },
+    {
+      "id": "w283",
+      "type": "word",
+      "rank": 283,
+      "en": "fish",
+      "tr": "/fɪʃ/",
+      "ru": "рыба"
+    },
+    {
+      "id": "w284",
+      "type": "word",
+      "rank": 284,
+      "en": "egg",
+      "tr": "/eɡ/",
+      "ru": "яйцо"
+    },
+    {
+      "id": "w285",
+      "type": "word",
+      "rank": 285,
+      "en": "fruit",
+      "tr": "/fruːt/",
+      "ru": "фрукт"
+    },
+    {
+      "id": "w286",
+      "type": "word",
+      "rank": 286,
+      "en": "sugar",
+      "tr": "/ˈʃʊɡər/",
+      "ru": "сахар"
+    },
+    {
+      "id": "w287",
+      "type": "word",
+      "rank": 287,
+      "en": "salt",
+      "tr": "/sɔːlt/",
+      "ru": "соль"
+    },
+    {
+      "id": "w288",
+      "type": "word",
+      "rank": 288,
+      "en": "hungry",
+      "tr": "/ˈhʌŋɡri/",
+      "ru": "голодный"
+    },
+    {
+      "id": "w289",
+      "type": "word",
+      "rank": 289,
+      "en": "thirsty",
+      "tr": "/ˈθɜːsti/",
+      "ru": "испытывающий жажду"
+    },
+    {
+      "id": "w290",
+      "type": "word",
+      "rank": 290,
+      "en": "delicious",
+      "tr": "/dɪˈlɪʃəs/",
+      "ru": "вкусный"
+    },
+    {
+      "id": "w291",
+      "type": "word",
+      "rank": 291,
+      "en": "fresh",
+      "tr": "/freʃ/",
+      "ru": "свежий"
+    },
+    {
+      "id": "w292",
+      "type": "word",
+      "rank": 292,
+      "en": "sweet",
+      "tr": "/swiːt/",
+      "ru": "сладкий / милый"
+    },
+    {
+      "id": "w293",
+      "type": "word",
+      "rank": 293,
+      "en": "bill",
+      "tr": "/bɪl/",
+      "ru": "счёт / купюра"
+    },
+    {
+      "id": "w294",
+      "type": "word",
+      "rank": 294,
+      "en": "tip",
+      "tr": "/tɪp/",
+      "ru": "чаевые / совет"
+    },
+    {
+      "id": "w295",
+      "type": "word",
+      "rank": 295,
+      "en": "order",
+      "tr": "/ˈɔːdər/",
+      "ru": "заказ / заказывать"
+    },
+    {
+      "id": "w296",
+      "type": "word",
+      "rank": 296,
+      "en": "office",
+      "tr": "/ˈɒfɪs/",
+      "ru": "офис"
+    },
+    {
+      "id": "w297",
+      "type": "word",
+      "rank": 297,
+      "en": "company",
+      "tr": "/ˈkʌmpəni/",
+      "ru": "компания"
+    },
+    {
+      "id": "w298",
+      "type": "word",
+      "rank": 298,
+      "en": "business",
+      "tr": "/ˈbɪznəs/",
+      "ru": "бизнес / дело"
+    },
+    {
+      "id": "w299",
+      "type": "word",
+      "rank": 299,
+      "en": "boss",
+      "tr": "/bɒs/",
+      "ru": "начальник"
+    },
+    {
+      "id": "w300",
+      "type": "word",
+      "rank": 300,
+      "en": "team",
+      "tr": "/tiːm/",
+      "ru": "команда"
+    },
+    {
+      "id": "w301",
+      "type": "word",
+      "rank": 301,
+      "en": "meeting",
+      "tr": "/ˈmiːtɪŋ/",
+      "ru": "встреча / совещание"
+    },
+    {
+      "id": "w302",
+      "type": "word",
+      "rank": 302,
+      "en": "task",
+      "tr": "/tɑːsk/",
+      "ru": "задача"
+    },
+    {
+      "id": "w303",
+      "type": "word",
+      "rank": 303,
+      "en": "project",
+      "tr": "/ˈprɒdʒekt/",
+      "ru": "проект"
+    },
+    {
+      "id": "w304",
+      "type": "word",
+      "rank": 304,
+      "en": "goal",
+      "tr": "/ɡəʊl/",
+      "ru": "цель"
+    },
+    {
+      "id": "w305",
+      "type": "word",
+      "rank": 305,
+      "en": "result",
+      "tr": "/rɪˈzʌlt/",
+      "ru": "результат"
+    },
+    {
+      "id": "w306",
+      "type": "word",
+      "rank": 306,
+      "en": "success",
+      "tr": "/səkˈses/",
+      "ru": "успех"
+    },
+    {
+      "id": "w307",
+      "type": "word",
+      "rank": 307,
+      "en": "mistake",
+      "tr": "/mɪˈsteɪk/",
+      "ru": "ошибка"
+    },
+    {
+      "id": "w308",
+      "type": "word",
+      "rank": 308,
+      "en": "issue",
+      "tr": "/ˈɪʃuː/",
+      "ru": "вопрос / проблема"
+    },
+    {
+      "id": "w309",
+      "type": "word",
+      "rank": 309,
+      "en": "email",
+      "tr": "/ˈiːmeɪl/",
+      "ru": "электронное письмо"
+    },
+    {
+      "id": "w310",
+      "type": "word",
+      "rank": 310,
+      "en": "message",
+      "tr": "/ˈmesɪdʒ/",
+      "ru": "сообщение"
+    },
+    {
+      "id": "w311",
+      "type": "word",
+      "rank": 311,
+      "en": "laptop",
+      "tr": "/ˈlæptɒp/",
+      "ru": "ноутбук"
+    },
+    {
+      "id": "w312",
+      "type": "word",
+      "rank": 312,
+      "en": "screen",
+      "tr": "/skriːn/",
+      "ru": "экран"
+    },
+    {
+      "id": "w313",
+      "type": "word",
+      "rank": 313,
+      "en": "password",
+      "tr": "/ˈpɑːswɜːd/",
+      "ru": "пароль"
+    },
+    {
+      "id": "w314",
+      "type": "word",
+      "rank": 314,
+      "en": "link",
+      "tr": "/lɪŋk/",
+      "ru": "ссылка"
+    },
+    {
+      "id": "w315",
+      "type": "word",
+      "rank": 315,
+      "en": "app",
+      "tr": "/æp/",
+      "ru": "приложение"
+    },
+    {
+      "id": "w316",
+      "type": "word",
+      "rank": 316,
+      "en": "file",
+      "tr": "/faɪl/",
+      "ru": "файл"
+    },
+    {
+      "id": "w317",
+      "type": "word",
+      "rank": 317,
+      "en": "internet",
+      "tr": "/ˈɪntənet/",
+      "ru": "интернет"
+    },
+    {
+      "id": "w318",
+      "type": "word",
+      "rank": 318,
+      "en": "update",
+      "tr": "/ˌʌpˈdeɪt/",
+      "ru": "обновление / обновлять"
+    },
+    {
+      "id": "w319",
+      "type": "word",
+      "rank": 319,
+      "en": "download",
+      "tr": "/ˌdaʊnˈləʊd/",
+      "ru": "скачивать"
+    },
+    {
+      "id": "w320",
+      "type": "word",
+      "rank": 320,
+      "en": "upload",
+      "tr": "/ˌʌpˈləʊd/",
+      "ru": "загружать"
+    },
+    {
+      "id": "w321",
+      "type": "word",
+      "rank": 321,
+      "en": "search",
+      "tr": "/sɜːtʃ/",
+      "ru": "поиск / искать"
+    },
+    {
+      "id": "w322",
+      "type": "word",
+      "rank": 322,
+      "en": "school",
+      "tr": "/skuːl/",
+      "ru": "школа"
+    },
+    {
+      "id": "w323",
+      "type": "word",
+      "rank": 323,
+      "en": "class",
+      "tr": "/klɑːs/",
+      "ru": "класс / занятие"
+    },
+    {
+      "id": "w324",
+      "type": "word",
+      "rank": 324,
+      "en": "lesson",
+      "tr": "/ˈlesn/",
+      "ru": "урок"
+    },
+    {
+      "id": "w325",
+      "type": "word",
+      "rank": 325,
+      "en": "teacher",
+      "tr": "/ˈtiːtʃər/",
+      "ru": "учитель"
+    },
+    {
+      "id": "w326",
+      "type": "word",
+      "rank": 326,
+      "en": "student",
+      "tr": "/ˈstjuːdnt/",
+      "ru": "студент / ученик"
+    },
+    {
+      "id": "w327",
+      "type": "word",
+      "rank": 327,
+      "en": "test",
+      "tr": "/test/",
+      "ru": "тест / проверять"
+    },
+    {
+      "id": "w328",
+      "type": "word",
+      "rank": 328,
+      "en": "study",
+      "tr": "/ˈstʌdi/",
+      "ru": "учиться / изучать"
+    },
+    {
+      "id": "w329",
+      "type": "word",
+      "rank": 329,
+      "en": "practice",
+      "tr": "/ˈpræktɪs/",
+      "ru": "практика / практиковать"
+    },
+    {
+      "id": "w330",
+      "type": "word",
+      "rank": 330,
+      "en": "shop",
+      "tr": "/ʃɒp/",
+      "ru": "магазин"
+    },
+    {
+      "id": "w331",
+      "type": "word",
+      "rank": 331,
+      "en": "store",
+      "tr": "/stɔːr/",
+      "ru": "магазин / хранить"
+    },
+    {
+      "id": "w332",
+      "type": "word",
+      "rank": 332,
+      "en": "market",
+      "tr": "/ˈmɑːkɪt/",
+      "ru": "рынок"
+    },
+    {
+      "id": "w333",
+      "type": "word",
+      "rank": 333,
+      "en": "price",
+      "tr": "/praɪs/",
+      "ru": "цена"
+    },
+    {
+      "id": "w334",
+      "type": "word",
+      "rank": 334,
+      "en": "cash",
+      "tr": "/kæʃ/",
+      "ru": "наличные"
+    },
+    {
+      "id": "w335",
+      "type": "word",
+      "rank": 335,
+      "en": "card",
+      "tr": "/kɑːd/",
+      "ru": "карта"
+    },
+    {
+      "id": "w336",
+      "type": "word",
+      "rank": 336,
+      "en": "discount",
+      "tr": "/ˈdɪskaʊnt/",
+      "ru": "скидка"
+    },
+    {
+      "id": "w337",
+      "type": "word",
+      "rank": 337,
+      "en": "size",
+      "tr": "/saɪz/",
+      "ru": "размер"
+    },
+    {
+      "id": "w338",
+      "type": "word",
+      "rank": 338,
+      "en": "choice",
+      "tr": "/tʃɔɪs/",
+      "ru": "выбор"
+    },
+    {
+      "id": "w339",
+      "type": "word",
+      "rank": 339,
+      "en": "trip",
+      "tr": "/trɪp/",
+      "ru": "поездка"
+    },
+    {
+      "id": "w340",
+      "type": "word",
+      "rank": 340,
+      "en": "airport",
+      "tr": "/ˈeəpɔːt/",
+      "ru": "аэропорт"
+    },
+    {
+      "id": "w341",
+      "type": "word",
+      "rank": 341,
+      "en": "flight",
+      "tr": "/flaɪt/",
+      "ru": "рейс / полёт"
+    },
+    {
+      "id": "w342",
+      "type": "word",
+      "rank": 342,
+      "en": "ticket",
+      "tr": "/ˈtɪkɪt/",
+      "ru": "билет"
+    },
+    {
+      "id": "w343",
+      "type": "word",
+      "rank": 343,
+      "en": "hotel",
+      "tr": "/həʊˈtel/",
+      "ru": "отель"
+    },
+    {
+      "id": "w344",
+      "type": "word",
+      "rank": 344,
+      "en": "bus",
+      "tr": "/bʌs/",
+      "ru": "автобус"
+    },
+    {
+      "id": "w345",
+      "type": "word",
+      "rank": 345,
+      "en": "train",
+      "tr": "/treɪn/",
+      "ru": "поезд"
+    },
+    {
+      "id": "w346",
+      "type": "word",
+      "rank": 346,
+      "en": "road",
+      "tr": "/rəʊd/",
+      "ru": "дорога"
+    },
+    {
+      "id": "w347",
+      "type": "word",
+      "rank": 347,
+      "en": "map",
+      "tr": "/mæp/",
+      "ru": "карта (местности)"
+    },
+    {
+      "id": "w348",
+      "type": "word",
+      "rank": 348,
+      "en": "left",
+      "tr": "/left/",
+      "ru": "лево / налево"
+    },
+    {
+      "id": "w349",
+      "type": "word",
+      "rank": 349,
+      "en": "close (adj)",
+      "tr": "/kləʊs/",
+      "ru": "близкий / близко"
+    },
+    {
+      "id": "w350",
+      "type": "word",
+      "rank": 350,
+      "en": "far",
+      "tr": "/fɑːr/",
+      "ru": "далёкий / далеко"
+    },
+    {
+      "id": "w351",
+      "type": "word",
+      "rank": 351,
+      "en": "weather",
+      "tr": "/ˈweðər/",
+      "ru": "погода"
+    },
+    {
+      "id": "w352",
+      "type": "word",
+      "rank": 352,
+      "en": "rain",
+      "tr": "/reɪn/",
+      "ru": "дождь"
+    },
+    {
+      "id": "w353",
+      "type": "word",
+      "rank": 353,
+      "en": "sun",
+      "tr": "/sʌn/",
+      "ru": "солнце"
+    },
+    {
+      "id": "w354",
+      "type": "word",
+      "rank": 354,
+      "en": "wind",
+      "tr": "/wɪnd/",
+      "ru": "ветер"
+    },
+    {
+      "id": "w355",
+      "type": "word",
+      "rank": 355,
+      "en": "snow",
+      "tr": "/snəʊ/",
+      "ru": "снег"
+    },
+    {
+      "id": "w356",
+      "type": "word",
+      "rank": 356,
+      "en": "close",
+      "tr": "/kləʊz/",
+      "ru": "закрывать"
+    },
+    {
+      "id": "w357",
+      "type": "word",
+      "rank": 357,
+      "en": "push",
+      "tr": "/pʊʃ/",
+      "ru": "толкать"
+    },
+    {
+      "id": "w358",
+      "type": "word",
+      "rank": 358,
+      "en": "carry",
+      "tr": "/ˈkæri/",
+      "ru": "нести / переносить"
+    },
+    {
+      "id": "w359",
+      "type": "word",
+      "rank": 359,
+      "en": "hold on",
+      "tr": "/həʊld ɒn/",
+      "ru": "подожди"
+    },
+    {
+      "id": "w360",
+      "type": "word",
+      "rank": 360,
+      "en": "drop",
+      "tr": "/drɒp/",
+      "ru": "ронять / заезжать"
+    },
+    {
+      "id": "w361",
+      "type": "word",
+      "rank": 361,
+      "en": "catch",
+      "tr": "/kætʃ/",
+      "ru": "ловить / успевать"
+    },
+    {
+      "id": "w362",
+      "type": "word",
+      "rank": 362,
+      "en": "throw",
+      "tr": "/θrəʊ/",
+      "ru": "бросать"
+    },
+    {
+      "id": "w363",
+      "type": "word",
+      "rank": 363,
+      "en": "hit",
+      "tr": "/hɪt/",
+      "ru": "ударять / попадать"
+    },
+    {
+      "id": "w364",
+      "type": "word",
+      "rank": 364,
+      "en": "hurry",
+      "tr": "/ˈhʌri/",
+      "ru": "спешить / торопиться"
+    },
+    {
+      "id": "w365",
+      "type": "word",
+      "rank": 365,
+      "en": "rest",
+      "tr": "/rest/",
+      "ru": "отдых / отдыхать"
+    },
+    {
+      "id": "w366",
+      "type": "word",
+      "rank": 366,
+      "en": "laugh",
+      "tr": "/lɑːf/",
+      "ru": "смеяться"
+    },
+    {
+      "id": "w367",
+      "type": "word",
+      "rank": 367,
+      "en": "smile",
+      "tr": "/smaɪl/",
+      "ru": "улыбаться"
+    },
+    {
+      "id": "w368",
+      "type": "word",
+      "rank": 368,
+      "en": "cry",
+      "tr": "/kraɪ/",
+      "ru": "плакать / кричать"
+    },
+    {
+      "id": "w369",
+      "type": "word",
+      "rank": 369,
+      "en": "shout",
+      "tr": "/ʃaʊt/",
+      "ru": "кричать"
+    },
+    {
+      "id": "w370",
+      "type": "word",
+      "rank": 370,
+      "en": "whisper",
+      "tr": "/ˈwɪspər/",
+      "ru": "шептать"
+    },
+    {
+      "id": "w371",
+      "type": "word",
+      "rank": 371,
+      "en": "promise",
+      "tr": "/ˈprɒmɪs/",
+      "ru": "обещать / обещание"
+    },
+    {
+      "id": "w372",
+      "type": "word",
+      "rank": 372,
+      "en": "hope",
+      "tr": "/həʊp/",
+      "ru": "надеяться / надежда"
+    },
+    {
+      "id": "w373",
+      "type": "word",
+      "rank": 373,
+      "en": "wish",
+      "tr": "/wɪʃ/",
+      "ru": "желать / желание"
+    },
+    {
+      "id": "w374",
+      "type": "word",
+      "rank": 374,
+      "en": "trust",
+      "tr": "/trʌst/",
+      "ru": "доверять / доверие"
+    },
+    {
+      "id": "w375",
+      "type": "word",
+      "rank": 375,
+      "en": "doubt",
+      "tr": "/daʊt/",
+      "ru": "сомневаться / сомнение"
+    },
+    {
+      "id": "w376",
+      "type": "word",
+      "rank": 376,
+      "en": "guess",
+      "tr": "/ɡes/",
+      "ru": "угадывать / предполагать"
+    },
+    {
+      "id": "w377",
+      "type": "word",
+      "rank": 377,
+      "en": "suppose",
+      "tr": "/səˈpəʊz/",
+      "ru": "полагать / предполагать"
+    },
+    {
+      "id": "w378",
+      "type": "word",
+      "rank": 378,
+      "en": "notice",
+      "tr": "/ˈnəʊtɪs/",
+      "ru": "замечать"
+    },
+    {
+      "id": "w379",
+      "type": "word",
+      "rank": 379,
+      "en": "realize",
+      "tr": "/ˈrɪəlaɪz/",
+      "ru": "осознавать / понимать"
+    },
+    {
+      "id": "w380",
+      "type": "word",
+      "rank": 380,
+      "en": "recognize",
+      "tr": "/ˈrekəɡnaɪz/",
+      "ru": "узнавать (кого-то/что-то)"
+    },
+    {
+      "id": "w381",
+      "type": "word",
+      "rank": 381,
+      "en": "care",
+      "tr": "/keər/",
+      "ru": "заботиться / волновать"
+    },
+    {
+      "id": "w382",
+      "type": "word",
+      "rank": 382,
+      "en": "mind",
+      "tr": "/maɪnd/",
+      "ru": "возражать / разум"
+    },
+    {
+      "id": "w383",
+      "type": "word",
+      "rank": 383,
+      "en": "miss",
+      "tr": "/mɪs/",
+      "ru": "скучать / пропускать"
+    },
+    {
+      "id": "w384",
+      "type": "word",
+      "rank": 384,
+      "en": "prefer",
+      "tr": "/prɪˈfɜːr/",
+      "ru": "предпочитать"
+    },
+    {
+      "id": "w385",
+      "type": "word",
+      "rank": 385,
+      "en": "enjoy",
+      "tr": "/ɪnˈdʒɔɪ/",
+      "ru": "наслаждаться"
+    },
+    {
+      "id": "w386",
+      "type": "word",
+      "rank": 386,
+      "en": "hate",
+      "tr": "/heɪt/",
+      "ru": "ненавидеть"
+    },
+    {
+      "id": "w387",
+      "type": "word",
+      "rank": 387,
+      "en": "hurt",
+      "tr": "/hɜːt/",
+      "ru": "болеть / ранить"
+    },
+    {
+      "id": "w388",
+      "type": "word",
+      "rank": 388,
+      "en": "avoid",
+      "tr": "/əˈvɔɪd/",
+      "ru": "избегать"
+    },
+    {
+      "id": "w389",
+      "type": "word",
+      "rank": 389,
+      "en": "cancel",
+      "tr": "/ˈkænsl/",
+      "ru": "отменять"
+    },
+    {
+      "id": "w390",
+      "type": "word",
+      "rank": 390,
+      "en": "confirm",
+      "tr": "/kənˈfɜːm/",
+      "ru": "подтверждать"
+    },
+    {
+      "id": "w391",
+      "type": "word",
+      "rank": 391,
+      "en": "reply",
+      "tr": "/rɪˈplaɪ/",
+      "ru": "отвечать (на сообщение)"
+    },
+    {
+      "id": "w392",
+      "type": "word",
+      "rank": 392,
+      "en": "repeat",
+      "tr": "/rɪˈpiːt/",
+      "ru": "повторять"
+    },
+    {
+      "id": "w393",
+      "type": "word",
+      "rank": 393,
+      "en": "translate",
+      "tr": "/trænsˈleɪt/",
+      "ru": "переводить (язык)"
+    },
+    {
+      "id": "w394",
+      "type": "word",
+      "rank": 394,
+      "en": "borrow",
+      "tr": "/ˈbɒrəʊ/",
+      "ru": "одалживать (брать взаймы)"
+    },
+    {
+      "id": "w395",
+      "type": "word",
+      "rank": 395,
+      "en": "lend",
+      "tr": "/lend/",
+      "ru": "одалживать (давать взаймы)"
+    },
+    {
+      "id": "w396",
+      "type": "word",
+      "rank": 396,
+      "en": "rent",
+      "tr": "/rent/",
+      "ru": "арендовать"
+    },
+    {
+      "id": "w397",
+      "type": "word",
+      "rank": 397,
+      "en": "invite",
+      "tr": "/ɪnˈvaɪt/",
+      "ru": "приглашать"
+    },
+    {
+      "id": "w398",
+      "type": "word",
+      "rank": 398,
+      "en": "join",
+      "tr": "/dʒɔɪn/",
+      "ru": "присоединяться"
+    },
+    {
+      "id": "w399",
+      "type": "word",
+      "rank": 399,
+      "en": "visit",
+      "tr": "/ˈvɪzɪt/",
+      "ru": "посещать / навещать"
+    },
+    {
+      "id": "w400",
+      "type": "word",
+      "rank": 400,
+      "en": "return",
+      "tr": "/rɪˈtɜːn/",
+      "ru": "возвращать / возвращаться"
+    },
+    {
+      "id": "w401",
+      "type": "word",
+      "rank": 401,
+      "en": "arrive",
+      "tr": "/əˈraɪv/",
+      "ru": "прибывать / приезжать"
+    },
+    {
+      "id": "w402",
+      "type": "word",
+      "rank": 402,
+      "en": "enter",
+      "tr": "/ˈentər/",
+      "ru": "входить"
+    },
+    {
+      "id": "w403",
+      "type": "word",
+      "rank": 403,
+      "en": "exit",
+      "tr": "/ˈeksɪt/",
+      "ru": "выходить / выход"
+    },
+    {
+      "id": "w404",
+      "type": "word",
+      "rank": 404,
+      "en": "touch",
+      "tr": "/tʌtʃ/",
+      "ru": "трогать / касаться"
+    },
+    {
+      "id": "w405",
+      "type": "word",
+      "rank": 405,
+      "en": "wear",
+      "tr": "/weər/",
+      "ru": "носить (одежду)"
+    },
+    {
+      "id": "w406",
+      "type": "word",
+      "rank": 406,
+      "en": "wash",
+      "tr": "/wɒʃ/",
+      "ru": "мыть / стирать"
+    },
+    {
+      "id": "w407",
+      "type": "word",
+      "rank": 407,
+      "en": "cook",
+      "tr": "/kʊk/",
+      "ru": "готовить (еду)"
+    },
+    {
+      "id": "w408",
+      "type": "word",
+      "rank": 408,
+      "en": "sound",
+      "tr": "/saʊnd/",
+      "ru": "звук / звучать"
+    },
+    {
+      "id": "w409",
+      "type": "word",
+      "rank": 409,
+      "en": "smell",
+      "tr": "/smel/",
+      "ru": "запах / пахнуть"
+    },
+    {
+      "id": "w410",
+      "type": "word",
+      "rank": 410,
+      "en": "taste",
+      "tr": "/teɪst/",
+      "ru": "вкус / пробовать на вкус"
+    },
+    {
+      "id": "w411",
+      "type": "word",
+      "rank": 411,
+      "en": "quick",
+      "tr": "/kwɪk/",
+      "ru": "быстрый"
+    },
+    {
+      "id": "w412",
+      "type": "word",
+      "rank": 412,
+      "en": "slowly",
+      "tr": "/ˈsləʊli/",
+      "ru": "медленно"
+    },
+    {
+      "id": "w413",
+      "type": "word",
+      "rank": 413,
+      "en": "empty",
+      "tr": "/ˈempti/",
+      "ru": "пустой"
+    },
+    {
+      "id": "w414",
+      "type": "word",
+      "rank": 414,
+      "en": "full",
+      "tr": "/fʊl/",
+      "ru": "полный / сытый"
+    },
+    {
+      "id": "w415",
+      "type": "word",
+      "rank": 415,
+      "en": "heavy",
+      "tr": "/ˈhevi/",
+      "ru": "тяжёлый"
+    },
+    {
+      "id": "w416",
+      "type": "word",
+      "rank": 416,
+      "en": "soft",
+      "tr": "/sɒft/",
+      "ru": "мягкий"
+    },
+    {
+      "id": "w417",
+      "type": "word",
+      "rank": 417,
+      "en": "strong",
+      "tr": "/strɒŋ/",
+      "ru": "сильный"
+    },
+    {
+      "id": "w418",
+      "type": "word",
+      "rank": 418,
+      "en": "weak",
+      "tr": "/wiːk/",
+      "ru": "слабый"
+    },
+    {
+      "id": "w419",
+      "type": "word",
+      "rank": 419,
+      "en": "tall",
+      "tr": "/tɔːl/",
+      "ru": "высокий"
+    },
+    {
+      "id": "w420",
+      "type": "word",
+      "rank": 420,
+      "en": "short",
+      "tr": "/ʃɔːt/",
+      "ru": "короткий / низкий"
+    },
+    {
+      "id": "w421",
+      "type": "word",
+      "rank": 421,
+      "en": "long",
+      "tr": "/lɒŋ/",
+      "ru": "длинный / долгий"
+    },
+    {
+      "id": "w422",
+      "type": "word",
+      "rank": 422,
+      "en": "wide",
+      "tr": "/waɪd/",
+      "ru": "широкий"
+    },
+    {
+      "id": "w423",
+      "type": "word",
+      "rank": 423,
+      "en": "deep",
+      "tr": "/diːp/",
+      "ru": "глубокий"
+    },
+    {
+      "id": "w424",
+      "type": "word",
+      "rank": 424,
+      "en": "high",
+      "tr": "/haɪ/",
+      "ru": "высокий"
+    },
+    {
+      "id": "w425",
+      "type": "word",
+      "rank": 425,
+      "en": "low",
+      "tr": "/ləʊ/",
+      "ru": "низкий"
+    },
+    {
+      "id": "w426",
+      "type": "word",
+      "rank": 426,
+      "en": "dark",
+      "tr": "/dɑːk/",
+      "ru": "тёмный"
+    },
+    {
+      "id": "w427",
+      "type": "word",
+      "rank": 427,
+      "en": "bright",
+      "tr": "/braɪt/",
+      "ru": "яркий"
+    },
+    {
+      "id": "w428",
+      "type": "word",
+      "rank": 428,
+      "en": "beautiful",
+      "tr": "/ˈbjuːtɪfl/",
+      "ru": "красивый"
+    },
+    {
+      "id": "w429",
+      "type": "word",
+      "rank": 429,
+      "en": "ugly",
+      "tr": "/ˈʌɡli/",
+      "ru": "некрасивый"
+    },
+    {
+      "id": "w430",
+      "type": "word",
+      "rank": 430,
+      "en": "simple",
+      "tr": "/ˈsɪmpl/",
+      "ru": "простой"
+    },
+    {
+      "id": "w431",
+      "type": "word",
+      "rank": 431,
+      "en": "complicated",
+      "tr": "/ˈkɒmplɪkeɪtɪd/",
+      "ru": "сложный / запутанный"
+    },
+    {
+      "id": "w432",
+      "type": "word",
+      "rank": 432,
+      "en": "strange",
+      "tr": "/streɪndʒ/",
+      "ru": "странный"
+    },
+    {
+      "id": "w433",
+      "type": "word",
+      "rank": 433,
+      "en": "normal",
+      "tr": "/ˈnɔːml/",
+      "ru": "нормальный"
+    },
+    {
+      "id": "w434",
+      "type": "word",
+      "rank": 434,
+      "en": "special",
+      "tr": "/ˈspeʃl/",
+      "ru": "особенный"
+    },
+    {
+      "id": "w435",
+      "type": "word",
+      "rank": 435,
+      "en": "available",
+      "tr": "/əˈveɪləbl/",
+      "ru": "доступный / свободный"
+    },
+    {
+      "id": "w436",
+      "type": "word",
+      "rank": 436,
+      "en": "necessary",
+      "tr": "/ˈnesəsəri/",
+      "ru": "необходимый"
+    },
+    {
+      "id": "w437",
+      "type": "word",
+      "rank": 437,
+      "en": "useful",
+      "tr": "/ˈjuːsfl/",
+      "ru": "полезный"
+    },
+    {
+      "id": "w438",
+      "type": "word",
+      "rank": 438,
+      "en": "useless",
+      "tr": "/ˈjuːsləs/",
+      "ru": "бесполезный"
+    },
+    {
+      "id": "w439",
+      "type": "word",
+      "rank": 439,
+      "en": "careful",
+      "tr": "/ˈkeəfl/",
+      "ru": "осторожный / внимательный"
+    },
+    {
+      "id": "w440",
+      "type": "word",
+      "rank": 440,
+      "en": "angry",
+      "tr": "/ˈæŋɡri/",
+      "ru": "злой / сердитый"
+    },
+    {
+      "id": "w441",
+      "type": "word",
+      "rank": 441,
+      "en": "sad",
+      "tr": "/sæd/",
+      "ru": "грустный"
+    },
+    {
+      "id": "w442",
+      "type": "word",
+      "rank": 442,
+      "en": "upset",
+      "tr": "/ʌpˈset/",
+      "ru": "расстроенный"
+    },
+    {
+      "id": "w443",
+      "type": "word",
+      "rank": 443,
+      "en": "nervous",
+      "tr": "/ˈnɜːvəs/",
+      "ru": "нервный"
+    },
+    {
+      "id": "w444",
+      "type": "word",
+      "rank": 444,
+      "en": "proud",
+      "tr": "/praʊd/",
+      "ru": "гордый"
+    },
+    {
+      "id": "w445",
+      "type": "word",
+      "rank": 445,
+      "en": "confident",
+      "tr": "/ˈkɒnfɪdənt/",
+      "ru": "уверенный"
+    },
+    {
+      "id": "w446",
+      "type": "word",
+      "rank": 446,
+      "en": "lucky",
+      "tr": "/ˈlʌki/",
+      "ru": "удачливый / везучий"
+    },
+    {
+      "id": "w447",
+      "type": "word",
+      "rank": 447,
+      "en": "unfair",
+      "tr": "/ˌʌnˈfeər/",
+      "ru": "несправедливый"
+    },
+    {
+      "id": "w448",
+      "type": "word",
+      "rank": 448,
+      "en": "perfect",
+      "tr": "/ˈpɜːfɪkt/",
+      "ru": "идеальный"
+    },
+    {
+      "id": "w449",
+      "type": "word",
+      "rank": 449,
+      "en": "terrible",
+      "tr": "/ˈterəbl/",
+      "ru": "ужасный"
+    },
+    {
+      "id": "w450",
+      "type": "word",
+      "rank": 450,
+      "en": "amazing",
+      "tr": "/əˈmeɪzɪŋ/",
+      "ru": "потрясающий / удивительный"
+    },
+    {
+      "id": "w451",
+      "type": "word",
+      "rank": 451,
+      "en": "boring",
+      "tr": "/ˈbɔːrɪŋ/",
+      "ru": "скучный"
+    },
+    {
+      "id": "w452",
+      "type": "word",
+      "rank": 452,
+      "en": "interesting",
+      "tr": "/ˈɪntrəstɪŋ/",
+      "ru": "интересный"
+    },
+    {
+      "id": "w453",
+      "type": "word",
+      "rank": 453,
+      "en": "serious",
+      "tr": "/ˈsɪəriəs/",
+      "ru": "серьёзный"
+    },
+    {
+      "id": "w454",
+      "type": "word",
+      "rank": 454,
+      "en": "kind",
+      "tr": "/kaɪnd/",
+      "ru": "добрый / вид"
+    },
+    {
+      "id": "w455",
+      "type": "word",
+      "rank": 455,
+      "en": "friendly",
+      "tr": "/ˈfrendli/",
+      "ru": "дружелюбный"
+    },
+    {
+      "id": "w456",
+      "type": "word",
+      "rank": 456,
+      "en": "probably",
+      "tr": "/ˈprɒbəbli/",
+      "ru": "вероятно / скорее всего"
+    },
+    {
+      "id": "w457",
+      "type": "word",
+      "rank": 457,
+      "en": "definitely",
+      "tr": "/ˈdefɪnətli/",
+      "ru": "определённо / точно"
+    },
+    {
+      "id": "w458",
+      "type": "word",
+      "rank": 458,
+      "en": "especially",
+      "tr": "/ɪˈspeʃəli/",
+      "ru": "особенно"
+    },
+    {
+      "id": "w459",
+      "type": "word",
+      "rank": 459,
+      "en": "suddenly",
+      "tr": "/ˈsʌdənli/",
+      "ru": "внезапно"
+    },
+    {
+      "id": "w460",
+      "type": "word",
+      "rank": 460,
+      "en": "completely",
+      "tr": "/kəmˈpliːtli/",
+      "ru": "полностью"
+    },
+    {
+      "id": "w461",
+      "type": "word",
+      "rank": 461,
+      "en": "finally",
+      "tr": "/ˈfaɪnəli/",
+      "ru": "наконец-то"
+    },
+    {
+      "id": "w462",
+      "type": "word",
+      "rank": 462,
+      "en": "quickly",
+      "tr": "/ˈkwɪkli/",
+      "ru": "быстро"
+    },
+    {
+      "id": "w463",
+      "type": "word",
+      "rank": 463,
+      "en": "easily",
+      "tr": "/ˈiːzəli/",
+      "ru": "легко"
+    },
+    {
+      "id": "w464",
+      "type": "word",
+      "rank": 464,
+      "en": "honestly",
+      "tr": "/ˈɒnɪstli/",
+      "ru": "честно говоря"
+    },
+    {
+      "id": "w465",
+      "type": "word",
+      "rank": 465,
+      "en": "basically",
+      "tr": "/ˈbeɪsɪkli/",
+      "ru": "по сути / в основном"
+    },
+    {
+      "id": "w466",
+      "type": "word",
+      "rank": 466,
+      "en": "literally",
+      "tr": "/ˈlɪtərəli/",
+      "ru": "буквально"
+    },
+    {
+      "id": "w467",
+      "type": "word",
+      "rank": 467,
+      "en": "man",
+      "tr": "/mæn/",
+      "ru": "мужчина"
+    },
+    {
+      "id": "w468",
+      "type": "word",
+      "rank": 468,
+      "en": "woman",
+      "tr": "/ˈwʊmən/",
+      "ru": "женщина"
+    },
+    {
+      "id": "w469",
+      "type": "word",
+      "rank": 469,
+      "en": "child",
+      "tr": "/tʃaɪld/",
+      "ru": "ребёнок"
+    },
+    {
+      "id": "w470",
+      "type": "word",
+      "rank": 470,
+      "en": "kid",
+      "tr": "/kɪd/",
+      "ru": "ребёнок / малыш"
+    },
+    {
+      "id": "w471",
+      "type": "word",
+      "rank": 471,
+      "en": "boy",
+      "tr": "/bɔɪ/",
+      "ru": "мальчик"
+    },
+    {
+      "id": "w472",
+      "type": "word",
+      "rank": 472,
+      "en": "girl",
+      "tr": "/ɡɜːl/",
+      "ru": "девочка / девушка"
+    },
+    {
+      "id": "w473",
+      "type": "word",
+      "rank": 473,
+      "en": "guy",
+      "tr": "/ɡaɪ/",
+      "ru": "парень / человек"
+    },
+    {
+      "id": "w474",
+      "type": "word",
+      "rank": 474,
+      "en": "parent",
+      "tr": "/ˈpeərənt/",
+      "ru": "родитель"
+    },
+    {
+      "id": "w475",
+      "type": "word",
+      "rank": 475,
+      "en": "mother",
+      "tr": "/ˈmʌðər/",
+      "ru": "мама / мать"
+    },
+    {
+      "id": "w476",
+      "type": "word",
+      "rank": 476,
+      "en": "father",
+      "tr": "/ˈfɑːðər/",
+      "ru": "папа / отец"
+    },
+    {
+      "id": "w477",
+      "type": "word",
+      "rank": 477,
+      "en": "brother",
+      "tr": "/ˈbrʌðər/",
+      "ru": "брат"
+    },
+    {
+      "id": "w478",
+      "type": "word",
+      "rank": 478,
+      "en": "sister",
+      "tr": "/ˈsɪstər/",
+      "ru": "сестра"
+    },
+    {
+      "id": "w479",
+      "type": "word",
+      "rank": 479,
+      "en": "husband",
+      "tr": "/ˈhʌzbənd/",
+      "ru": "муж"
+    },
+    {
+      "id": "w480",
+      "type": "word",
+      "rank": 480,
+      "en": "wife",
+      "tr": "/waɪf/",
+      "ru": "жена"
+    },
+    {
+      "id": "w481",
+      "type": "word",
+      "rank": 481,
+      "en": "son",
+      "tr": "/sʌn/",
+      "ru": "сын"
+    },
+    {
+      "id": "w482",
+      "type": "word",
+      "rank": 482,
+      "en": "daughter",
+      "tr": "/ˈdɔːtər/",
+      "ru": "дочь"
+    },
+    {
+      "id": "w483",
+      "type": "word",
+      "rank": 483,
+      "en": "neighbor",
+      "tr": "/ˈneɪbər/",
+      "ru": "сосед"
+    },
+    {
+      "id": "w484",
+      "type": "word",
+      "rank": 484,
+      "en": "colleague",
+      "tr": "/ˈkɒliːɡ/",
+      "ru": "коллега"
+    },
+    {
+      "id": "w485",
+      "type": "word",
+      "rank": 485,
+      "en": "customer",
+      "tr": "/ˈkʌstəmər/",
+      "ru": "клиент / покупатель"
+    },
+    {
+      "id": "w486",
+      "type": "word",
+      "rank": 486,
+      "en": "guest",
+      "tr": "/ɡest/",
+      "ru": "гость"
+    },
+    {
+      "id": "w487",
+      "type": "word",
+      "rank": 487,
+      "en": "stranger",
+      "tr": "/ˈstreɪndʒər/",
+      "ru": "незнакомец"
+    },
+    {
+      "id": "w488",
+      "type": "word",
+      "rank": 488,
+      "en": "adult",
+      "tr": "/ˈædʌlt/",
+      "ru": "взрослый"
+    },
+    {
+      "id": "w489",
+      "type": "word",
+      "rank": 489,
+      "en": "couple",
+      "tr": "/ˈkʌpl/",
+      "ru": "пара / несколько"
+    },
+    {
+      "id": "w490",
+      "type": "word",
+      "rank": 490,
+      "en": "relationship",
+      "tr": "/rɪˈleɪʃnʃɪp/",
+      "ru": "отношения"
+    },
+    {
+      "id": "w491",
+      "type": "word",
+      "rank": 491,
+      "en": "partner",
+      "tr": "/ˈpɑːtnər/",
+      "ru": "партнёр"
+    },
+    {
+      "id": "w492",
+      "type": "word",
+      "rank": 492,
+      "en": "body",
+      "tr": "/ˈbɒdi/",
+      "ru": "тело"
+    },
+    {
+      "id": "w493",
+      "type": "word",
+      "rank": 493,
+      "en": "head",
+      "tr": "/hed/",
+      "ru": "голова"
+    },
+    {
+      "id": "w494",
+      "type": "word",
+      "rank": 494,
+      "en": "face",
+      "tr": "/feɪs/",
+      "ru": "лицо"
+    },
+    {
+      "id": "w495",
+      "type": "word",
+      "rank": 495,
+      "en": "eye",
+      "tr": "/aɪ/",
+      "ru": "глаз"
+    },
+    {
+      "id": "w496",
+      "type": "word",
+      "rank": 496,
+      "en": "ear",
+      "tr": "/ɪər/",
+      "ru": "ухо"
+    },
+    {
+      "id": "w497",
+      "type": "word",
+      "rank": 497,
+      "en": "nose",
+      "tr": "/nəʊz/",
+      "ru": "нос"
+    },
+    {
+      "id": "w498",
+      "type": "word",
+      "rank": 498,
+      "en": "mouth",
+      "tr": "/maʊθ/",
+      "ru": "рот"
+    },
+    {
+      "id": "w499",
+      "type": "word",
+      "rank": 499,
+      "en": "tooth",
+      "tr": "/tuːθ/",
+      "ru": "зуб"
+    },
+    {
+      "id": "w500",
+      "type": "word",
+      "rank": 500,
+      "en": "hand",
+      "tr": "/hænd/",
+      "ru": "рука (кисть)"
+    },
+    {
+      "id": "w501",
+      "type": "word",
+      "rank": 501,
+      "en": "arm",
+      "tr": "/ɑːm/",
+      "ru": "рука (от плеча)"
+    },
+    {
+      "id": "w502",
+      "type": "word",
+      "rank": 502,
+      "en": "leg",
+      "tr": "/leɡ/",
+      "ru": "нога"
+    },
+    {
+      "id": "w503",
+      "type": "word",
+      "rank": 503,
+      "en": "foot",
+      "tr": "/fʊt/",
+      "ru": "стопа / нога"
+    },
+    {
+      "id": "w504",
+      "type": "word",
+      "rank": 504,
+      "en": "heart",
+      "tr": "/hɑːt/",
+      "ru": "сердце"
+    },
+    {
+      "id": "w505",
+      "type": "word",
+      "rank": 505,
+      "en": "hair",
+      "tr": "/heər/",
+      "ru": "волосы"
+    },
+    {
+      "id": "w506",
+      "type": "word",
+      "rank": 506,
+      "en": "pain",
+      "tr": "/peɪn/",
+      "ru": "боль"
+    },
+    {
+      "id": "w507",
+      "type": "word",
+      "rank": 507,
+      "en": "headache",
+      "tr": "/ˈhedeɪk/",
+      "ru": "головная боль"
+    },
+    {
+      "id": "w508",
+      "type": "word",
+      "rank": 508,
+      "en": "fever",
+      "tr": "/ˈfiːvər/",
+      "ru": "температура / жар"
+    },
+    {
+      "id": "w509",
+      "type": "word",
+      "rank": 509,
+      "en": "cough",
+      "tr": "/kɒf/",
+      "ru": "кашель / кашлять"
+    },
+    {
+      "id": "w510",
+      "type": "word",
+      "rank": 510,
+      "en": "medicine",
+      "tr": "/ˈmedsn/",
+      "ru": "лекарство / медицина"
+    },
+    {
+      "id": "w511",
+      "type": "word",
+      "rank": 511,
+      "en": "doctor",
+      "tr": "/ˈdɒktər/",
+      "ru": "врач"
+    },
+    {
+      "id": "w512",
+      "type": "word",
+      "rank": 512,
+      "en": "hospital",
+      "tr": "/ˈhɒspɪtl/",
+      "ru": "больница"
+    },
+    {
+      "id": "w513",
+      "type": "word",
+      "rank": 513,
+      "en": "pharmacy",
+      "tr": "/ˈfɑːməsi/",
+      "ru": "аптека"
+    },
+    {
+      "id": "w514",
+      "type": "word",
+      "rank": 514,
+      "en": "gym",
+      "tr": "/dʒɪm/",
+      "ru": "спортзал"
+    },
+    {
+      "id": "w515",
+      "type": "word",
+      "rank": 515,
+      "en": "exercise",
+      "tr": "/ˈeksəsaɪz/",
+      "ru": "упражнение / тренировка"
+    },
+    {
+      "id": "w516",
+      "type": "word",
+      "rank": 516,
+      "en": "energy",
+      "tr": "/ˈenədʒi/",
+      "ru": "энергия"
+    },
+    {
+      "id": "w517",
+      "type": "word",
+      "rank": 517,
+      "en": "wall",
+      "tr": "/wɔːl/",
+      "ru": "стена"
+    },
+    {
+      "id": "w518",
+      "type": "word",
+      "rank": 518,
+      "en": "floor",
+      "tr": "/flɔːr/",
+      "ru": "пол / этаж"
+    },
+    {
+      "id": "w519",
+      "type": "word",
+      "rank": 519,
+      "en": "ceiling",
+      "tr": "/ˈsiːlɪŋ/",
+      "ru": "потолок"
+    },
+    {
+      "id": "w520",
+      "type": "word",
+      "rank": 520,
+      "en": "roof",
+      "tr": "/ruːf/",
+      "ru": "крыша"
+    },
+    {
+      "id": "w521",
+      "type": "word",
+      "rank": 521,
+      "en": "stairs",
+      "tr": "/steəz/",
+      "ru": "лестница"
+    },
+    {
+      "id": "w522",
+      "type": "word",
+      "rank": 522,
+      "en": "elevator",
+      "tr": "/ˈelɪveɪtər/",
+      "ru": "лифт"
+    },
+    {
+      "id": "w523",
+      "type": "word",
+      "rank": 523,
+      "en": "apartment",
+      "tr": "/əˈpɑːtmənt/",
+      "ru": "квартира"
+    },
+    {
+      "id": "w524",
+      "type": "word",
+      "rank": 524,
+      "en": "balcony",
+      "tr": "/ˈbælkəni/",
+      "ru": "балкон"
+    },
+    {
+      "id": "w525",
+      "type": "word",
+      "rank": 525,
+      "en": "garage",
+      "tr": "/ˈɡærɑːʒ/",
+      "ru": "гараж"
+    },
+    {
+      "id": "w526",
+      "type": "word",
+      "rank": 526,
+      "en": "garden",
+      "tr": "/ˈɡɑːdn/",
+      "ru": "сад"
+    },
+    {
+      "id": "w527",
+      "type": "word",
+      "rank": 527,
+      "en": "shower",
+      "tr": "/ˈʃaʊər/",
+      "ru": "душ"
+    },
+    {
+      "id": "w528",
+      "type": "word",
+      "rank": 528,
+      "en": "bath",
+      "tr": "/bɑːθ/",
+      "ru": "ванна"
+    },
+    {
+      "id": "w529",
+      "type": "word",
+      "rank": 529,
+      "en": "towel",
+      "tr": "/ˈtaʊəl/",
+      "ru": "полотенце"
+    },
+    {
+      "id": "w530",
+      "type": "word",
+      "rank": 530,
+      "en": "soap",
+      "tr": "/səʊp/",
+      "ru": "мыло"
+    },
+    {
+      "id": "w531",
+      "type": "word",
+      "rank": 531,
+      "en": "mirror",
+      "tr": "/ˈmɪrər/",
+      "ru": "зеркало"
+    },
+    {
+      "id": "w532",
+      "type": "word",
+      "rank": 532,
+      "en": "pillow",
+      "tr": "/ˈpɪləʊ/",
+      "ru": "подушка"
+    },
+    {
+      "id": "w533",
+      "type": "word",
+      "rank": 533,
+      "en": "blanket",
+      "tr": "/ˈblæŋkɪt/",
+      "ru": "одеяло"
+    },
+    {
+      "id": "w534",
+      "type": "word",
+      "rank": 534,
+      "en": "fridge",
+      "tr": "/frɪdʒ/",
+      "ru": "холодильник"
+    },
+    {
+      "id": "w535",
+      "type": "word",
+      "rank": 535,
+      "en": "oven",
+      "tr": "/ˈʌvn/",
+      "ru": "духовка"
+    },
+    {
+      "id": "w536",
+      "type": "word",
+      "rank": 536,
+      "en": "knife",
+      "tr": "/naɪf/",
+      "ru": "нож"
+    },
+    {
+      "id": "w537",
+      "type": "word",
+      "rank": 537,
+      "en": "fork",
+      "tr": "/fɔːk/",
+      "ru": "вилка"
+    },
+    {
+      "id": "w538",
+      "type": "word",
+      "rank": 538,
+      "en": "spoon",
+      "tr": "/spuːn/",
+      "ru": "ложка"
+    },
+    {
+      "id": "w539",
+      "type": "word",
+      "rank": 539,
+      "en": "bottle",
+      "tr": "/ˈbɒtl/",
+      "ru": "бутылка"
+    },
+    {
+      "id": "w540",
+      "type": "word",
+      "rank": 540,
+      "en": "trash",
+      "tr": "/træʃ/",
+      "ru": "мусор"
+    },
+    {
+      "id": "w541",
+      "type": "word",
+      "rank": 541,
+      "en": "laundry",
+      "tr": "/ˈlɔːndri/",
+      "ru": "стирка / бельё"
+    },
+    {
+      "id": "w542",
+      "type": "word",
+      "rank": 542,
+      "en": "pants",
+      "tr": "/pænts/",
+      "ru": "брюки / штаны"
+    },
+    {
+      "id": "w543",
+      "type": "word",
+      "rank": 543,
+      "en": "jeans",
+      "tr": "/dʒiːnz/",
+      "ru": "джинсы"
+    },
+    {
+      "id": "w544",
+      "type": "word",
+      "rank": 544,
+      "en": "dress",
+      "tr": "/dres/",
+      "ru": "платье / одеваться"
+    },
+    {
+      "id": "w545",
+      "type": "word",
+      "rank": 545,
+      "en": "coat",
+      "tr": "/kəʊt/",
+      "ru": "пальто"
+    },
+    {
+      "id": "w546",
+      "type": "word",
+      "rank": 546,
+      "en": "hat",
+      "tr": "/hæt/",
+      "ru": "шляпа / шапка"
+    },
+    {
+      "id": "w547",
+      "type": "word",
+      "rank": 547,
+      "en": "socks",
+      "tr": "/sɒks/",
+      "ru": "носки"
+    },
+    {
+      "id": "w548",
+      "type": "word",
+      "rank": 548,
+      "en": "pocket",
+      "tr": "/ˈpɒkɪt/",
+      "ru": "карман"
+    },
+    {
+      "id": "w549",
+      "type": "word",
+      "rank": 549,
+      "en": "color",
+      "tr": "/ˈkʌlər/",
+      "ru": "цвет"
+    },
+    {
+      "id": "w550",
+      "type": "word",
+      "rank": 550,
+      "en": "black",
+      "tr": "/blæk/",
+      "ru": "чёрный"
+    },
+    {
+      "id": "w551",
+      "type": "word",
+      "rank": 551,
+      "en": "white",
+      "tr": "/waɪt/",
+      "ru": "белый"
+    },
+    {
+      "id": "w552",
+      "type": "word",
+      "rank": 552,
+      "en": "red",
+      "tr": "/red/",
+      "ru": "красный"
+    },
+    {
+      "id": "w553",
+      "type": "word",
+      "rank": 553,
+      "en": "blue",
+      "tr": "/bluː/",
+      "ru": "синий / голубой"
+    },
+    {
+      "id": "w554",
+      "type": "word",
+      "rank": 554,
+      "en": "green",
+      "tr": "/ɡriːn/",
+      "ru": "зелёный"
+    },
+    {
+      "id": "w555",
+      "type": "word",
+      "rank": 555,
+      "en": "yellow",
+      "tr": "/ˈjeləʊ/",
+      "ru": "жёлтый"
+    },
+    {
+      "id": "w556",
+      "type": "word",
+      "rank": 556,
+      "en": "orange",
+      "tr": "/ˈɒrɪndʒ/",
+      "ru": "оранжевый / апельсин"
+    },
+    {
+      "id": "w557",
+      "type": "word",
+      "rank": 557,
+      "en": "gray",
+      "tr": "/ɡreɪ/",
+      "ru": "серый"
+    },
+    {
+      "id": "w558",
+      "type": "word",
+      "rank": 558,
+      "en": "brown",
+      "tr": "/braʊn/",
+      "ru": "коричневый"
+    },
+    {
+      "id": "w559",
+      "type": "word",
+      "rank": 559,
+      "en": "pink",
+      "tr": "/pɪŋk/",
+      "ru": "розовый"
+    },
+    {
+      "id": "w560",
+      "type": "word",
+      "rank": 560,
+      "en": "vegetable",
+      "tr": "/ˈvedʒtəbl/",
+      "ru": "овощ"
+    },
+    {
+      "id": "w561",
+      "type": "word",
+      "rank": 561,
+      "en": "salad",
+      "tr": "/ˈsæləd/",
+      "ru": "салат"
+    },
+    {
+      "id": "w562",
+      "type": "word",
+      "rank": 562,
+      "en": "soup",
+      "tr": "/suːp/",
+      "ru": "суп"
+    },
+    {
+      "id": "w563",
+      "type": "word",
+      "rank": 563,
+      "en": "rice",
+      "tr": "/raɪs/",
+      "ru": "рис"
+    },
+    {
+      "id": "w564",
+      "type": "word",
+      "rank": 564,
+      "en": "pasta",
+      "tr": "/ˈpæstə/",
+      "ru": "паста / макароны"
+    },
+    {
+      "id": "w565",
+      "type": "word",
+      "rank": 565,
+      "en": "cheese",
+      "tr": "/tʃiːz/",
+      "ru": "сыр"
+    },
+    {
+      "id": "w566",
+      "type": "word",
+      "rank": 566,
+      "en": "butter",
+      "tr": "/ˈbʌtər/",
+      "ru": "масло (сливочное)"
+    },
+    {
+      "id": "w567",
+      "type": "word",
+      "rank": 567,
+      "en": "oil",
+      "tr": "/ɔɪl/",
+      "ru": "масло (растительное / нефть)"
+    },
+    {
+      "id": "w568",
+      "type": "word",
+      "rank": 568,
+      "en": "juice",
+      "tr": "/dʒuːs/",
+      "ru": "сок"
+    },
+    {
+      "id": "w569",
+      "type": "word",
+      "rank": 569,
+      "en": "beer",
+      "tr": "/bɪər/",
+      "ru": "пиво"
+    },
+    {
+      "id": "w570",
+      "type": "word",
+      "rank": 570,
+      "en": "wine",
+      "tr": "/waɪn/",
+      "ru": "вино"
+    },
+    {
+      "id": "w571",
+      "type": "word",
+      "rank": 571,
+      "en": "menu",
+      "tr": "/ˈmenjuː/",
+      "ru": "меню"
+    },
+    {
+      "id": "w572",
+      "type": "word",
+      "rank": 572,
+      "en": "receipt",
+      "tr": "/rɪˈsiːt/",
+      "ru": "чек"
+    },
+    {
+      "id": "w573",
+      "type": "word",
+      "rank": 573,
+      "en": "wallet",
+      "tr": "/ˈwɒlɪt/",
+      "ru": "кошелёк"
+    },
+    {
+      "id": "w574",
+      "type": "word",
+      "rank": 574,
+      "en": "change (money)",
+      "tr": "/tʃeɪndʒ/",
+      "ru": "сдача / мелочь"
+    },
+    {
+      "id": "w575",
+      "type": "word",
+      "rank": 575,
+      "en": "sale",
+      "tr": "/seɪl/",
+      "ru": "распродажа / продажа"
+    },
+    {
+      "id": "w576",
+      "type": "word",
+      "rank": 576,
+      "en": "refund",
+      "tr": "/ˈriːfʌnd/",
+      "ru": "возврат денег"
+    },
+    {
+      "id": "w577",
+      "type": "word",
+      "rank": 577,
+      "en": "delivery",
+      "tr": "/dɪˈlɪvəri/",
+      "ru": "доставка"
+    },
+    {
+      "id": "w578",
+      "type": "word",
+      "rank": 578,
+      "en": "package",
+      "tr": "/ˈpækɪdʒ/",
+      "ru": "посылка / упаковка"
+    },
+    {
+      "id": "w579",
+      "type": "word",
+      "rank": 579,
+      "en": "country",
+      "tr": "/ˈkʌntri/",
+      "ru": "страна / загород"
+    },
+    {
+      "id": "w580",
+      "type": "word",
+      "rank": 580,
+      "en": "town",
+      "tr": "/taʊn/",
+      "ru": "городок"
+    },
+    {
+      "id": "w581",
+      "type": "word",
+      "rank": 581,
+      "en": "bridge",
+      "tr": "/brɪdʒ/",
+      "ru": "мост"
+    },
+    {
+      "id": "w582",
+      "type": "word",
+      "rank": 582,
+      "en": "park",
+      "tr": "/pɑːk/",
+      "ru": "парк / парковаться"
+    },
+    {
+      "id": "w583",
+      "type": "word",
+      "rank": 583,
+      "en": "corner",
+      "tr": "/ˈkɔːnər/",
+      "ru": "угол"
+    },
+    {
+      "id": "w584",
+      "type": "word",
+      "rank": 584,
+      "en": "traffic",
+      "tr": "/ˈtræfɪk/",
+      "ru": "пробки / движение"
+    },
+    {
+      "id": "w585",
+      "type": "word",
+      "rank": 585,
+      "en": "station",
+      "tr": "/ˈsteɪʃn/",
+      "ru": "станция / вокзал"
+    },
+    {
+      "id": "w586",
+      "type": "word",
+      "rank": 586,
+      "en": "subway",
+      "tr": "/ˈsʌbweɪ/",
+      "ru": "метро"
+    },
+    {
+      "id": "w587",
+      "type": "word",
+      "rank": 587,
+      "en": "taxi",
+      "tr": "/ˈtæksi/",
+      "ru": "такси"
+    },
+    {
+      "id": "w588",
+      "type": "word",
+      "rank": 588,
+      "en": "bike",
+      "tr": "/baɪk/",
+      "ru": "велосипед"
+    },
+    {
+      "id": "w589",
+      "type": "word",
+      "rank": 589,
+      "en": "parking",
+      "tr": "/ˈpɑːkɪŋ/",
+      "ru": "парковка"
+    },
+    {
+      "id": "w590",
+      "type": "word",
+      "rank": 590,
+      "en": "gas",
+      "tr": "/ɡæs/",
+      "ru": "бензин / газ"
+    },
+    {
+      "id": "w591",
+      "type": "word",
+      "rank": 591,
+      "en": "passport",
+      "tr": "/ˈpɑːspɔːt/",
+      "ru": "паспорт"
+    },
+    {
+      "id": "w592",
+      "type": "word",
+      "rank": 592,
+      "en": "luggage",
+      "tr": "/ˈlʌɡɪdʒ/",
+      "ru": "багаж"
+    },
+    {
+      "id": "w593",
+      "type": "word",
+      "rank": 593,
+      "en": "view",
+      "tr": "/vjuː/",
+      "ru": "вид / взгляд"
+    },
+    {
+      "id": "w594",
+      "type": "word",
+      "rank": 594,
+      "en": "north",
+      "tr": "/nɔːθ/",
+      "ru": "север"
+    },
+    {
+      "id": "w595",
+      "type": "word",
+      "rank": 595,
+      "en": "south",
+      "tr": "/saʊθ/",
+      "ru": "юг"
+    },
+    {
+      "id": "w596",
+      "type": "word",
+      "rank": 596,
+      "en": "east",
+      "tr": "/iːst/",
+      "ru": "восток"
+    },
+    {
+      "id": "w597",
+      "type": "word",
+      "rank": 597,
+      "en": "west",
+      "tr": "/west/",
+      "ru": "запад"
+    },
+    {
+      "id": "w598",
+      "type": "word",
+      "rank": 598,
+      "en": "season",
+      "tr": "/ˈsiːzn/",
+      "ru": "сезон / время года"
+    },
+    {
+      "id": "w599",
+      "type": "word",
+      "rank": 599,
+      "en": "spring",
+      "tr": "/sprɪŋ/",
+      "ru": "весна"
+    },
+    {
+      "id": "w600",
+      "type": "word",
+      "rank": 600,
+      "en": "summer",
+      "tr": "/ˈsʌmər/",
+      "ru": "лето"
+    },
+    {
+      "id": "w601",
+      "type": "word",
+      "rank": 601,
+      "en": "autumn",
+      "tr": "/ˈɔːtəm/",
+      "ru": "осень"
+    },
+    {
+      "id": "w602",
+      "type": "word",
+      "rank": 602,
+      "en": "winter",
+      "tr": "/ˈwɪntər/",
+      "ru": "зима"
+    },
+    {
+      "id": "w603",
+      "type": "word",
+      "rank": 603,
+      "en": "holiday",
+      "tr": "/ˈhɒlədeɪ/",
+      "ru": "праздник / отпуск"
+    },
+    {
+      "id": "w604",
+      "type": "word",
+      "rank": 604,
+      "en": "vacation",
+      "tr": "/veɪˈkeɪʃn/",
+      "ru": "отпуск / каникулы"
+    },
+    {
+      "id": "w605",
+      "type": "word",
+      "rank": 605,
+      "en": "birthday",
+      "tr": "/ˈbɜːθdeɪ/",
+      "ru": "день рождения"
+    },
+    {
+      "id": "w606",
+      "type": "word",
+      "rank": 606,
+      "en": "date",
+      "tr": "/deɪt/",
+      "ru": "дата / свидание"
+    },
+    {
+      "id": "w607",
+      "type": "word",
+      "rank": 607,
+      "en": "schedule",
+      "tr": "/ˈʃedjuːl/",
+      "ru": "расписание"
+    },
+    {
+      "id": "w608",
+      "type": "word",
+      "rank": 608,
+      "en": "deadline",
+      "tr": "/ˈdedlaɪn/",
+      "ru": "крайний срок"
+    },
+    {
+      "id": "w609",
+      "type": "word",
+      "rank": 609,
+      "en": "cloud",
+      "tr": "/klaʊd/",
+      "ru": "облако"
+    },
+    {
+      "id": "w610",
+      "type": "word",
+      "rank": 610,
+      "en": "sky",
+      "tr": "/skaɪ/",
+      "ru": "небо"
+    },
+    {
+      "id": "w611",
+      "type": "word",
+      "rank": 611,
+      "en": "tree",
+      "tr": "/triː/",
+      "ru": "дерево"
+    },
+    {
+      "id": "w612",
+      "type": "word",
+      "rank": 612,
+      "en": "flower",
+      "tr": "/ˈflaʊər/",
+      "ru": "цветок"
+    },
+    {
+      "id": "w613",
+      "type": "word",
+      "rank": 613,
+      "en": "river",
+      "tr": "/ˈrɪvər/",
+      "ru": "река"
+    },
+    {
+      "id": "w614",
+      "type": "word",
+      "rank": 614,
+      "en": "sea",
+      "tr": "/siː/",
+      "ru": "море"
+    },
+    {
+      "id": "w615",
+      "type": "word",
+      "rank": 615,
+      "en": "beach",
+      "tr": "/biːtʃ/",
+      "ru": "пляж"
+    },
+    {
+      "id": "w616",
+      "type": "word",
+      "rank": 616,
+      "en": "mountain",
+      "tr": "/ˈmaʊntɪn/",
+      "ru": "гора"
+    },
+    {
+      "id": "w617",
+      "type": "word",
+      "rank": 617,
+      "en": "air",
+      "tr": "/eər/",
+      "ru": "воздух"
+    },
+    {
+      "id": "w618",
+      "type": "word",
+      "rank": 618,
+      "en": "fire",
+      "tr": "/ˈfaɪər/",
+      "ru": "огонь / пожар"
+    },
+    {
+      "id": "w619",
+      "type": "word",
+      "rank": 619,
+      "en": "salary",
+      "tr": "/ˈsæləri/",
+      "ru": "зарплата"
+    },
+    {
+      "id": "w620",
+      "type": "word",
+      "rank": 620,
+      "en": "budget",
+      "tr": "/ˈbʌdʒɪt/",
+      "ru": "бюджет"
+    },
+    {
+      "id": "w621",
+      "type": "word",
+      "rank": 621,
+      "en": "tax",
+      "tr": "/tæks/",
+      "ru": "налог"
+    },
+    {
+      "id": "w622",
+      "type": "word",
+      "rank": 622,
+      "en": "bank",
+      "tr": "/bæŋk/",
+      "ru": "банк"
+    },
+    {
+      "id": "w623",
+      "type": "word",
+      "rank": 623,
+      "en": "account",
+      "tr": "/əˈkaʊnt/",
+      "ru": "счёт / аккаунт"
+    },
+    {
+      "id": "w624",
+      "type": "word",
+      "rank": 624,
+      "en": "debt",
+      "tr": "/det/",
+      "ru": "долг"
+    },
+    {
+      "id": "w625",
+      "type": "word",
+      "rank": 625,
+      "en": "contract",
+      "tr": "/ˈkɒntrækt/",
+      "ru": "контракт / договор"
+    },
+    {
+      "id": "w626",
+      "type": "word",
+      "rank": 626,
+      "en": "document",
+      "tr": "/ˈdɒkjumənt/",
+      "ru": "документ"
+    },
+    {
+      "id": "w627",
+      "type": "word",
+      "rank": 627,
+      "en": "report",
+      "tr": "/rɪˈpɔːt/",
+      "ru": "отчёт / сообщать"
+    },
+    {
+      "id": "w628",
+      "type": "word",
+      "rank": 628,
+      "en": "skill",
+      "tr": "/skɪl/",
+      "ru": "навык"
+    },
+    {
+      "id": "w629",
+      "type": "word",
+      "rank": 629,
+      "en": "experience",
+      "tr": "/ɪkˈspɪəriəns/",
+      "ru": "опыт"
+    },
+    {
+      "id": "w630",
+      "type": "word",
+      "rank": 630,
+      "en": "career",
+      "tr": "/kəˈrɪər/",
+      "ru": "карьера"
+    },
+    {
+      "id": "w631",
+      "type": "word",
+      "rank": 631,
+      "en": "interview",
+      "tr": "/ˈɪntəvjuː/",
+      "ru": "собеседование / интервью"
+    },
+    {
+      "id": "w632",
+      "type": "word",
+      "rank": 632,
+      "en": "client",
+      "tr": "/ˈklaɪənt/",
+      "ru": "клиент"
+    },
+    {
+      "id": "w633",
+      "type": "word",
+      "rank": 633,
+      "en": "service",
+      "tr": "/ˈsɜːvɪs/",
+      "ru": "сервис / услуга"
+    },
+    {
+      "id": "w634",
+      "type": "word",
+      "rank": 634,
+      "en": "quality",
+      "tr": "/ˈkwɒləti/",
+      "ru": "качество"
+    },
+    {
+      "id": "w635",
+      "type": "word",
+      "rank": 635,
+      "en": "battery",
+      "tr": "/ˈbætri/",
+      "ru": "батарея / аккумулятор"
+    },
+    {
+      "id": "w636",
+      "type": "word",
+      "rank": 636,
+      "en": "charger",
+      "tr": "/ˈtʃɑːdʒər/",
+      "ru": "зарядка"
+    },
+    {
+      "id": "w637",
+      "type": "word",
+      "rank": 637,
+      "en": "camera",
+      "tr": "/ˈkæmrə/",
+      "ru": "камера"
+    },
+    {
+      "id": "w638",
+      "type": "word",
+      "rank": 638,
+      "en": "photo",
+      "tr": "/ˈfəʊtəʊ/",
+      "ru": "фото"
+    },
+    {
+      "id": "w639",
+      "type": "word",
+      "rank": 639,
+      "en": "video",
+      "tr": "/ˈvɪdiəʊ/",
+      "ru": "видео"
+    },
+    {
+      "id": "w640",
+      "type": "word",
+      "rank": 640,
+      "en": "music",
+      "tr": "/ˈmjuːzɪk/",
+      "ru": "музыка"
+    },
+    {
+      "id": "w641",
+      "type": "word",
+      "rank": 641,
+      "en": "song",
+      "tr": "/sɒŋ/",
+      "ru": "песня"
+    },
+    {
+      "id": "w642",
+      "type": "word",
+      "rank": 642,
+      "en": "movie",
+      "tr": "/ˈmuːvi/",
+      "ru": "фильм"
+    },
+    {
+      "id": "w643",
+      "type": "word",
+      "rank": 643,
+      "en": "game",
+      "tr": "/ɡeɪm/",
+      "ru": "игра"
+    },
+    {
+      "id": "w644",
+      "type": "word",
+      "rank": 644,
+      "en": "website",
+      "tr": "/ˈwebsaɪt/",
+      "ru": "сайт"
+    },
+    {
+      "id": "w645",
+      "type": "word",
+      "rank": 645,
+      "en": "settings",
+      "tr": "/ˈsetɪŋz/",
+      "ru": "настройки"
+    },
+    {
+      "id": "w646",
+      "type": "word",
+      "rank": 646,
+      "en": "button",
+      "tr": "/ˈbʌtn/",
+      "ru": "кнопка / пуговица"
+    },
+    {
+      "id": "w647",
+      "type": "word",
+      "rank": 647,
+      "en": "signal",
+      "tr": "/ˈsɪɡnəl/",
+      "ru": "сигнал"
+    },
+    {
+      "id": "w648",
+      "type": "word",
+      "rank": 648,
+      "en": "memory",
+      "tr": "/ˈmeməri/",
+      "ru": "память"
+    },
+    {
+      "id": "w649",
+      "type": "word",
+      "rank": 649,
+      "en": "chance",
+      "tr": "/tʃɑːns/",
+      "ru": "шанс / возможность"
+    },
+    {
+      "id": "w650",
+      "type": "word",
+      "rank": 650,
+      "en": "opportunity",
+      "tr": "/ˌɒpəˈtjuːnəti/",
+      "ru": "возможность"
+    },
+    {
+      "id": "w651",
+      "type": "word",
+      "rank": 651,
+      "en": "option",
+      "tr": "/ˈɒpʃn/",
+      "ru": "вариант / опция"
+    },
+    {
+      "id": "w652",
+      "type": "word",
+      "rank": 652,
+      "en": "decision",
+      "tr": "/dɪˈsɪʒn/",
+      "ru": "решение"
+    },
+    {
+      "id": "w653",
+      "type": "word",
+      "rank": 653,
+      "en": "opinion",
+      "tr": "/əˈpɪnjən/",
+      "ru": "мнение"
+    },
+    {
+      "id": "w654",
+      "type": "word",
+      "rank": 654,
+      "en": "advice",
+      "tr": "/ədˈvaɪs/",
+      "ru": "совет"
+    },
+    {
+      "id": "w655",
+      "type": "word",
+      "rank": 655,
+      "en": "rule",
+      "tr": "/ruːl/",
+      "ru": "правило / управлять"
+    },
+    {
+      "id": "w656",
+      "type": "word",
+      "rank": 656,
+      "en": "law",
+      "tr": "/lɔː/",
+      "ru": "закон"
+    },
+    {
+      "id": "w657",
+      "type": "word",
+      "rank": 657,
+      "en": "truth",
+      "tr": "/truːθ/",
+      "ru": "правда"
+    },
+    {
+      "id": "w658",
+      "type": "word",
+      "rank": 658,
+      "en": "lie",
+      "tr": "/laɪ/",
+      "ru": "ложь / врать / лежать"
+    },
+    {
+      "id": "w659",
+      "type": "word",
+      "rank": 659,
+      "en": "secret",
+      "tr": "/ˈsiːkrət/",
+      "ru": "секрет"
+    },
+    {
+      "id": "w660",
+      "type": "word",
+      "rank": 660,
+      "en": "fear",
+      "tr": "/fɪər/",
+      "ru": "страх / бояться"
+    },
+    {
+      "id": "w661",
+      "type": "word",
+      "rank": 661,
+      "en": "luck",
+      "tr": "/lʌk/",
+      "ru": "удача"
+    },
+    {
+      "id": "w662",
+      "type": "word",
+      "rank": 662,
+      "en": "habit",
+      "tr": "/ˈhæbɪt/",
+      "ru": "привычка"
+    },
+    {
+      "id": "w663",
+      "type": "word",
+      "rank": 663,
+      "en": "effort",
+      "tr": "/ˈefət/",
+      "ru": "усилие"
+    },
+    {
+      "id": "w664",
+      "type": "word",
+      "rank": 664,
+      "en": "attention",
+      "tr": "/əˈtenʃn/",
+      "ru": "внимание"
+    },
+    {
+      "id": "w665",
+      "type": "word",
+      "rank": 665,
+      "en": "difference",
+      "tr": "/ˈdɪfrəns/",
+      "ru": "разница"
+    },
+    {
+      "id": "w666",
+      "type": "word",
+      "rank": 666,
+      "en": "meaning",
+      "tr": "/ˈmiːnɪŋ/",
+      "ru": "значение / смысл"
+    },
+    {
+      "id": "w667",
+      "type": "word",
+      "rank": 667,
+      "en": "example",
+      "tr": "/ɪɡˈzɑːmpl/",
+      "ru": "пример"
+    },
+    {
+      "id": "w668",
+      "type": "word",
+      "rank": 668,
+      "en": "detail",
+      "tr": "/ˈdiːteɪl/",
+      "ru": "деталь / подробность"
+    },
+    {
+      "id": "w669",
+      "type": "word",
+      "rank": 669,
+      "en": "situation",
+      "tr": "/ˌsɪtʃuˈeɪʃn/",
+      "ru": "ситуация"
+    },
+    {
+      "id": "w670",
+      "type": "word",
+      "rank": 670,
+      "en": "event",
+      "tr": "/ɪˈvent/",
+      "ru": "событие / мероприятие"
+    },
+    {
+      "id": "w671",
+      "type": "word",
+      "rank": 671,
+      "en": "support",
+      "tr": "/səˈpɔːt/",
+      "ru": "поддержка / поддерживать"
+    },
+    {
+      "id": "w672",
+      "type": "word",
+      "rank": 672,
+      "en": "respect",
+      "tr": "/rɪˈspekt/",
+      "ru": "уважение / уважать"
+    },
+    {
+      "id": "w673",
+      "type": "word",
+      "rank": 673,
+      "en": "accept",
+      "tr": "/əkˈsept/",
+      "ru": "принимать"
+    },
+    {
+      "id": "w674",
+      "type": "word",
+      "rank": 674,
+      "en": "refuse",
+      "tr": "/rɪˈfjuːz/",
+      "ru": "отказываться"
+    },
+    {
+      "id": "w675",
+      "type": "word",
+      "rank": 675,
+      "en": "ignore",
+      "tr": "/ɪɡˈnɔːr/",
+      "ru": "игнорировать"
+    },
+    {
+      "id": "w676",
+      "type": "word",
+      "rank": 676,
+      "en": "compare",
+      "tr": "/kəmˈpeər/",
+      "ru": "сравнивать"
+    },
+    {
+      "id": "w677",
+      "type": "word",
+      "rank": 677,
+      "en": "describe",
+      "tr": "/dɪˈskraɪb/",
+      "ru": "описывать"
+    },
+    {
+      "id": "w678",
+      "type": "word",
+      "rank": 678,
+      "en": "discuss",
+      "tr": "/dɪˈskʌs/",
+      "ru": "обсуждать"
+    },
+    {
+      "id": "w679",
+      "type": "word",
+      "rank": 679,
+      "en": "argue",
+      "tr": "/ˈɑːɡjuː/",
+      "ru": "спорить"
+    },
+    {
+      "id": "w680",
+      "type": "word",
+      "rank": 680,
+      "en": "complain",
+      "tr": "/kəmˈpleɪn/",
+      "ru": "жаловаться"
+    },
+    {
+      "id": "w681",
+      "type": "word",
+      "rank": 681,
+      "en": "recommend",
+      "tr": "/ˌrekəˈmend/",
+      "ru": "рекомендовать"
+    },
+    {
+      "id": "w682",
+      "type": "word",
+      "rank": 682,
+      "en": "suggest",
+      "tr": "/səˈdʒest/",
+      "ru": "предлагать (идею)"
+    },
+    {
+      "id": "w683",
+      "type": "word",
+      "rank": 683,
+      "en": "warn",
+      "tr": "/wɔːn/",
+      "ru": "предупреждать"
+    },
+    {
+      "id": "w684",
+      "type": "word",
+      "rank": 684,
+      "en": "protect",
+      "tr": "/prəˈtekt/",
+      "ru": "защищать"
+    },
+    {
+      "id": "w685",
+      "type": "word",
+      "rank": 685,
+      "en": "prepare",
+      "tr": "/prɪˈpeər/",
+      "ru": "готовить(ся)"
+    },
+    {
+      "id": "w686",
+      "type": "word",
+      "rank": 686,
+      "en": "organize",
+      "tr": "/ˈɔːɡənaɪz/",
+      "ru": "организовывать"
+    },
+    {
+      "id": "w687",
+      "type": "word",
+      "rank": 687,
+      "en": "manage",
+      "tr": "/ˈmænɪdʒ/",
+      "ru": "управлять / справляться"
+    },
+    {
+      "id": "w688",
+      "type": "word",
+      "rank": 688,
+      "en": "improve",
+      "tr": "/ɪmˈpruːv/",
+      "ru": "улучшать"
+    },
+    {
+      "id": "w689",
+      "type": "word",
+      "rank": 689,
+      "en": "increase",
+      "tr": "/ɪnˈkriːs/",
+      "ru": "увеличивать / рост"
+    },
+    {
+      "id": "w690",
+      "type": "word",
+      "rank": 690,
+      "en": "reduce",
+      "tr": "/rɪˈdjuːs/",
+      "ru": "уменьшать / снижать"
+    },
+    {
+      "id": "w691",
+      "type": "word",
+      "rank": 691,
+      "en": "control",
+      "tr": "/kənˈtrəʊl/",
+      "ru": "контролировать / контроль"
+    },
+    {
+      "id": "w692",
+      "type": "word",
+      "rank": 692,
+      "en": "depend",
+      "tr": "/dɪˈpend/",
+      "ru": "зависеть"
+    },
+    {
+      "id": "w693",
+      "type": "word",
+      "rank": 693,
+      "en": "belong",
+      "tr": "/bɪˈlɒŋ/",
+      "ru": "принадлежать"
+    },
+    {
+      "id": "w694",
+      "type": "word",
+      "rank": 694,
+      "en": "appear",
+      "tr": "/əˈpɪər/",
+      "ru": "появляться"
+    },
+    {
+      "id": "w695",
+      "type": "word",
+      "rank": 695,
+      "en": "disappear",
+      "tr": "/ˌdɪsəˈpɪər/",
+      "ru": "исчезать"
+    },
+    {
+      "id": "w696",
+      "type": "word",
+      "rank": 696,
+      "en": "survive",
+      "tr": "/səˈvaɪv/",
+      "ru": "выживать"
+    },
+    {
+      "id": "w697",
+      "type": "word",
+      "rank": 697,
+      "en": "relax",
+      "tr": "/rɪˈlæks/",
+      "ru": "расслабляться"
+    },
+    {
+      "id": "w698",
+      "type": "word",
+      "rank": 698,
+      "en": "celebrate",
+      "tr": "/ˈselɪbreɪt/",
+      "ru": "праздновать"
+    },
+    {
+      "id": "w699",
+      "type": "word",
+      "rank": 699,
+      "en": "count",
+      "tr": "/kaʊnt/",
+      "ru": "считать / иметь значение"
+    },
+    {
+      "id": "w700",
+      "type": "word",
+      "rank": 700,
+      "en": "cover",
+      "tr": "/ˈkʌvər/",
+      "ru": "покрывать / обложка"
+    },
+    {
+      "id": "w701",
+      "type": "word",
+      "rank": 701,
+      "en": "sign",
+      "tr": "/saɪn/",
+      "ru": "подписывать / знак"
+    },
+    {
+      "id": "w702",
+      "type": "word",
+      "rank": 702,
+      "en": "charge",
+      "tr": "/tʃɑːdʒ/",
+      "ru": "заряжать / взимать плату"
+    },
+    {
+      "id": "w703",
+      "type": "word",
+      "rank": 703,
+      "en": "connect",
+      "tr": "/kəˈnekt/",
+      "ru": "подключать / соединять"
+    },
+    {
+      "id": "w704",
+      "type": "word",
+      "rank": 704,
+      "en": "disconnect",
+      "tr": "/ˌdɪskəˈnekt/",
+      "ru": "отключать"
+    },
+    {
+      "id": "w705",
+      "type": "word",
+      "rank": 705,
+      "en": "install",
+      "tr": "/ɪnˈstɔːl/",
+      "ru": "устанавливать"
+    },
+    {
+      "id": "w706",
+      "type": "word",
+      "rank": 706,
+      "en": "delete",
+      "tr": "/dɪˈliːt/",
+      "ru": "удалять"
+    },
+    {
+      "id": "w707",
+      "type": "word",
+      "rank": 707,
+      "en": "print",
+      "tr": "/prɪnt/",
+      "ru": "печатать"
+    },
+    {
+      "id": "w708",
+      "type": "word",
+      "rank": 708,
+      "en": "copy",
+      "tr": "/ˈkɒpi/",
+      "ru": "копировать / копия"
+    },
+    {
+      "id": "w709",
+      "type": "word",
+      "rank": 709,
+      "en": "paste",
+      "tr": "/peɪst/",
+      "ru": "вставлять"
     }
   ],
   "phrases": [
@@ -2385,6 +6153,1118 @@
       "en": "you never know",
       "tr": "/ju ˈnevər nəʊ/",
       "ru": "никогда не знаешь"
+    },
+    {
+      "id": "p61",
+      "type": "phrase",
+      "rank": 61,
+      "en": "how is it going",
+      "tr": "/haʊ ɪz ɪt ˈɡəʊɪŋ/",
+      "ru": "как дела? / как всё идёт?"
+    },
+    {
+      "id": "p62",
+      "type": "phrase",
+      "rank": 62,
+      "en": "what is going on",
+      "tr": "/wɒt ɪz ˈɡəʊɪŋ ɒn/",
+      "ru": "что происходит?"
+    },
+    {
+      "id": "p63",
+      "type": "phrase",
+      "rank": 63,
+      "en": "I see what you mean",
+      "tr": "/aɪ siː wɒt juː miːn/",
+      "ru": "я понимаю, о чём ты"
+    },
+    {
+      "id": "p64",
+      "type": "phrase",
+      "rank": 64,
+      "en": "that makes total sense",
+      "tr": "/ðæt meɪks ˈtəʊtl sens/",
+      "ru": "это абсолютно логично"
+    },
+    {
+      "id": "p65",
+      "type": "phrase",
+      "rank": 65,
+      "en": "I have no idea",
+      "tr": "/aɪ hæv nəʊ aɪˈdɪə/",
+      "ru": "понятия не имею"
+    },
+    {
+      "id": "p66",
+      "type": "phrase",
+      "rank": 66,
+      "en": "it depends",
+      "tr": "/ɪt dɪˈpendz/",
+      "ru": "зависит от ситуации"
+    },
+    {
+      "id": "p67",
+      "type": "phrase",
+      "rank": 67,
+      "en": "not really",
+      "tr": "/nɒt ˈrɪəli/",
+      "ru": "не особо / не совсем"
+    },
+    {
+      "id": "p68",
+      "type": "phrase",
+      "rank": 68,
+      "en": "sort of / kind of",
+      "tr": "/sɔːt əv/",
+      "ru": "типа того / вроде как"
+    },
+    {
+      "id": "p69",
+      "type": "phrase",
+      "rank": 69,
+      "en": "as a matter of fact",
+      "tr": "/æz ə ˈmætər əv fækt/",
+      "ru": "вообще-то / на самом деле"
+    },
+    {
+      "id": "p70",
+      "type": "phrase",
+      "rank": 70,
+      "en": "in other words",
+      "tr": "/ɪn ˈʌðər wɜːdz/",
+      "ru": "другими словами"
+    },
+    {
+      "id": "p71",
+      "type": "phrase",
+      "rank": 71,
+      "en": "on the other hand",
+      "tr": "/ɒn ði ˈʌðər hænd/",
+      "ru": "с другой стороны"
+    },
+    {
+      "id": "p72",
+      "type": "phrase",
+      "rank": 72,
+      "en": "all of a sudden",
+      "tr": "/ɔːl əv ə ˈsʌdn/",
+      "ru": "вдруг / внезапно"
+    },
+    {
+      "id": "p73",
+      "type": "phrase",
+      "rank": 73,
+      "en": "right away",
+      "tr": "/raɪt əˈweɪ/",
+      "ru": "прямо сейчас / немедленно"
+    },
+    {
+      "id": "p74",
+      "type": "phrase",
+      "rank": 74,
+      "en": "in a hurry",
+      "tr": "/ɪn ə ˈhʌri/",
+      "ru": "в спешке"
+    },
+    {
+      "id": "p75",
+      "type": "phrase",
+      "rank": 75,
+      "en": "in a row",
+      "tr": "/ɪn ə rəʊ/",
+      "ru": "подряд"
+    },
+    {
+      "id": "p76",
+      "type": "phrase",
+      "rank": 76,
+      "en": "once in a while",
+      "tr": "/wʌns ɪn ə waɪl/",
+      "ru": "время от времени"
+    },
+    {
+      "id": "p77",
+      "type": "phrase",
+      "rank": 77,
+      "en": "from time to time",
+      "tr": "/frɒm taɪm tə taɪm/",
+      "ru": "иногда / периодически"
+    },
+    {
+      "id": "p78",
+      "type": "phrase",
+      "rank": 78,
+      "en": "sooner or later",
+      "tr": "/ˈsuːnər ɔː ˈleɪtər/",
+      "ru": "рано или поздно"
+    },
+    {
+      "id": "p79",
+      "type": "phrase",
+      "rank": 79,
+      "en": "better late than never",
+      "tr": "/ˈbetər leɪt ðæn ˈnevər/",
+      "ru": "лучше поздно, чем никогда"
+    },
+    {
+      "id": "p80",
+      "type": "phrase",
+      "rank": 80,
+      "en": "first of all",
+      "tr": "/fɜːst əv ɔːl/",
+      "ru": "прежде всего"
+    },
+    {
+      "id": "p81",
+      "type": "phrase",
+      "rank": 81,
+      "en": "by the time",
+      "tr": "/baɪ ðə taɪm/",
+      "ru": "к тому времени как"
+    },
+    {
+      "id": "p82",
+      "type": "phrase",
+      "rank": 82,
+      "en": "in the meantime",
+      "tr": "/ɪn ðə ˈmiːntaɪm/",
+      "ru": "тем временем"
+    },
+    {
+      "id": "p83",
+      "type": "phrase",
+      "rank": 83,
+      "en": "for good",
+      "tr": "/fɔː ɡʊd/",
+      "ru": "навсегда"
+    },
+    {
+      "id": "p84",
+      "type": "phrase",
+      "rank": 84,
+      "en": "out of order",
+      "tr": "/aʊt əv ˈɔːdər/",
+      "ru": "не работает / сломано"
+    },
+    {
+      "id": "p85",
+      "type": "phrase",
+      "rank": 85,
+      "en": "up to date",
+      "tr": "/ʌp tə deɪt/",
+      "ru": "актуальный / в курсе дел"
+    },
+    {
+      "id": "p86",
+      "type": "phrase",
+      "rank": 86,
+      "en": "check it out",
+      "tr": "/tʃek ɪt aʊt/",
+      "ru": "посмотри / зацени"
+    },
+    {
+      "id": "p87",
+      "type": "phrase",
+      "rank": 87,
+      "en": "keep it up",
+      "tr": "/kiːp ɪt ʌp/",
+      "ru": "так держать!"
+    },
+    {
+      "id": "p88",
+      "type": "phrase",
+      "rank": 88,
+      "en": "hang in there",
+      "tr": "/hæŋ ɪn ðeər/",
+      "ru": "держись / не сдавайся"
+    },
+    {
+      "id": "p89",
+      "type": "phrase",
+      "rank": 89,
+      "en": "calm down",
+      "tr": "/kɑːm daʊn/",
+      "ru": "успокойся"
+    },
+    {
+      "id": "p90",
+      "type": "phrase",
+      "rank": 90,
+      "en": "give me a break",
+      "tr": "/ɡɪv mi ə breɪk/",
+      "ru": "да ладно тебе / оставь меня в покое"
+    },
+    {
+      "id": "p91",
+      "type": "phrase",
+      "rank": 91,
+      "en": "give it a try",
+      "tr": "/ɡɪv ɪt ə traɪ/",
+      "ru": "попробуй это"
+    },
+    {
+      "id": "p92",
+      "type": "phrase",
+      "rank": 92,
+      "en": "do me a favor",
+      "tr": "/duː mi ə ˈfeɪvər/",
+      "ru": "сделай мне одолжение"
+    },
+    {
+      "id": "p93",
+      "type": "phrase",
+      "rank": 93,
+      "en": "keep an eye on",
+      "tr": "/kiːp ən aɪ ɒn/",
+      "ru": "присматривать за"
+    },
+    {
+      "id": "p94",
+      "type": "phrase",
+      "rank": 94,
+      "en": "get in touch",
+      "tr": "/ɡet ɪn tʌtʃ/",
+      "ru": "связаться"
+    },
+    {
+      "id": "p95",
+      "type": "phrase",
+      "rank": 95,
+      "en": "catch up with",
+      "tr": "/kætʃ ʌp wɪð/",
+      "ru": "наверстать / поболтать о новостях"
+    },
+    {
+      "id": "p96",
+      "type": "phrase",
+      "rank": 96,
+      "en": "drop by",
+      "tr": "/drɒp baɪ/",
+      "ru": "заглянуть ненадолго"
+    },
+    {
+      "id": "p97",
+      "type": "phrase",
+      "rank": 97,
+      "en": "deal with",
+      "tr": "/diːl wɪð/",
+      "ru": "справляться / иметь дело с"
+    },
+    {
+      "id": "p98",
+      "type": "phrase",
+      "rank": 98,
+      "en": "look into",
+      "tr": "/lʊk ˈɪntuː/",
+      "ru": "разобраться в вопросе / изучить"
+    },
+    {
+      "id": "p99",
+      "type": "phrase",
+      "rank": 99,
+      "en": "put off",
+      "tr": "/pʊt ɒf/",
+      "ru": "откладывать"
+    },
+    {
+      "id": "p100",
+      "type": "phrase",
+      "rank": 100,
+      "en": "turn down",
+      "tr": "/tɜːn daʊn/",
+      "ru": "отклонить / убавить"
+    },
+    {
+      "id": "p101",
+      "type": "phrase",
+      "rank": 101,
+      "en": "turn up",
+      "tr": "/tɜːn ʌp/",
+      "ru": "прибавить / появиться"
+    },
+    {
+      "id": "p102",
+      "type": "phrase",
+      "rank": 102,
+      "en": "bring up",
+      "tr": "/brɪŋ ʌp/",
+      "ru": "поднять тему"
+    },
+    {
+      "id": "p103",
+      "type": "phrase",
+      "rank": 103,
+      "en": "give up",
+      "tr": "/ɡɪv ʌp/",
+      "ru": "сдаться / бросить"
+    },
+    {
+      "id": "p104",
+      "type": "phrase",
+      "rank": 104,
+      "en": "go ahead",
+      "tr": "/ɡəʊ əˈhed/",
+      "ru": "давай / продолжай / можно"
+    },
+    {
+      "id": "p105",
+      "type": "phrase",
+      "rank": 105,
+      "en": "hold on",
+      "tr": "/həʊld ɒn/",
+      "ru": "подожди минутку"
+    },
+    {
+      "id": "p106",
+      "type": "phrase",
+      "rank": 106,
+      "en": "hurry up",
+      "tr": "/ˈhʌri ʌp/",
+      "ru": "поторопись"
+    },
+    {
+      "id": "p107",
+      "type": "phrase",
+      "rank": 107,
+      "en": "slow down",
+      "tr": "/sləʊ daʊn/",
+      "ru": "замедлись / не спеши"
+    },
+    {
+      "id": "p108",
+      "type": "phrase",
+      "rank": 108,
+      "en": "watch out",
+      "tr": "/wɒtʃ aʊt/",
+      "ru": "осторожно! / берегись!"
+    },
+    {
+      "id": "p109",
+      "type": "phrase",
+      "rank": 109,
+      "en": "wake up",
+      "tr": "/weɪk ʌp/",
+      "ru": "проснуться"
+    },
+    {
+      "id": "p110",
+      "type": "phrase",
+      "rank": 110,
+      "en": "get up",
+      "tr": "/ɡet ʌp/",
+      "ru": "встать (с кровати)"
+    },
+    {
+      "id": "p111",
+      "type": "phrase",
+      "rank": 111,
+      "en": "go to bed",
+      "tr": "/ɡəʊ tə bed/",
+      "ru": "ложиться спать"
+    },
+    {
+      "id": "p112",
+      "type": "phrase",
+      "rank": 112,
+      "en": "get ready",
+      "tr": "/ɡet ˈredi/",
+      "ru": "собираться / готовиться"
+    },
+    {
+      "id": "p113",
+      "type": "phrase",
+      "rank": 113,
+      "en": "head out",
+      "tr": "/hed aʊt/",
+      "ru": "выдвигаться / выходить"
+    },
+    {
+      "id": "p114",
+      "type": "phrase",
+      "rank": 114,
+      "en": "come back",
+      "tr": "/kʌm bæk/",
+      "ru": "возвращаться"
+    },
+    {
+      "id": "p115",
+      "type": "phrase",
+      "rank": 115,
+      "en": "get back to you",
+      "tr": "/ɡet bæk tə juː/",
+      "ru": "вернуться с ответом"
+    },
+    {
+      "id": "p116",
+      "type": "phrase",
+      "rank": 116,
+      "en": "let me check",
+      "tr": "/let mi tʃek/",
+      "ru": "дай-ка я проверю"
+    },
+    {
+      "id": "p117",
+      "type": "phrase",
+      "rank": 117,
+      "en": "I appreciate it",
+      "tr": "/aɪ əˈpriːʃieɪt ɪt/",
+      "ru": "я это ценю / спасибо"
+    },
+    {
+      "id": "p118",
+      "type": "phrase",
+      "rank": 118,
+      "en": "my bad",
+      "tr": "/maɪ bæd/",
+      "ru": "мой косяк / извини"
+    },
+    {
+      "id": "p119",
+      "type": "phrase",
+      "rank": 119,
+      "en": "don't worry about it",
+      "tr": "/dəʊnt ˈwʌri əˈbaʊt ɪt/",
+      "ru": "не парься / забудь"
+    },
+    {
+      "id": "p120",
+      "type": "phrase",
+      "rank": 120,
+      "en": "it's up to you",
+      "tr": "/ɪts ʌp tə juː/",
+      "ru": "как скажешь / решать тебе"
+    },
+    {
+      "id": "p121",
+      "type": "phrase",
+      "rank": 121,
+      "en": "are you kidding me",
+      "tr": "/ɑː ju ˈkɪdɪŋ mi/",
+      "ru": "ты шутишь?"
+    },
+    {
+      "id": "p122",
+      "type": "phrase",
+      "rank": 122,
+      "en": "believe it or not",
+      "tr": "/bɪˈliːv ɪt ɔː nɒt/",
+      "ru": "хочешь верь, хочешь нет"
+    },
+    {
+      "id": "p123",
+      "type": "phrase",
+      "rank": 123,
+      "en": "can I help you",
+      "tr": "/kæn aɪ help ju/",
+      "ru": "могу я вам помочь?"
+    },
+    {
+      "id": "p124",
+      "type": "phrase",
+      "rank": 124,
+      "en": "could you repeat that",
+      "tr": "/kʊd ju rɪˈpiːt ðæt/",
+      "ru": "не могли бы вы повторить?"
+    },
+    {
+      "id": "p125",
+      "type": "phrase",
+      "rank": 125,
+      "en": "does that make sense",
+      "tr": "/dʌz ðæt meɪk sens/",
+      "ru": "это понятно? / звучит логично?"
+    },
+    {
+      "id": "p126",
+      "type": "phrase",
+      "rank": 126,
+      "en": "enjoy your meal",
+      "tr": "/ɪnˈdʒɔɪ jɔː miːl/",
+      "ru": "приятного аппетита"
+    },
+    {
+      "id": "p127",
+      "type": "phrase",
+      "rank": 127,
+      "en": "excuse me",
+      "tr": "/ɪkˈskjuːz mi/",
+      "ru": "извините (обращение / пройти)"
+    },
+    {
+      "id": "p128",
+      "type": "phrase",
+      "rank": 128,
+      "en": "feel free to ask",
+      "tr": "/fiːl friː tə ɑːsk/",
+      "ru": "не стесняйтесь спрашивать"
+    },
+    {
+      "id": "p129",
+      "type": "phrase",
+      "rank": 129,
+      "en": "for example",
+      "tr": "/fɔːr ɪɡˈzɑːmpl/",
+      "ru": "например"
+    },
+    {
+      "id": "p130",
+      "type": "phrase",
+      "rank": 130,
+      "en": "good luck",
+      "tr": "/ɡʊd lʌk/",
+      "ru": "удачи!"
+    },
+    {
+      "id": "p131",
+      "type": "phrase",
+      "rank": 131,
+      "en": "have a good one",
+      "tr": "/hæv ə ɡʊd wʌn/",
+      "ru": "хорошего дня!"
+    },
+    {
+      "id": "p132",
+      "type": "phrase",
+      "rank": 132,
+      "en": "have a safe trip",
+      "tr": "/hæv ə seɪf trɪp/",
+      "ru": "счастливого пути!"
+    },
+    {
+      "id": "p133",
+      "type": "phrase",
+      "rank": 133,
+      "en": "help yourself",
+      "tr": "/help jɔːˈself/",
+      "ru": "угощайся / бери сам"
+    },
+    {
+      "id": "p134",
+      "type": "phrase",
+      "rank": 134,
+      "en": "how long does it take",
+      "tr": "/haʊ lɒŋ dʌz ɪt teɪk/",
+      "ru": "сколько это занимает времени?"
+    },
+    {
+      "id": "p135",
+      "type": "phrase",
+      "rank": 135,
+      "en": "how much is it",
+      "tr": "/haʊ mʌtʃ ɪz ɪt/",
+      "ru": "сколько это стоит?"
+    },
+    {
+      "id": "p136",
+      "type": "phrase",
+      "rank": 136,
+      "en": "I agree with you",
+      "tr": "/aɪ əˈɡriː wɪð ju/",
+      "ru": "я с тобой согласен"
+    },
+    {
+      "id": "p137",
+      "type": "phrase",
+      "rank": 137,
+      "en": "I am on my way",
+      "tr": "/aɪ æm ɒn maɪ weɪ/",
+      "ru": "я уже в пути"
+    },
+    {
+      "id": "p138",
+      "type": "phrase",
+      "rank": 138,
+      "en": "I am running late",
+      "tr": "/aɪ æm ˈrʌnɪŋ leɪt/",
+      "ru": "я опаздываю"
+    },
+    {
+      "id": "p139",
+      "type": "phrase",
+      "rank": 139,
+      "en": "I am sorry to hear that",
+      "tr": "/aɪ æm ˈsɒri tə hɪə ðæt/",
+      "ru": "мне жаль это слышать"
+    },
+    {
+      "id": "p140",
+      "type": "phrase",
+      "rank": 140,
+      "en": "I cannot wait",
+      "tr": "/aɪ ˈkænɒt weɪt/",
+      "ru": "не могу дождаться"
+    },
+    {
+      "id": "p141",
+      "type": "phrase",
+      "rank": 141,
+      "en": "I changed my mind",
+      "tr": "/aɪ tʃeɪndʒd maɪ maɪnd/",
+      "ru": "я передумал"
+    },
+    {
+      "id": "p142",
+      "type": "phrase",
+      "rank": 142,
+      "en": "I do not mind",
+      "tr": "/aɪ dəʊnt maɪnd/",
+      "ru": "я не против / мне всё равно"
+    },
+    {
+      "id": "p143",
+      "type": "phrase",
+      "rank": 143,
+      "en": "I doubt it",
+      "tr": "/aɪ daʊt ɪt/",
+      "ru": "сомневаюсь в этом"
+    },
+    {
+      "id": "p144",
+      "type": "phrase",
+      "rank": 144,
+      "en": "I feel you",
+      "tr": "/aɪ fiːl ju/",
+      "ru": "я тебя понимаю"
+    },
+    {
+      "id": "p145",
+      "type": "phrase",
+      "rank": 145,
+      "en": "I forgot",
+      "tr": "/aɪ fəˈɡɒt/",
+      "ru": "я забыл"
+    },
+    {
+      "id": "p146",
+      "type": "phrase",
+      "rank": 146,
+      "en": "I get it",
+      "tr": "/aɪ ɡet ɪt/",
+      "ru": "я понял / дошло"
+    },
+    {
+      "id": "p147",
+      "type": "phrase",
+      "rank": 147,
+      "en": "I guess so",
+      "tr": "/aɪ ɡes səʊ/",
+      "ru": "наверное / пожалуй"
+    },
+    {
+      "id": "p148",
+      "type": "phrase",
+      "rank": 148,
+      "en": "I owe you one",
+      "tr": "/aɪ əʊ ju wʌn/",
+      "ru": "я у тебя в долгу"
+    },
+    {
+      "id": "p149",
+      "type": "phrase",
+      "rank": 149,
+      "en": "I will be right back",
+      "tr": "/aɪ wɪl bi raɪt bæk/",
+      "ru": "я скоро вернусь"
+    },
+    {
+      "id": "p150",
+      "type": "phrase",
+      "rank": 150,
+      "en": "I will take it",
+      "tr": "/aɪ wɪl teɪk ɪt/",
+      "ru": "я возьму это (покупка)"
+    },
+    {
+      "id": "p151",
+      "type": "phrase",
+      "rank": 151,
+      "en": "in case of emergency",
+      "tr": "/ɪn keɪs əv ɪˈmɜːdʒənsi/",
+      "ru": "в экстренном случае"
+    },
+    {
+      "id": "p152",
+      "type": "phrase",
+      "rank": 152,
+      "en": "in my opinion",
+      "tr": "/ɪn maɪ əˈpɪnjən/",
+      "ru": "по моему мнению"
+    },
+    {
+      "id": "p153",
+      "type": "phrase",
+      "rank": 153,
+      "en": "is everything okay",
+      "tr": "/ɪz ˈevrɪθɪŋ əʊˈkeɪ/",
+      "ru": "всё в порядке?"
+    },
+    {
+      "id": "p154",
+      "type": "phrase",
+      "rank": 154,
+      "en": "it does not matter",
+      "tr": "/ɪt dʌznt ˈmætər/",
+      "ru": "это не имеет значения"
+    },
+    {
+      "id": "p155",
+      "type": "phrase",
+      "rank": 155,
+      "en": "it is not worth it",
+      "tr": "/ɪt ɪz nɒt wɜːθ ɪt/",
+      "ru": "оно того не стоит"
+    },
+    {
+      "id": "p156",
+      "type": "phrase",
+      "rank": 156,
+      "en": "it is up to you",
+      "tr": "/ɪts ʌp tə ju/",
+      "ru": "тебе решать"
+    },
+    {
+      "id": "p157",
+      "type": "phrase",
+      "rank": 157,
+      "en": "just a second",
+      "tr": "/dʒʌst ə ˈsekənd/",
+      "ru": "секундочку"
+    },
+    {
+      "id": "p158",
+      "type": "phrase",
+      "rank": 158,
+      "en": "keep your voice down",
+      "tr": "/kiːp jɔː vɔɪs daʊn/",
+      "ru": "говори тише"
+    },
+    {
+      "id": "p159",
+      "type": "phrase",
+      "rank": 159,
+      "en": "leave me alone",
+      "tr": "/liːv mi əˈləʊn/",
+      "ru": "оставь меня в покое"
+    },
+    {
+      "id": "p160",
+      "type": "phrase",
+      "rank": 160,
+      "en": "let us get started",
+      "tr": "/lets ɡet ˈstɑːtɪd/",
+      "ru": "давайте начнём"
+    },
+    {
+      "id": "p161",
+      "type": "phrase",
+      "rank": 161,
+      "en": "long time no see",
+      "tr": "/lɒŋ taɪm nəʊ siː/",
+      "ru": "давно не виделись"
+    },
+    {
+      "id": "p162",
+      "type": "phrase",
+      "rank": 162,
+      "en": "make yourself at home",
+      "tr": "/meɪk jɔːˈself æt həʊm/",
+      "ru": "чувствуй себя как дома"
+    },
+    {
+      "id": "p163",
+      "type": "phrase",
+      "rank": 163,
+      "en": "mind your own business",
+      "tr": "/maɪnd jɔːr əʊn ˈbɪznəs/",
+      "ru": "не лезь не в своё дело"
+    },
+    {
+      "id": "p164",
+      "type": "phrase",
+      "rank": 164,
+      "en": "nice to meet you",
+      "tr": "/naɪs tə miːt ju/",
+      "ru": "приятно познакомиться"
+    },
+    {
+      "id": "p165",
+      "type": "phrase",
+      "rank": 165,
+      "en": "no problem at all",
+      "tr": "/nəʊ ˈprɒbləm æt ɔːl/",
+      "ru": "вообще без проблем"
+    },
+    {
+      "id": "p166",
+      "type": "phrase",
+      "rank": 166,
+      "en": "not a chance",
+      "tr": "/nɒt ə tʃɑːns/",
+      "ru": "ни за что / без шансов"
+    },
+    {
+      "id": "p167",
+      "type": "phrase",
+      "rank": 167,
+      "en": "nothing much",
+      "tr": "/ˈnʌθɪŋ mʌtʃ/",
+      "ru": "да ничего особенного"
+    },
+    {
+      "id": "p168",
+      "type": "phrase",
+      "rank": 168,
+      "en": "on the other side",
+      "tr": "/ɒn ði ˈʌðər saɪd/",
+      "ru": "с другой стороны"
+    },
+    {
+      "id": "p169",
+      "type": "phrase",
+      "rank": 169,
+      "en": "once more",
+      "tr": "/wʌns mɔːr/",
+      "ru": "ещё раз"
+    },
+    {
+      "id": "p170",
+      "type": "phrase",
+      "rank": 170,
+      "en": "out of stock",
+      "tr": "/aʊt əv stɒk/",
+      "ru": "нет в наличии"
+    },
+    {
+      "id": "p171",
+      "type": "phrase",
+      "rank": 171,
+      "en": "please have a seat",
+      "tr": "/pliːz hæv ə siːt/",
+      "ru": "пожалуйста, присаживайтесь"
+    },
+    {
+      "id": "p172",
+      "type": "phrase",
+      "rank": 172,
+      "en": "same here",
+      "tr": "/seɪm hɪər/",
+      "ru": "у меня так же / аналогично"
+    },
+    {
+      "id": "p173",
+      "type": "phrase",
+      "rank": 173,
+      "en": "see you later",
+      "tr": "/siː ju ˈleɪtər/",
+      "ru": "увидимся позже"
+    },
+    {
+      "id": "p174",
+      "type": "phrase",
+      "rank": 174,
+      "en": "see you tomorrow",
+      "tr": "/siː ju təˈmɒrəʊ/",
+      "ru": "увидимся завтра"
+    },
+    {
+      "id": "p175",
+      "type": "phrase",
+      "rank": 175,
+      "en": "speak slowly please",
+      "tr": "/spiːk ˈsləʊli pliːz/",
+      "ru": "говорите медленнее, пожалуйста"
+    },
+    {
+      "id": "p176",
+      "type": "phrase",
+      "rank": 176,
+      "en": "take your time",
+      "tr": "/teɪk jɔː taɪm/",
+      "ru": "не торопись"
+    },
+    {
+      "id": "p177",
+      "type": "phrase",
+      "rank": 177,
+      "en": "tell me about it",
+      "tr": "/tel mi əˈbaʊt ɪt/",
+      "ru": "и не говори! / сам знаю"
+    },
+    {
+      "id": "p178",
+      "type": "phrase",
+      "rank": 178,
+      "en": "thank you anyway",
+      "tr": "/θæŋk ju ˈeniweɪ/",
+      "ru": "в любом случае спасибо"
+    },
+    {
+      "id": "p179",
+      "type": "phrase",
+      "rank": 179,
+      "en": "that is a good point",
+      "tr": "/ðæt ɪz ə ɡʊd pɔɪnt/",
+      "ru": "хорошее замечание / дельная мысль"
+    },
+    {
+      "id": "p180",
+      "type": "phrase",
+      "rank": 180,
+      "en": "that sounds great",
+      "tr": "/ðæt saʊndz ɡreɪt/",
+      "ru": "звучит отлично"
+    },
+    {
+      "id": "p181",
+      "type": "phrase",
+      "rank": 181,
+      "en": "the same to you",
+      "tr": "/ðə seɪm tə ju/",
+      "ru": "и тебе того же"
+    },
+    {
+      "id": "p182",
+      "type": "phrase",
+      "rank": 182,
+      "en": "time is up",
+      "tr": "/taɪm ɪz ʌp/",
+      "ru": "время вышло"
+    },
+    {
+      "id": "p183",
+      "type": "phrase",
+      "rank": 183,
+      "en": "what a pity",
+      "tr": "/wɒt ə ˈpɪti/",
+      "ru": "какая жалость"
+    },
+    {
+      "id": "p184",
+      "type": "phrase",
+      "rank": 184,
+      "en": "what a surprise",
+      "tr": "/wɒt ə səˈpraɪz/",
+      "ru": "вот так сюрприз!"
+    },
+    {
+      "id": "p185",
+      "type": "phrase",
+      "rank": 185,
+      "en": "what do you mean",
+      "tr": "/wɒt du ju miːn/",
+      "ru": "что ты имеешь в виду?"
+    },
+    {
+      "id": "p186",
+      "type": "phrase",
+      "rank": 186,
+      "en": "what do you think",
+      "tr": "/wɒt du ju θɪŋk/",
+      "ru": "что ты думаешь?"
+    },
+    {
+      "id": "p187",
+      "type": "phrase",
+      "rank": 187,
+      "en": "what is the matter",
+      "tr": "/wɒt ɪz ðə ˈmætər/",
+      "ru": "в чём дело? / что случилось?"
+    },
+    {
+      "id": "p188",
+      "type": "phrase",
+      "rank": 188,
+      "en": "what time is it",
+      "tr": "/wɒt taɪm ɪz ɪt/",
+      "ru": "который час?"
+    },
+    {
+      "id": "p189",
+      "type": "phrase",
+      "rank": 189,
+      "en": "where are you from",
+      "tr": "/weər ɑː ju frɒm/",
+      "ru": "откуда ты?"
+    },
+    {
+      "id": "p190",
+      "type": "phrase",
+      "rank": 190,
+      "en": "where is the bathroom",
+      "tr": "/weər ɪz ðə ˈbɑːθruːm/",
+      "ru": "где находится туалет?"
+    },
+    {
+      "id": "p191",
+      "type": "phrase",
+      "rank": 191,
+      "en": "would you like some",
+      "tr": "/wʊd ju laɪk sʌm/",
+      "ru": "хотите немного?"
+    },
+    {
+      "id": "p192",
+      "type": "phrase",
+      "rank": 192,
+      "en": "you are welcome",
+      "tr": "/ju ɑː ˈwelkəm/",
+      "ru": "пожалуйста (в ответ на спасибо)"
+    },
+    {
+      "id": "p193",
+      "type": "phrase",
+      "rank": 193,
+      "en": "you got it",
+      "tr": "/ju ɡɒt ɪt/",
+      "ru": "будет сделано / договорились"
+    },
+    {
+      "id": "p194",
+      "type": "phrase",
+      "rank": 194,
+      "en": "you look great",
+      "tr": "/ju lʊk ɡreɪt/",
+      "ru": "ты отлично выглядишь"
+    },
+    {
+      "id": "p195",
+      "type": "phrase",
+      "rank": 195,
+      "en": "you made my day",
+      "tr": "/ju meɪd maɪ deɪ/",
+      "ru": "ты сделал мой день"
+    },
+    {
+      "id": "p196",
+      "type": "phrase",
+      "rank": 196,
+      "en": "as far as I know",
+      "tr": "/æz fɑːr æz aɪ nəʊ/",
+      "ru": "насколько я знаю"
+    },
+    {
+      "id": "p197",
+      "type": "phrase",
+      "rank": 197,
+      "en": "from now on",
+      "tr": "/frɒm naʊ ɒn/",
+      "ru": "отныне / с этого момента"
+    },
+    {
+      "id": "p198",
+      "type": "phrase",
+      "rank": 198,
+      "en": "just a minute",
+      "tr": "/dʒʌst ə ˈmɪnɪt/",
+      "ru": "минуточку"
+    },
+    {
+      "id": "p199",
+      "type": "phrase",
+      "rank": 199,
+      "en": "right now",
+      "tr": "/raɪt naʊ/",
+      "ru": "прямо сейчас"
     }
   ]
 }
