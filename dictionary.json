@@ -7999,6 +7999,1606 @@
       "en": "grade",
       "tr": "/ɡreɪd/",
       "ru": "оценка / класс"
+    },
+    {
+      "id": "w1001",
+      "type": "word",
+      "rank": 1001,
+      "en": "ability",
+      "tr": "/əˈbɪləti/",
+      "ru": "способность / умение"
+    },
+    {
+      "id": "w1002",
+      "type": "word",
+      "rank": 1002,
+      "en": "above",
+      "tr": "/əˈbʌv/",
+      "ru": "выше / над"
+    },
+    {
+      "id": "w1003",
+      "type": "word",
+      "rank": 1003,
+      "en": "abroad",
+      "tr": "/əˈbrɔːd/",
+      "ru": "за границей"
+    },
+    {
+      "id": "w1004",
+      "type": "word",
+      "rank": 1004,
+      "en": "absence",
+      "tr": "/ˈæbsəns/",
+      "ru": "отсутствие"
+    },
+    {
+      "id": "w1005",
+      "type": "word",
+      "rank": 1005,
+      "en": "absolute",
+      "tr": "/ˈæbsəluːt/",
+      "ru": "абсолютный"
+    },
+    {
+      "id": "w1006",
+      "type": "word",
+      "rank": 1006,
+      "en": "abstract",
+      "tr": "/ˈæbstrækt/",
+      "ru": "абстрактный"
+    },
+    {
+      "id": "w1007",
+      "type": "word",
+      "rank": 1007,
+      "en": "academic",
+      "tr": "/ˌækəˈdemɪk/",
+      "ru": "академический / учебный"
+    },
+    {
+      "id": "w1008",
+      "type": "word",
+      "rank": 1008,
+      "en": "access",
+      "tr": "/ˈækses/",
+      "ru": "доступ / иметь доступ"
+    },
+    {
+      "id": "w1009",
+      "type": "word",
+      "rank": 1009,
+      "en": "accurate",
+      "tr": "/ˈækjərət/",
+      "ru": "точный"
+    },
+    {
+      "id": "w1010",
+      "type": "word",
+      "rank": 1010,
+      "en": "accuse",
+      "tr": "/əˈkjuːz/",
+      "ru": "обвинять"
+    },
+    {
+      "id": "w1011",
+      "type": "word",
+      "rank": 1011,
+      "en": "adapt",
+      "tr": "/əˈdæpt/",
+      "ru": "адаптироваться"
+    },
+    {
+      "id": "w1012",
+      "type": "word",
+      "rank": 1012,
+      "en": "adequate",
+      "tr": "/ˈædɪkwət/",
+      "ru": "достаточный / адекватный"
+    },
+    {
+      "id": "w1013",
+      "type": "word",
+      "rank": 1013,
+      "en": "adjust",
+      "tr": "/əˈdʒʌst/",
+      "ru": "регулировать / настраивать"
+    },
+    {
+      "id": "w1014",
+      "type": "word",
+      "rank": 1014,
+      "en": "administration",
+      "tr": "/ədˌmɪnɪˈstreɪʃn/",
+      "ru": "администрация"
+    },
+    {
+      "id": "w1015",
+      "type": "word",
+      "rank": 1015,
+      "en": "advantage",
+      "tr": "/ədˈvɑːntɪdʒ/",
+      "ru": "преимущество"
+    },
+    {
+      "id": "w1016",
+      "type": "word",
+      "rank": 1016,
+      "en": "adventure",
+      "tr": "/ədˈventʃər/",
+      "ru": "приключение"
+    },
+    {
+      "id": "w1017",
+      "type": "word",
+      "rank": 1017,
+      "en": "agency",
+      "tr": "/ˈeɪdʒənsi/",
+      "ru": "агентство"
+    },
+    {
+      "id": "w1018",
+      "type": "word",
+      "rank": 1018,
+      "en": "agenda",
+      "tr": "/əˈdʒendə/",
+      "ru": "повестка дня"
+    },
+    {
+      "id": "w1019",
+      "type": "word",
+      "rank": 1019,
+      "en": "aggressive",
+      "tr": "/əˈɡresɪv/",
+      "ru": "агрессивный"
+    },
+    {
+      "id": "w1020",
+      "type": "word",
+      "rank": 1020,
+      "en": "agreement",
+      "tr": "/əˈɡriːmənt/",
+      "ru": "соглашение / договор"
+    },
+    {
+      "id": "w1021",
+      "type": "word",
+      "rank": 1021,
+      "en": "airline",
+      "tr": "/ˈeəlaɪn/",
+      "ru": "авиакомпания"
+    },
+    {
+      "id": "w1022",
+      "type": "word",
+      "rank": 1022,
+      "en": "alarm",
+      "tr": "/əˈlɑːm/",
+      "ru": "будильник / тревога"
+    },
+    {
+      "id": "w1023",
+      "type": "word",
+      "rank": 1023,
+      "en": "album",
+      "tr": "/ˈælbəm/",
+      "ru": "альбом"
+    },
+    {
+      "id": "w1024",
+      "type": "word",
+      "rank": 1024,
+      "en": "alcohol",
+      "tr": "/ˈælkəhɒl/",
+      "ru": "алкоголь"
+    },
+    {
+      "id": "w1025",
+      "type": "word",
+      "rank": 1025,
+      "en": "alive",
+      "tr": "/əˈlaɪv/",
+      "ru": "живой"
+    },
+    {
+      "id": "w1026",
+      "type": "word",
+      "rank": 1026,
+      "en": "allowable",
+      "tr": "/əˈlaʊəbl/",
+      "ru": "допустимый"
+    },
+    {
+      "id": "w1027",
+      "type": "word",
+      "rank": 1027,
+      "en": "alter",
+      "tr": "/ˈɔːltər/",
+      "ru": "изменять"
+    },
+    {
+      "id": "w1028",
+      "type": "word",
+      "rank": 1028,
+      "en": "alternative",
+      "tr": "/ɔːlˈtɜːnətɪv/",
+      "ru": "альтернатива"
+    },
+    {
+      "id": "w1029",
+      "type": "word",
+      "rank": 1029,
+      "en": "ambition",
+      "tr": "/æmˈbɪʃn/",
+      "ru": "амбиция / стремление"
+    },
+    {
+      "id": "w1030",
+      "type": "word",
+      "rank": 1030,
+      "en": "amount",
+      "tr": "/əˈmaʊnt/",
+      "ru": "количество / сумма"
+    },
+    {
+      "id": "w1031",
+      "type": "word",
+      "rank": 1031,
+      "en": "analysis",
+      "tr": "/əˈnæləsɪs/",
+      "ru": "анализ"
+    },
+    {
+      "id": "w1032",
+      "type": "word",
+      "rank": 1032,
+      "en": "ancient",
+      "tr": "/ˈeɪnʃənt/",
+      "ru": "древний"
+    },
+    {
+      "id": "w1033",
+      "type": "word",
+      "rank": 1033,
+      "en": "angle",
+      "tr": "/ˈæŋɡl/",
+      "ru": "угол / ракурс"
+    },
+    {
+      "id": "w1034",
+      "type": "word",
+      "rank": 1034,
+      "en": "annual",
+      "tr": "/ˈænjuəl/",
+      "ru": "ежегодный"
+    },
+    {
+      "id": "w1035",
+      "type": "word",
+      "rank": 1035,
+      "en": "anxiety",
+      "tr": "/æŋˈzaɪəti/",
+      "ru": "тревога / беспокойство"
+    },
+    {
+      "id": "w1036",
+      "type": "word",
+      "rank": 1036,
+      "en": "apology",
+      "tr": "/əˈpɒlədʒi/",
+      "ru": "извинение"
+    },
+    {
+      "id": "w1037",
+      "type": "word",
+      "rank": 1037,
+      "en": "apparent",
+      "tr": "/əˈpærənt/",
+      "ru": "очевидный"
+    },
+    {
+      "id": "w1038",
+      "type": "word",
+      "rank": 1038,
+      "en": "appeal",
+      "tr": "/əˈpiːl/",
+      "ru": "призыв / привлекательность"
+    },
+    {
+      "id": "w1039",
+      "type": "word",
+      "rank": 1039,
+      "en": "appetite",
+      "tr": "/ˈæpɪtaɪt/",
+      "ru": "аппетит"
+    },
+    {
+      "id": "w1040",
+      "type": "word",
+      "rank": 1040,
+      "en": "appointment",
+      "tr": "/əˈpɔɪntmənt/",
+      "ru": "запись / назначенная встреча"
+    },
+    {
+      "id": "w1041",
+      "type": "word",
+      "rank": 1041,
+      "en": "appreciate",
+      "tr": "/əˈpriːʃieɪt/",
+      "ru": "ценить / быть благодарным"
+    },
+    {
+      "id": "w1042",
+      "type": "word",
+      "rank": 1042,
+      "en": "appropriate",
+      "tr": "/əˈprəʊpriət/",
+      "ru": "подходящий / уместный"
+    },
+    {
+      "id": "w1043",
+      "type": "word",
+      "rank": 1043,
+      "en": "architect",
+      "tr": "/ˈɑːkɪtekt/",
+      "ru": "архитектор"
+    },
+    {
+      "id": "w1044",
+      "type": "word",
+      "rank": 1044,
+      "en": "area",
+      "tr": "/ˈeəriə/",
+      "ru": "область / район / площадь"
+    },
+    {
+      "id": "w1045",
+      "type": "word",
+      "rank": 1045,
+      "en": "argument",
+      "tr": "/ˈɑːɡjumənt/",
+      "ru": "спор / аргумент"
+    },
+    {
+      "id": "w1046",
+      "type": "word",
+      "rank": 1046,
+      "en": "arrest",
+      "tr": "/əˈrest/",
+      "ru": "арест / арестовывать"
+    },
+    {
+      "id": "w1047",
+      "type": "word",
+      "rank": 1047,
+      "en": "article",
+      "tr": "/ˈɑːtɪkl/",
+      "ru": "статья"
+    },
+    {
+      "id": "w1048",
+      "type": "word",
+      "rank": 1048,
+      "en": "artist",
+      "tr": "/ˈɑːtɪst/",
+      "ru": "художник / артист"
+    },
+    {
+      "id": "w1049",
+      "type": "word",
+      "rank": 1049,
+      "en": "aside",
+      "tr": "/əˈsaɪd/",
+      "ru": "в сторону"
+    },
+    {
+      "id": "w1050",
+      "type": "word",
+      "rank": 1050,
+      "en": "aspect",
+      "tr": "/ˈæspekt/",
+      "ru": "аспект / сторона"
+    },
+    {
+      "id": "w1051",
+      "type": "word",
+      "rank": 1051,
+      "en": "assess",
+      "tr": "/əˈses/",
+      "ru": "оценивать"
+    },
+    {
+      "id": "w1052",
+      "type": "word",
+      "rank": 1052,
+      "en": "asset",
+      "tr": "/ˈæset/",
+      "ru": "актив / ценность"
+    },
+    {
+      "id": "w1053",
+      "type": "word",
+      "rank": 1053,
+      "en": "assign",
+      "tr": "/əˈsaɪn/",
+      "ru": "назначать / поручать"
+    },
+    {
+      "id": "w1054",
+      "type": "word",
+      "rank": 1054,
+      "en": "assist",
+      "tr": "/əˈsɪst/",
+      "ru": "помогать / содействовать"
+    },
+    {
+      "id": "w1055",
+      "type": "word",
+      "rank": 1055,
+      "en": "assume",
+      "tr": "/əˈsjuːm/",
+      "ru": "предполагать"
+    },
+    {
+      "id": "w1056",
+      "type": "word",
+      "rank": 1056,
+      "en": "atmosphere",
+      "tr": "/ˈætməsfɪər/",
+      "ru": "атмосфера"
+    },
+    {
+      "id": "w1057",
+      "type": "word",
+      "rank": 1057,
+      "en": "attach",
+      "tr": "/əˈtætʃ/",
+      "ru": "прикреплять"
+    },
+    {
+      "id": "w1058",
+      "type": "word",
+      "rank": 1058,
+      "en": "attitude",
+      "tr": "/ˈætɪtjuːd/",
+      "ru": "отношение (к чему-то)"
+    },
+    {
+      "id": "w1059",
+      "type": "word",
+      "rank": 1059,
+      "en": "audience",
+      "tr": "/ˈɔːdiəns/",
+      "ru": "аудитория / зрители"
+    },
+    {
+      "id": "w1060",
+      "type": "word",
+      "rank": 1060,
+      "en": "author",
+      "tr": "/ˈɔːθər/",
+      "ru": "автор"
+    },
+    {
+      "id": "w1061",
+      "type": "word",
+      "rank": 1061,
+      "en": "automatic",
+      "tr": "/ˌɔːtəˈmætɪk/",
+      "ru": "автоматический"
+    },
+    {
+      "id": "w1062",
+      "type": "word",
+      "rank": 1062,
+      "en": "average",
+      "tr": "/ˈævərɪdʒ/",
+      "ru": "средний"
+    },
+    {
+      "id": "w1063",
+      "type": "word",
+      "rank": 1063,
+      "en": "award",
+      "tr": "/əˈwɔːd/",
+      "ru": "награда"
+    },
+    {
+      "id": "w1064",
+      "type": "word",
+      "rank": 1064,
+      "en": "aware",
+      "tr": "/əˈweər/",
+      "ru": "осведомлённый / знающий"
+    },
+    {
+      "id": "w1065",
+      "type": "word",
+      "rank": 1065,
+      "en": "background",
+      "tr": "/ˈbækɡraʊnd/",
+      "ru": "фон / опыт"
+    },
+    {
+      "id": "w1066",
+      "type": "word",
+      "rank": 1066,
+      "en": "balance",
+      "tr": "/ˈbæləns/",
+      "ru": "баланс / равновесие"
+    },
+    {
+      "id": "w1067",
+      "type": "word",
+      "rank": 1067,
+      "en": "ban",
+      "tr": "/bæn/",
+      "ru": "запрет / запрещать"
+    },
+    {
+      "id": "w1068",
+      "type": "word",
+      "rank": 1068,
+      "en": "band",
+      "tr": "/bænd/",
+      "ru": "музыкальная группа"
+    },
+    {
+      "id": "w1069",
+      "type": "word",
+      "rank": 1069,
+      "en": "barrier",
+      "tr": "/ˈbæriər/",
+      "ru": "барьер / препятствие"
+    },
+    {
+      "id": "w1070",
+      "type": "word",
+      "rank": 1070,
+      "en": "basic",
+      "tr": "/ˈbeɪsɪk/",
+      "ru": "базовый / основной"
+    },
+    {
+      "id": "w1071",
+      "type": "word",
+      "rank": 1071,
+      "en": "battle",
+      "tr": "/ˈbætl/",
+      "ru": "битва / сражение"
+    },
+    {
+      "id": "w1072",
+      "type": "word",
+      "rank": 1072,
+      "en": "beauty",
+      "tr": "/ˈbjuːti/",
+      "ru": "красота"
+    },
+    {
+      "id": "w1073",
+      "type": "word",
+      "rank": 1073,
+      "en": "behavior",
+      "tr": "/bɪˈheɪvjər/",
+      "ru": "поведение"
+    },
+    {
+      "id": "w1074",
+      "type": "word",
+      "rank": 1074,
+      "en": "belief",
+      "tr": "/bɪˈliːf/",
+      "ru": "вера / убеждение"
+    },
+    {
+      "id": "w1075",
+      "type": "word",
+      "rank": 1075,
+      "en": "benefit",
+      "tr": "/ˈbenɪfɪt/",
+      "ru": "польза / преимущество"
+    },
+    {
+      "id": "w1076",
+      "type": "word",
+      "rank": 1076,
+      "en": "beyond",
+      "tr": "/bɪˈjɒnd/",
+      "ru": "за пределами"
+    },
+    {
+      "id": "w1077",
+      "type": "word",
+      "rank": 1077,
+      "en": "billion",
+      "tr": "/ˈbɪljən/",
+      "ru": "миллиард"
+    },
+    {
+      "id": "w1078",
+      "type": "word",
+      "rank": 1078,
+      "en": "birth",
+      "tr": "/bɜːθ/",
+      "ru": "рождение"
+    },
+    {
+      "id": "w1079",
+      "type": "word",
+      "rank": 1079,
+      "en": "bitter",
+      "tr": "/ˈbɪtər/",
+      "ru": "горький"
+    },
+    {
+      "id": "w1080",
+      "type": "word",
+      "rank": 1080,
+      "en": "blind",
+      "tr": "/blaɪnd/",
+      "ru": "слепой"
+    },
+    {
+      "id": "w1081",
+      "type": "word",
+      "rank": 1081,
+      "en": "block",
+      "tr": "/blɒk/",
+      "ru": "блок / квартал / блокировать"
+    },
+    {
+      "id": "w1082",
+      "type": "word",
+      "rank": 1082,
+      "en": "blood",
+      "tr": "/blʌd/",
+      "ru": "кровь"
+    },
+    {
+      "id": "w1083",
+      "type": "word",
+      "rank": 1083,
+      "en": "board",
+      "tr": "/bɔːd/",
+      "ru": "доска / борт / правление"
+    },
+    {
+      "id": "w1084",
+      "type": "word",
+      "rank": 1084,
+      "en": "bonus",
+      "tr": "/ˈbəʊnəs/",
+      "ru": "бонус / премия"
+    },
+    {
+      "id": "w1085",
+      "type": "word",
+      "rank": 1085,
+      "en": "boost",
+      "tr": "/buːst/",
+      "ru": "повышать / стимул"
+    },
+    {
+      "id": "w1086",
+      "type": "word",
+      "rank": 1086,
+      "en": "bottom",
+      "tr": "/ˈbɒtəm/",
+      "ru": "дно / низ"
+    },
+    {
+      "id": "w1087",
+      "type": "word",
+      "rank": 1087,
+      "en": "boundary",
+      "tr": "/ˈbaʊndri/",
+      "ru": "граница"
+    },
+    {
+      "id": "w1088",
+      "type": "word",
+      "rank": 1088,
+      "en": "brain",
+      "tr": "/breɪn/",
+      "ru": "мозг"
+    },
+    {
+      "id": "w1089",
+      "type": "word",
+      "rank": 1089,
+      "en": "branch",
+      "tr": "/brɑːntʃ/",
+      "ru": "ветка / филиал"
+    },
+    {
+      "id": "w1090",
+      "type": "word",
+      "rank": 1090,
+      "en": "brand",
+      "tr": "/brænd/",
+      "ru": "бренд / марка"
+    },
+    {
+      "id": "w1091",
+      "type": "word",
+      "rank": 1091,
+      "en": "brave",
+      "tr": "/breɪv/",
+      "ru": "смелый / храбрый"
+    },
+    {
+      "id": "w1092",
+      "type": "word",
+      "rank": 1092,
+      "en": "breath",
+      "tr": "/breθ/",
+      "ru": "дыхание"
+    },
+    {
+      "id": "w1093",
+      "type": "word",
+      "rank": 1093,
+      "en": "brief",
+      "tr": "/briːf/",
+      "ru": "краткий"
+    },
+    {
+      "id": "w1094",
+      "type": "word",
+      "rank": 1094,
+      "en": "brilliant",
+      "tr": "/ˈbrɪljənt/",
+      "ru": "блестящий / гениальный"
+    },
+    {
+      "id": "w1095",
+      "type": "word",
+      "rank": 1095,
+      "en": "broad",
+      "tr": "/brɔːd/",
+      "ru": "широкий"
+    },
+    {
+      "id": "w1096",
+      "type": "word",
+      "rank": 1096,
+      "en": "budget (verb)",
+      "tr": "/ˈbʌdʒɪt/",
+      "ru": "планировать бюджет"
+    },
+    {
+      "id": "w1097",
+      "type": "word",
+      "rank": 1097,
+      "en": "bunch",
+      "tr": "/bʌntʃ/",
+      "ru": "пучок / куча (разг.)"
+    },
+    {
+      "id": "w1098",
+      "type": "word",
+      "rank": 1098,
+      "en": "burden",
+      "tr": "/ˈbɜːdn/",
+      "ru": "бремя / обуза"
+    },
+    {
+      "id": "w1099",
+      "type": "word",
+      "rank": 1099,
+      "en": "cabinet",
+      "tr": "/ˈkæbɪnət/",
+      "ru": "шкафчик / кабинет"
+    },
+    {
+      "id": "w1100",
+      "type": "word",
+      "rank": 1100,
+      "en": "cable",
+      "tr": "/ˈkeɪbl/",
+      "ru": "кабель"
+    },
+    {
+      "id": "w1101",
+      "type": "word",
+      "rank": 1101,
+      "en": "calendar",
+      "tr": "/ˈkælɪndər/",
+      "ru": "календарь"
+    },
+    {
+      "id": "w1102",
+      "type": "word",
+      "rank": 1102,
+      "en": "campaign",
+      "tr": "/kæmˈpeɪn/",
+      "ru": "кампания"
+    },
+    {
+      "id": "w1103",
+      "type": "word",
+      "rank": 1103,
+      "en": "campus",
+      "tr": "/ˈkæmpəs/",
+      "ru": "кампус / территория вуза"
+    },
+    {
+      "id": "w1104",
+      "type": "word",
+      "rank": 1104,
+      "en": "cancelation",
+      "tr": "/ˌkænsəˈleɪʃn/",
+      "ru": "отмена"
+    },
+    {
+      "id": "w1105",
+      "type": "word",
+      "rank": 1105,
+      "en": "candidate",
+      "tr": "/ˈkændɪdət/",
+      "ru": "кандидат"
+    },
+    {
+      "id": "w1106",
+      "type": "word",
+      "rank": 1106,
+      "en": "capable",
+      "tr": "/ˈkeɪpəbl/",
+      "ru": "способный"
+    },
+    {
+      "id": "w1107",
+      "type": "word",
+      "rank": 1107,
+      "en": "capacity",
+      "tr": "/kəˈpæsəti/",
+      "ru": "вместимость / мощность"
+    },
+    {
+      "id": "w1108",
+      "type": "word",
+      "rank": 1108,
+      "en": "capital",
+      "tr": "/ˈkæpɪtl/",
+      "ru": "столица / капитал"
+    },
+    {
+      "id": "w1109",
+      "type": "word",
+      "rank": 1109,
+      "en": "carbon",
+      "tr": "/ˈkɑːbən/",
+      "ru": "углерод"
+    },
+    {
+      "id": "w1110",
+      "type": "word",
+      "rank": 1110,
+      "en": "carpet",
+      "tr": "/ˈkɑːpɪt/",
+      "ru": "ковёр"
+    },
+    {
+      "id": "w1111",
+      "type": "word",
+      "rank": 1111,
+      "en": "carrier",
+      "tr": "/ˈkæriər/",
+      "ru": "перевозчик / оператор"
+    },
+    {
+      "id": "w1112",
+      "type": "word",
+      "rank": 1112,
+      "en": "category",
+      "tr": "/ˈkætəɡəri/",
+      "ru": "категория"
+    },
+    {
+      "id": "w1113",
+      "type": "word",
+      "rank": 1113,
+      "en": "celebration",
+      "tr": "/ˌselɪˈbreɪʃn/",
+      "ru": "празднование"
+    },
+    {
+      "id": "w1114",
+      "type": "word",
+      "rank": 1114,
+      "en": "central",
+      "tr": "/ˈsentrəl/",
+      "ru": "центральный"
+    },
+    {
+      "id": "w1115",
+      "type": "word",
+      "rank": 1115,
+      "en": "century",
+      "tr": "/ˈsentʃəri/",
+      "ru": "век / столетие"
+    },
+    {
+      "id": "w1116",
+      "type": "word",
+      "rank": 1116,
+      "en": "ceremony",
+      "tr": "/ˈserəməni/",
+      "ru": "церемония"
+    },
+    {
+      "id": "w1117",
+      "type": "word",
+      "rank": 1117,
+      "en": "certain",
+      "tr": "/ˈsɜːtn/",
+      "ru": "определённый / уверенный"
+    },
+    {
+      "id": "w1118",
+      "type": "word",
+      "rank": 1118,
+      "en": "chain",
+      "tr": "/tʃeɪn/",
+      "ru": "цепь / сеть"
+    },
+    {
+      "id": "w1119",
+      "type": "word",
+      "rank": 1119,
+      "en": "chairman",
+      "tr": "/ˈtʃeəmən/",
+      "ru": "председатель"
+    },
+    {
+      "id": "w1120",
+      "type": "word",
+      "rank": 1120,
+      "en": "channel",
+      "tr": "/ˈtʃænl/",
+      "ru": "канал"
+    },
+    {
+      "id": "w1121",
+      "type": "word",
+      "rank": 1121,
+      "en": "chapter",
+      "tr": "/ˈtʃæptər/",
+      "ru": "глава"
+    },
+    {
+      "id": "w1122",
+      "type": "word",
+      "rank": 1122,
+      "en": "character",
+      "tr": "/ˈkærəktər/",
+      "ru": "персонаж / характер"
+    },
+    {
+      "id": "w1123",
+      "type": "word",
+      "rank": 1123,
+      "en": "charity",
+      "tr": "/ˈtʃærəti/",
+      "ru": "благотворительность"
+    },
+    {
+      "id": "w1124",
+      "type": "word",
+      "rank": 1124,
+      "en": "chart",
+      "tr": "/tʃɑːt/",
+      "ru": "график / диаграмма"
+    },
+    {
+      "id": "w1125",
+      "type": "word",
+      "rank": 1125,
+      "en": "check-in",
+      "tr": "/ˈtʃek ɪn/",
+      "ru": "регистрация"
+    },
+    {
+      "id": "w1126",
+      "type": "word",
+      "rank": 1126,
+      "en": "chef",
+      "tr": "/ʃef/",
+      "ru": "шеф-повар"
+    },
+    {
+      "id": "w1127",
+      "type": "word",
+      "rank": 1127,
+      "en": "chemical",
+      "tr": "/ˈkemɪkl/",
+      "ru": "химический / химикат"
+    },
+    {
+      "id": "w1128",
+      "type": "word",
+      "rank": 1128,
+      "en": "chest",
+      "tr": "/tʃest/",
+      "ru": "грудь / сундук"
+    },
+    {
+      "id": "w1129",
+      "type": "word",
+      "rank": 1129,
+      "en": "chief",
+      "tr": "/tʃiːf/",
+      "ru": "главный / руководитель"
+    },
+    {
+      "id": "w1130",
+      "type": "word",
+      "rank": 1130,
+      "en": "childhood",
+      "tr": "/ˈtʃaɪldhʊd/",
+      "ru": "детство"
+    },
+    {
+      "id": "w1131",
+      "type": "word",
+      "rank": 1131,
+      "en": "chip",
+      "tr": "/tʃɪp/",
+      "ru": "чип / кусочек"
+    },
+    {
+      "id": "w1132",
+      "type": "word",
+      "rank": 1132,
+      "en": "circle",
+      "tr": "/ˈsɜːkl/",
+      "ru": "круг"
+    },
+    {
+      "id": "w1133",
+      "type": "word",
+      "rank": 1133,
+      "en": "circumstance",
+      "tr": "/ˈsɜːkəmstəns/",
+      "ru": "обстоятельство"
+    },
+    {
+      "id": "w1134",
+      "type": "word",
+      "rank": 1134,
+      "en": "citizen",
+      "tr": "/ˈsɪtɪzn/",
+      "ru": "гражданин"
+    },
+    {
+      "id": "w1135",
+      "type": "word",
+      "rank": 1135,
+      "en": "civil",
+      "tr": "/ˈsɪvl/",
+      "ru": "гражданский"
+    },
+    {
+      "id": "w1136",
+      "type": "word",
+      "rank": 1136,
+      "en": "clarify",
+      "tr": "/ˈklærəfaɪ/",
+      "ru": "прояснять / уточнять"
+    },
+    {
+      "id": "w1137",
+      "type": "word",
+      "rank": 1137,
+      "en": "classic",
+      "tr": "/ˈklæsɪk/",
+      "ru": "классический"
+    },
+    {
+      "id": "w1138",
+      "type": "word",
+      "rank": 1138,
+      "en": "climate",
+      "tr": "/ˈklaɪmət/",
+      "ru": "климат"
+    },
+    {
+      "id": "w1139",
+      "type": "word",
+      "rank": 1139,
+      "en": "clinic",
+      "tr": "/ˈklɪnɪk/",
+      "ru": "клиника"
+    },
+    {
+      "id": "w1140",
+      "type": "word",
+      "rank": 1140,
+      "en": "club",
+      "tr": "/klʌb/",
+      "ru": "клуб"
+    },
+    {
+      "id": "w1141",
+      "type": "word",
+      "rank": 1141,
+      "en": "clue",
+      "tr": "/kluː/",
+      "ru": "подсказка / улика"
+    },
+    {
+      "id": "w1142",
+      "type": "word",
+      "rank": 1142,
+      "en": "coach",
+      "tr": "/kəʊtʃ/",
+      "ru": "тренер / коуч"
+    },
+    {
+      "id": "w1143",
+      "type": "word",
+      "rank": 1143,
+      "en": "coast",
+      "tr": "/kəʊst/",
+      "ru": "побережье"
+    },
+    {
+      "id": "w1144",
+      "type": "word",
+      "rank": 1144,
+      "en": "code",
+      "tr": "/kəʊd/",
+      "ru": "код"
+    },
+    {
+      "id": "w1145",
+      "type": "word",
+      "rank": 1145,
+      "en": "coin",
+      "tr": "/kɔɪn/",
+      "ru": "монета"
+    },
+    {
+      "id": "w1146",
+      "type": "word",
+      "rank": 1146,
+      "en": "collapse",
+      "tr": "/kəˈlæps/",
+      "ru": "рухнуть / коллапс"
+    },
+    {
+      "id": "w1147",
+      "type": "word",
+      "rank": 1147,
+      "en": "comfort",
+      "tr": "/ˈkʌmfət/",
+      "ru": "комфорт / утешать"
+    },
+    {
+      "id": "w1148",
+      "type": "word",
+      "rank": 1148,
+      "en": "commercial",
+      "tr": "/kəˈmɜːʃl/",
+      "ru": "коммерческий / реклама"
+    },
+    {
+      "id": "w1149",
+      "type": "word",
+      "rank": 1149,
+      "en": "commission",
+      "tr": "/kəˈmɪʃn/",
+      "ru": "комиссия"
+    },
+    {
+      "id": "w1150",
+      "type": "word",
+      "rank": 1150,
+      "en": "committee",
+      "tr": "/kəˈmɪti/",
+      "ru": "комитет"
+    },
+    {
+      "id": "w1151",
+      "type": "word",
+      "rank": 1151,
+      "en": "common",
+      "tr": "/ˈkɒmən/",
+      "ru": "общий / распространённый"
+    },
+    {
+      "id": "w1152",
+      "type": "word",
+      "rank": 1152,
+      "en": "competition",
+      "tr": "/ˌkɒmpəˈtɪʃn/",
+      "ru": "соревнование / конкуренция"
+    },
+    {
+      "id": "w1153",
+      "type": "word",
+      "rank": 1153,
+      "en": "complex",
+      "tr": "/ˈkɒmpleks/",
+      "ru": "сложный / комплекс"
+    },
+    {
+      "id": "w1154",
+      "type": "word",
+      "rank": 1154,
+      "en": "component",
+      "tr": "/kəmˈpəʊnənt/",
+      "ru": "компонент"
+    },
+    {
+      "id": "w1155",
+      "type": "word",
+      "rank": 1155,
+      "en": "concept",
+      "tr": "/ˈkɒnsept/",
+      "ru": "концепция / идея"
+    },
+    {
+      "id": "w1156",
+      "type": "word",
+      "rank": 1156,
+      "en": "concert",
+      "tr": "/ˈkɒnsət/",
+      "ru": "концерт"
+    },
+    {
+      "id": "w1157",
+      "type": "word",
+      "rank": 1157,
+      "en": "condition",
+      "tr": "/kənˈdɪʃn/",
+      "ru": "условие / состояние"
+    },
+    {
+      "id": "w1158",
+      "type": "word",
+      "rank": 1158,
+      "en": "conference",
+      "tr": "/ˈkɒnfərəns/",
+      "ru": "конференция"
+    },
+    {
+      "id": "w1159",
+      "type": "word",
+      "rank": 1159,
+      "en": "confidence",
+      "tr": "/ˈkɒnfɪdəns/",
+      "ru": "уверенность"
+    },
+    {
+      "id": "w1160",
+      "type": "word",
+      "rank": 1160,
+      "en": "conflict",
+      "tr": "/ˈkɒnflɪkt/",
+      "ru": "конфликт"
+    },
+    {
+      "id": "w1161",
+      "type": "word",
+      "rank": 1161,
+      "en": "connection",
+      "tr": "/kəˈnekʃn/",
+      "ru": "связь / соединение"
+    },
+    {
+      "id": "w1162",
+      "type": "word",
+      "rank": 1162,
+      "en": "conscious",
+      "tr": "/ˈkɒnʃəs/",
+      "ru": "осознанный / в сознании"
+    },
+    {
+      "id": "w1163",
+      "type": "word",
+      "rank": 1163,
+      "en": "consequence",
+      "tr": "/ˈkɒnsɪkwəns/",
+      "ru": "последствие"
+    },
+    {
+      "id": "w1164",
+      "type": "word",
+      "rank": 1164,
+      "en": "constant",
+      "tr": "/ˈkɒnstənt/",
+      "ru": "постоянный"
+    },
+    {
+      "id": "w1165",
+      "type": "word",
+      "rank": 1165,
+      "en": "consumer",
+      "tr": "/kənˈsjuːmər/",
+      "ru": "потребитель"
+    },
+    {
+      "id": "w1166",
+      "type": "word",
+      "rank": 1166,
+      "en": "contact",
+      "tr": "/ˈkɒntækt/",
+      "ru": "контакт / связаться"
+    },
+    {
+      "id": "w1167",
+      "type": "word",
+      "rank": 1167,
+      "en": "content",
+      "tr": "/ˈkɒntent/",
+      "ru": "контент / содержание"
+    },
+    {
+      "id": "w1168",
+      "type": "word",
+      "rank": 1168,
+      "en": "contest",
+      "tr": "/ˈkɒntest/",
+      "ru": "конкурс / состязание"
+    },
+    {
+      "id": "w1169",
+      "type": "word",
+      "rank": 1169,
+      "en": "context",
+      "tr": "/ˈkɒntekst/",
+      "ru": "контекст"
+    },
+    {
+      "id": "w1170",
+      "type": "word",
+      "rank": 1170,
+      "en": "contrast",
+      "tr": "/ˈkɒntrɑːst/",
+      "ru": "контраст"
+    },
+    {
+      "id": "w1171",
+      "type": "word",
+      "rank": 1171,
+      "en": "convenient",
+      "tr": "/kənˈviːniənt/",
+      "ru": "удобный"
+    },
+    {
+      "id": "w1172",
+      "type": "word",
+      "rank": 1172,
+      "en": "conversation",
+      "tr": "/ˌkɒnvəˈseɪʃn/",
+      "ru": "разговор / беседа"
+    },
+    {
+      "id": "w1173",
+      "type": "word",
+      "rank": 1173,
+      "en": "core",
+      "tr": "/kɔːr/",
+      "ru": "ядро / суть"
+    },
+    {
+      "id": "w1174",
+      "type": "word",
+      "rank": 1174,
+      "en": "corporate",
+      "tr": "/ˈkɔːpərət/",
+      "ru": "корпоративный"
+    },
+    {
+      "id": "w1175",
+      "type": "word",
+      "rank": 1175,
+      "en": "county",
+      "tr": "/ˈkaʊnti/",
+      "ru": "округ / графство"
+    },
+    {
+      "id": "w1176",
+      "type": "word",
+      "rank": 1176,
+      "en": "courage",
+      "tr": "/ˈkʌrɪdʒ/",
+      "ru": "смелость / мужество"
+    },
+    {
+      "id": "w1177",
+      "type": "word",
+      "rank": 1177,
+      "en": "course",
+      "tr": "/kɔːs/",
+      "ru": "курс"
+    },
+    {
+      "id": "w1178",
+      "type": "word",
+      "rank": 1178,
+      "en": "cousin",
+      "tr": "/ˈkʌzn/",
+      "ru": "двоюродный брат/сестра"
+    },
+    {
+      "id": "w1179",
+      "type": "word",
+      "rank": 1179,
+      "en": "craft",
+      "tr": "/krɑːft/",
+      "ru": "ремесло / создавать"
+    },
+    {
+      "id": "w1180",
+      "type": "word",
+      "rank": 1180,
+      "en": "crazy",
+      "tr": "/ˈkreɪzi/",
+      "ru": "сумасшедший / безумный"
+    },
+    {
+      "id": "w1181",
+      "type": "word",
+      "rank": 1181,
+      "en": "cream",
+      "tr": "/kriːm/",
+      "ru": "крем / сливки"
+    },
+    {
+      "id": "w1182",
+      "type": "word",
+      "rank": 1182,
+      "en": "creative",
+      "tr": "/kriˈeɪtɪv/",
+      "ru": "креативный"
+    },
+    {
+      "id": "w1183",
+      "type": "word",
+      "rank": 1183,
+      "en": "credit",
+      "tr": "/ˈkredɪt/",
+      "ru": "кредит / заслуга"
+    },
+    {
+      "id": "w1184",
+      "type": "word",
+      "rank": 1184,
+      "en": "crew",
+      "tr": "/kruː/",
+      "ru": "экипаж / команда"
+    },
+    {
+      "id": "w1185",
+      "type": "word",
+      "rank": 1185,
+      "en": "crisis",
+      "tr": "/ˈkraɪsɪs/",
+      "ru": "кризис"
+    },
+    {
+      "id": "w1186",
+      "type": "word",
+      "rank": 1186,
+      "en": "criteria",
+      "tr": "/kraɪˈtɪəriə/",
+      "ru": "критерии"
+    },
+    {
+      "id": "w1187",
+      "type": "word",
+      "rank": 1187,
+      "en": "critical",
+      "tr": "/ˈkrɪtɪkl/",
+      "ru": "критический / важный"
+    },
+    {
+      "id": "w1188",
+      "type": "word",
+      "rank": 1188,
+      "en": "crowd",
+      "tr": "/kraʊd/",
+      "ru": "толпа"
+    },
+    {
+      "id": "w1189",
+      "type": "word",
+      "rank": 1189,
+      "en": "crucial",
+      "tr": "/ˈkruːʃl/",
+      "ru": "решающий / ключевой"
+    },
+    {
+      "id": "w1190",
+      "type": "word",
+      "rank": 1190,
+      "en": "currency",
+      "tr": "/ˈkʌrənsi/",
+      "ru": "валюта"
+    },
+    {
+      "id": "w1191",
+      "type": "word",
+      "rank": 1191,
+      "en": "current",
+      "tr": "/ˈkʌrənt/",
+      "ru": "текущий / нынешний"
+    },
+    {
+      "id": "w1192",
+      "type": "word",
+      "rank": 1192,
+      "en": "curtain",
+      "tr": "/ˈkɜːtn/",
+      "ru": "штора / занавес"
+    },
+    {
+      "id": "w1193",
+      "type": "word",
+      "rank": 1193,
+      "en": "curve",
+      "tr": "/kɜːv/",
+      "ru": "кривая / поворот"
+    },
+    {
+      "id": "w1194",
+      "type": "word",
+      "rank": 1194,
+      "en": "custom",
+      "tr": "/ˈkʌstəm/",
+      "ru": "обычай / на заказ"
+    },
+    {
+      "id": "w1195",
+      "type": "word",
+      "rank": 1195,
+      "en": "cycle",
+      "tr": "/ˈsaɪkl/",
+      "ru": "цикл / велосипед"
+    },
+    {
+      "id": "w1196",
+      "type": "word",
+      "rank": 1196,
+      "en": "daily",
+      "tr": "/ˈdeɪli/",
+      "ru": "ежедневный"
+    },
+    {
+      "id": "w1197",
+      "type": "word",
+      "rank": 1197,
+      "en": "database",
+      "tr": "/ˈdeɪtəbeɪs/",
+      "ru": "база данных"
+    },
+    {
+      "id": "w1198",
+      "type": "word",
+      "rank": 1198,
+      "en": "decade",
+      "tr": "/ˈdekeɪd/",
+      "ru": "десятилетие"
+    },
+    {
+      "id": "w1199",
+      "type": "word",
+      "rank": 1199,
+      "en": "deeply",
+      "tr": "/ˈdiːpli/",
+      "ru": "глубоко"
+    },
+    {
+      "id": "w1200",
+      "type": "word",
+      "rank": 1200,
+      "en": "default",
+      "tr": "/dɪˈfɔːlt/",
+      "ru": "по умолчанию"
     }
   ],
   "phrases": [
@@ -10401,6 +12001,406 @@
       "en": "try your best",
       "tr": "/traɪ jɔː best/",
       "ru": "постараться изо всех сил"
+    },
+    {
+      "id": "p301",
+      "type": "phrase",
+      "rank": 301,
+      "en": "break the ice",
+      "tr": "/breɪk ði aɪs/",
+      "ru": "разрядить обстановку / начать общение"
+    },
+    {
+      "id": "p302",
+      "type": "phrase",
+      "rank": 302,
+      "en": "hit the nail on the head",
+      "tr": "/hɪt ðə neɪl ɒn ðə hed/",
+      "ru": "попасть в точку"
+    },
+    {
+      "id": "p303",
+      "type": "phrase",
+      "rank": 303,
+      "en": "cost an arm and a leg",
+      "tr": "/kɒst ən ɑːm ənd ə leɡ/",
+      "ru": "стоить целое состояние"
+    },
+    {
+      "id": "p304",
+      "type": "phrase",
+      "rank": 304,
+      "en": "once in a blue moon",
+      "tr": "/wʌns ɪn ə bluː muːn/",
+      "ru": "крайне редко / раз в сто лет"
+    },
+    {
+      "id": "p305",
+      "type": "phrase",
+      "rank": 305,
+      "en": "spill the beans",
+      "tr": "/spɪl ðə biːnz/",
+      "ru": "проболтаться / раскрыть секрет"
+    },
+    {
+      "id": "p306",
+      "type": "phrase",
+      "rank": 306,
+      "en": "bite the bullet",
+      "tr": "/baɪt ðə ˈbʊlɪt/",
+      "ru": "стиснуть зубы / решиться на трудное"
+    },
+    {
+      "id": "p307",
+      "type": "phrase",
+      "rank": 307,
+      "en": "miss the boat",
+      "tr": "/mɪs ðə bəʊt/",
+      "ru": "упустить шанс"
+    },
+    {
+      "id": "p308",
+      "type": "phrase",
+      "rank": 308,
+      "en": "pull someone's leg",
+      "tr": "/pʊl ˈsʌmwʌnz leɡ/",
+      "ru": "подшучивать над кем-то"
+    },
+    {
+      "id": "p309",
+      "type": "phrase",
+      "rank": 309,
+      "en": "speak of the devil",
+      "tr": "/spiːk əv ðə ˈdevl/",
+      "ru": "лёгок на помине"
+    },
+    {
+      "id": "p310",
+      "type": "phrase",
+      "rank": 310,
+      "en": "time will tell",
+      "tr": "/taɪm wɪl tel/",
+      "ru": "время покажет"
+    },
+    {
+      "id": "p311",
+      "type": "phrase",
+      "rank": 311,
+      "en": "up in the air",
+      "tr": "/ʌp ɪn ði eər/",
+      "ru": "под вопросом / не решено"
+    },
+    {
+      "id": "p312",
+      "type": "phrase",
+      "rank": 312,
+      "en": "when in Rome",
+      "tr": "/wen ɪn rəʊm/",
+      "ru": "в чужой монастырь со своим уставом не ходят"
+    },
+    {
+      "id": "p313",
+      "type": "phrase",
+      "rank": 313,
+      "en": "wrap it up",
+      "tr": "/ræp ɪt ʌp/",
+      "ru": "закругляться / заканчивать"
+    },
+    {
+      "id": "p314",
+      "type": "phrase",
+      "rank": 314,
+      "en": "back to square one",
+      "tr": "/bæk tə skweər wʌn/",
+      "ru": "начинать всё сначала"
+    },
+    {
+      "id": "p315",
+      "type": "phrase",
+      "rank": 315,
+      "en": "best of both worlds",
+      "tr": "/best əv bəʊθ wɜːldz/",
+      "ru": "лучшее из двух миров"
+    },
+    {
+      "id": "p316",
+      "type": "phrase",
+      "rank": 316,
+      "en": "call off",
+      "tr": "/kɔːl ɒf/",
+      "ru": "отменить"
+    },
+    {
+      "id": "p317",
+      "type": "phrase",
+      "rank": 317,
+      "en": "carry on",
+      "tr": "/ˈkæri ɒn/",
+      "ru": "продолжать"
+    },
+    {
+      "id": "p318",
+      "type": "phrase",
+      "rank": 318,
+      "en": "catch your breath",
+      "tr": "/kætʃ jɔː breθ/",
+      "ru": "перевести дух"
+    },
+    {
+      "id": "p319",
+      "type": "phrase",
+      "rank": 319,
+      "en": "change of plans",
+      "tr": "/tʃeɪndʒ əv plænz/",
+      "ru": "изменение планов"
+    },
+    {
+      "id": "p320",
+      "type": "phrase",
+      "rank": 320,
+      "en": "close call",
+      "tr": "/kləʊs kɔːl/",
+      "ru": "на волоске / чуть не случилось"
+    },
+    {
+      "id": "p321",
+      "type": "phrase",
+      "rank": 321,
+      "en": "come true",
+      "tr": "/kʌm truː/",
+      "ru": "сбываться"
+    },
+    {
+      "id": "p322",
+      "type": "phrase",
+      "rank": 322,
+      "en": "cut corners",
+      "tr": "/kʌt ˈkɔːnəz/",
+      "ru": "халтурить / экономить на качестве"
+    },
+    {
+      "id": "p323",
+      "type": "phrase",
+      "rank": 323,
+      "en": "double check",
+      "tr": "/ˈdʌbl tʃek/",
+      "ru": "перепроверить"
+    },
+    {
+      "id": "p324",
+      "type": "phrase",
+      "rank": 324,
+      "en": "draw the line",
+      "tr": "/drɔː ðə laɪn/",
+      "ru": "провести черту / задать предел"
+    },
+    {
+      "id": "p325",
+      "type": "phrase",
+      "rank": 325,
+      "en": "drop someone a line",
+      "tr": "/drɒp ˈsʌmwʌn ə laɪn/",
+      "ru": "черкнуть пару строк / написать"
+    },
+    {
+      "id": "p326",
+      "type": "phrase",
+      "rank": 326,
+      "en": "face the facts",
+      "tr": "/feɪs ðə fækts/",
+      "ru": "посмотреть правде в глаза"
+    },
+    {
+      "id": "p327",
+      "type": "phrase",
+      "rank": 327,
+      "en": "fall behind",
+      "tr": "/fɔːl bɪˈhaɪnd/",
+      "ru": "отставать (от графика)"
+    },
+    {
+      "id": "p328",
+      "type": "phrase",
+      "rank": 328,
+      "en": "feel at ease",
+      "tr": "/fiːl æt iːz/",
+      "ru": "чувствовать себя свободно / спокойно"
+    },
+    {
+      "id": "p329",
+      "type": "phrase",
+      "rank": 329,
+      "en": "fill in the blanks",
+      "tr": "/fɪl ɪn ðə blæŋks/",
+      "ru": "заполнить пробелы"
+    },
+    {
+      "id": "p330",
+      "type": "phrase",
+      "rank": 330,
+      "en": "find out",
+      "tr": "/faɪnd aʊt/",
+      "ru": "узнать / выяснить"
+    },
+    {
+      "id": "p331",
+      "type": "phrase",
+      "rank": 331,
+      "en": "get the hang of it",
+      "tr": "/ɡet ðə hæŋ əv ɪt/",
+      "ru": "наловчиться / освоиться"
+    },
+    {
+      "id": "p332",
+      "type": "phrase",
+      "rank": 332,
+      "en": "go out of your way",
+      "tr": "/ɡəʊ aʊt əv jɔː weɪ/",
+      "ru": "очень постараться / приложить все усилия"
+    },
+    {
+      "id": "p333",
+      "type": "phrase",
+      "rank": 333,
+      "en": "good to know",
+      "tr": "/ɡʊd tə nəʊ/",
+      "ru": "хорошо знать / приму к сведению"
+    },
+    {
+      "id": "p334",
+      "type": "phrase",
+      "rank": 334,
+      "en": "in the middle of nowhere",
+      "tr": "/ɪn ðə ˈmɪdl əv ˈnəʊweər/",
+      "ru": "у чёрта на куличках / в глуши"
+    },
+    {
+      "id": "p335",
+      "type": "phrase",
+      "rank": 335,
+      "en": "keep an open mind",
+      "tr": "/kiːp ən ˈəʊpən maɪnd/",
+      "ru": "быть открытым к новому"
+    },
+    {
+      "id": "p336",
+      "type": "phrase",
+      "rank": 336,
+      "en": "keep your cool",
+      "tr": "/kiːp jɔː kuːl/",
+      "ru": "сохранять хладнокровие"
+    },
+    {
+      "id": "p337",
+      "type": "phrase",
+      "rank": 337,
+      "en": "learn the ropes",
+      "tr": "/lɜːn ðə rəʊps/",
+      "ru": "освоить азы / войти в курс дела"
+    },
+    {
+      "id": "p338",
+      "type": "phrase",
+      "rank": 338,
+      "en": "make a long story short",
+      "tr": "/meɪk ə lɒŋ ˈstɔːri ʃɔːt/",
+      "ru": "короче говоря"
+    },
+    {
+      "id": "p339",
+      "type": "phrase",
+      "rank": 339,
+      "en": "no pain no gain",
+      "tr": "/nəʊ peɪn nəʊ ɡeɪn/",
+      "ru": "без труда не выловишь и рыбку из пруда"
+    },
+    {
+      "id": "p340",
+      "type": "phrase",
+      "rank": 340,
+      "en": "on cloud nine",
+      "tr": "/ɒn klaʊd naɪn/",
+      "ru": "на седьмом небе от счастья"
+    },
+    {
+      "id": "p341",
+      "type": "phrase",
+      "rank": 341,
+      "en": "out of the question",
+      "tr": "/aʊt əv ðə ˈkwestʃən/",
+      "ru": "исключено / не может быть и речи"
+    },
+    {
+      "id": "p342",
+      "type": "phrase",
+      "rank": 342,
+      "en": "pass the time",
+      "tr": "/pɑːs ðə taɪm/",
+      "ru": "скоротать время"
+    },
+    {
+      "id": "p343",
+      "type": "phrase",
+      "rank": 343,
+      "en": "put yourself in my shoes",
+      "tr": "/pʊt jɔːˈself ɪn maɪ ʃuːz/",
+      "ru": "поставь себя на моё место"
+    },
+    {
+      "id": "p344",
+      "type": "phrase",
+      "rank": 344,
+      "en": "rule of thumb",
+      "tr": "/ruːl əv θʌm/",
+      "ru": "эмпирическое правило / ориентир"
+    },
+    {
+      "id": "p345",
+      "type": "phrase",
+      "rank": 345,
+      "en": "second nature",
+      "tr": "/ˈsekənd ˈneɪtʃər/",
+      "ru": "вторая натура / вошло в привычку"
+    },
+    {
+      "id": "p346",
+      "type": "phrase",
+      "rank": 346,
+      "en": "sleep on it",
+      "tr": "/sliːp ɒn ɪt/",
+      "ru": "переспать с этой мыслью / решить завтра"
+    },
+    {
+      "id": "p347",
+      "type": "phrase",
+      "rank": 347,
+      "en": "take it for granted",
+      "tr": "/teɪk ɪt fɔː ˈɡrɑːntɪd/",
+      "ru": "принимать как должное"
+    },
+    {
+      "id": "p348",
+      "type": "phrase",
+      "rank": 348,
+      "en": "the last straw",
+      "tr": "/ðə lɑːst strɔː/",
+      "ru": "последняя капля"
+    },
+    {
+      "id": "p349",
+      "type": "phrase",
+      "rank": 349,
+      "en": "under pressure",
+      "tr": "/ˈʌndər ˈpreʃər/",
+      "ru": "под давлением / в стрессе"
+    },
+    {
+      "id": "p350",
+      "type": "phrase",
+      "rank": 350,
+      "en": "word of mouth",
+      "tr": "/wɜːd əv maʊθ/",
+      "ru": "сарафанное радио"
     }
   ]
 }
