@@ -1,4 +1,4 @@
-const CACHE_NAME = 'index.html';
+const CACHE_NAME = 'english-world';
 
 const APP_SHELL = [
   './',
