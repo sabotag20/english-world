@@ -1797,11 +1797,12 @@
         const cls = isSpoken ? 'word-click slang-hl' : 'word-click';
         const tokenKey = `${songIdOverride || 'active'}_${lineIdx}_${wordIdx}`;
 
+        const tokenKey = `${songIdOverride || 'active'}_${lineIdx}_${wordIdx}`;
+        const safeTokenKey = escapeJsSingle(tokenKey);
+
         const handlerClick = songIdOverride
           ? `handleSongWordInteraction(event, '${escapeJsSingle(songIdOverride)}', '${escapeJsSingle(clean)}', '${safeTokenKey}')`
           : `handleSongWordInteraction(event, null, '${escapeJsSingle(clean)}', '${safeTokenKey}')`;
-
-        const safeTokenKey = escapeJsSingle(tokenKey);
 
         return `
           <span class="phrase-word-wrap"
